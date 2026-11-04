@@ -31,6 +31,11 @@ page image by page image, and compared word for word with the Internet Archive t
 
 The Japanese translation follows the English text page by page and keeps Mikami's romanization of names and titles. Pages 1–269 were AI-translated with OpenAI models in June–August 2026, pages 270–366 by Claude Opus 5.5 (Anthropic) in October 2026.
 
+## Status
+
+The transcription and the Japanese translation cover the whole book (all 366 scan pages). No human reader has checked
+them in full, and errors may remain.
+
 ## Rights
 
 Yoshio Mikami (1875–1950) published the book in 1913; the text is in the public domain. The transcription and this
