@@ -188,6 +188,12 @@
 \newcommand{\sourceassetJobAJ}[2][width=.84\linewidth]{\begin{center}\includegraphics[#1]{#2}\end{center}}
 \newcommand{\dd}{\mathbin{\cdot}}
 \newcommand{\congk}{\mathrel{\equiv}}
+
+% --- build fix (typesetting only), 14-15 Nov 2026 ---
+\usepackage{adjustbox}
+\setlength{\emergencystretch}{5em}
+\tolerance=2000
+\renewcommand{\unclear}[1]{{\scriptsize\,[?~#1]}}% doubt notes set small on the line, so a long one can break
 \begin{document}
 \begin{titlepage}\centering
 {\Large Yoshio Mikami}\par\vspace{1em}
