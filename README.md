@@ -26,10 +26,10 @@ Running heads, page numbers and the scanner's marks are left out of the text; re
 marked [? …].
 
 PDF pages 1–269 were AI-transcribed with OpenAI models in June–August 2026 and collated against the scan by the
-transcribing model. PDF pages 270–366 were AI-transcribed by Claude Opus 5.5 (Anthropic, effort not recorded) in October 2026 from the scan,
+transcribing model. PDF pages 270–366 were AI-transcribed by Claude Opus 5.5 (Anthropic) at effort max, Message Batches API, in October 2026 from the scan,
 page image by page image, and compared word for word with the Internet Archive text of the same printing.
 
-The Japanese translation follows the English text page by page and keeps Mikami's romanization of names and titles. Pages 1–269 were AI-translated with OpenAI models in June–August 2026, pages 270–366 by Claude Opus 5.5 (Anthropic, effort not recorded) in October 2026.
+The Japanese translation follows the English text page by page and keeps Mikami's romanization of names and titles. Pages 1–269 were AI-translated with OpenAI models in June–August 2026, pages 270–366 by Claude Opus 5.5 (Anthropic) at effort max, Message Batches API, in October 2026.
 
 ## Status
 
