@@ -1,0 +1,114 @@
+file	pdf_page	what	verdict	reason
+pdf001-teubner-spine-mark.png	1	Teubner spine monogram within its shield	recropped	New required cover asset; native-resolution crop of the previously omitted ornament.
+pdf002-michigan-bookplate.png	2	University of Michigan bookplate and Alexander Ziwet gift panel	recropped	New full-resolution asset restoring omitted printed material and preserving all letterforms.
+pdf005-teubner-monogram.png	5	Teubner monogram below WITH 67 FIGURES IN THE TEXT	kept	Compared actual asset with the scan: whole symbol, no adjacent text, sharp strokes, correct placement and no separate caption.
+pdf017-hotu-loshu.png	17	Paired ho-t’u and lo-shu dot diagrams and their printed captions	kept	Full actual crop compared with scan: all dot groups and captions intact; no neighboring prose, no clipped mark.
+pdf017-magic-square.png	17	3-by-3 square: 4 9 2 / 3 5 7 / 8 1 6	kept	All entries and border match, readable native crop; placement corrected in TeX to the paragraph's right.
+pdf019-chou-pei-three-diagrams.png	19	Diagonal square, breadth square and length square diagrams with captions	kept	Every grid and oblique line, all borders and all caption text match the scan; clean complete crop in the correct textual position.
+pdf041-rod-numerals-units.png	41	Nine unit-orientation counting-rod numerals with labels 1–9	kept	Actual crop compared with enlarged native scan; every rod and numeral is complete and legible, with no adjoining prose.
+pdf042-rod-numerals-tens.png	42	Nine tens-orientation counting-rod forms	kept	Each horizontal count and vertical five-bar agrees with the enlarged scan; all strokes are complete, with clean margins.
+pdf042-rod-number-6728.png	42	Alternating rod orientations encoding 6728	recropped	Original asset clipped the first rod's left horizontal endpoint. Native recrop includes the complete stroke and all four digits without neighbouring prose.
+pdf043-sqrt-table-a.png	43	Initial shih 234567 with unit hsia-fa under the units column	kept	All six digits, unit, labels and outer/internal rules complete and readable; no adjacent prose.
+pdf043-sqrt-table-b.png	43	Paired-digit grouping and shifted hsia-fa	kept	Both grouping arcs and all cells, digits, labels and borders agree with the scan and are complete.
+pdf044-sqrt-table-c.png	44	Square-root table after the first subtraction	kept	Actual crop and source scan compared cell by cell; all numerals, labels and outer borders present, with no neighbouring prose.
+pdf044-sqrt-table-d.png	44	Square-root table after doubling and shifting	kept	Actual crop and source scan compared cell by cell; all numerals, labels and outer borders present, with no neighbouring prose.
+pdf044-sqrt-table-e.png	44	Square-root table after the tens-digit subtractions	kept	Actual crop and source scan compared cell by cell; all numerals, labels and outer borders present, with no neighbouring prose.
+pdf045-sqrt-table-f.png	45	Square-root table before the units digit	kept	Every numeral, positional blank, italic label and border agrees with the scan; no figure content missing or neighbouring text included.
+pdf045-sqrt-table-g.png	45	Square-root table after the units digit	kept	Every numeral, positional blank, italic label and border agrees with the scan; no figure content missing or neighbouring text included.
+pdf050-square-town-diagram.png	50	Surveying diagram with A,B,C,D,E,F,G	kept	All seven labels, complete outer edges and both intersecting sightlines agree with scan; no neighbouring text included.
+pdf057-quadratic-arrangement.png	57	Three-row quadratic root-extraction arrangement	kept	Complete border and all three coefficient rows with x-power labels agree with enlarged scan; no neighbouring text.
+pdf085-quadrangle.png	85	Kite-shaped quadrangle with upper sides a,a, lower sides b,b, and common chord c.	kept	Complete outline, diagonal and all five labels; adequate resolution and clean margins. Source placement restored to the right of its defining paragraph.
+pdf086-castle-tree.png	86	Circular castle with N,E,S,W gates, tree, tangent sight-line and horizontal path from S.	recropped	Original asset touched/clipped the tree label and bottom line. New native crop preserves the whole figure with clean margins and all labels; placement restored to the left of the equation.
+pdf087-rod-numeral-4.png	87	Cross-shaped rod numeral 4	kept	Compared individually with the enlarged scan; complete strokes, no adjoining punctuation, and legible at intended glyph size.
+pdf087-rod-numeral-5.png	87	Ring with upward stem, rod numeral 5	kept	Compared individually with the enlarged scan; complete strokes, no adjoining punctuation, and legible at intended glyph size.
+pdf087-rod-numeral-9a.png	87	Cross with separate overbar, first rod numeral 9	kept	Compared individually with the enlarged scan; complete strokes, no adjoining punctuation, and legible at intended glyph size.
+pdf087-rod-numeral-9b.png	87	Cross with additional upward stem, second rod numeral 9	kept	Compared individually with the enlarged scan; complete strokes, no adjoining punctuation, and legible at intended glyph size.
+pdf088-initial-root-arrangement.png	88	Initial coefficient arrangement: absolute, fang, upper/lower lien, yü	recropped	Original asset cut away the top border. Replacement includes all five rows, every label and complete border, with no surrounding prose.
+pdf089-first-root-figure.png	89	Quartic first-digit 8 synthetic division arrangement	kept	All table borders, labels, arithmetic and positional spacing match the scan; the image is complete and legible.
+pdf090-root-operations.png	90	Remaining repeated synthetic-division operations for the hundreds digit 8	kept	All arithmetic rows, positional spacing, labels and borders agree with the scan and remain legible.
+pdf091-shifted-root-arrangement.png	91	Shifted arrangement before finding the tens digit	recropped	Old top and bottom rules met the crop edge and were cut; replacement includes complete borders, digits and labels without surrounding prose.
+pdf095-li-yeh-diagram.png	95	Li Yeh’s circle diagram within a right triangle, with auxiliary lines and labelled points	recropped	Restored missing vertex E and adjoining sides; all labels, circle and auxiliary lines are now complete and free of neighbouring prose.
+pdf096-equation-arrangement.png	96	Descending powers encoded by rods 1,15,66,−360 with yuen and tai labels	kept	Every rod, negative diagonal, zero and label compared at enlarged scale; complete and legible.
+pdf096-negative-numeral-forms.png	96	Rod examples of −10724,−9,−10200	kept	All digit strokes, zero circles, negative diagonals and separating commas match the enlarged scan.
+pdf099-speed-diagram.png	99	Stepped illustration of summing an arithmetic progression, with first/last day labels	kept	All five illustrative strips, boundaries and both labels are present and match the scan; no adjoining text.
+pdf100-proportion-cross.png	100	Proportion cross with a−b, a and c, and dotted multiplication diagonal	kept	Complete axes, dotted diagonal and labels all match the scan.
+pdf101-square-relation.png	101	Area decomposition of a²+b² with two shaded (d/2)² squares	kept	All boundaries, hatching, a² labels, half-d labels and b braces match and are complete.
+pdf102-root-extraction-areas.png	102	Two decompositions of the 24-by-36 rectangle	kept	Both rectangles, braces, lengths and all six small/large area labels match; complete and legible.
+pdf102-zero-symbol.png	102	Zero circle with curved interior ink mark	replaced	New exact crop replaces the source’s plain-circle approximation at this occurrence.
+pdf104-arithmetical-triangle.png	104	Arithmetical triangle through degree eight, with power/order/highest-term labels	recropped	Rightmost 8^h label clipped in old asset; full replacement retains all 45 entries and every label.
+pdf105-four-elements.png	105	Four-element linear and quadratic coefficient arrangements	recropped	Original crop omitted the leftmost coefficient 1; all signs enlarged and matched.
+pdf105-distribution-grids.png	105	Four-variable labelled square and five-variable grid	recropped	Removed top-edge neighboring text; checked all labels and borders.
+pdf107-equations-a-d.png	107	Four coefficient arrays (a)–(d)	recropped	Removed neighboring text; every cell, sign, label and frame checked.
+pdf107-equations-alpha-gamma.png	107	Eliminated coefficient arrays alpha, beta and gamma	kept	Complete and legible; all cells and labels match the enlarged scan.
+pdf108-delta-epsilon-zeta.png	108	Three univariate coefficient columns and Greek labels	kept	All coefficients, labels, rules and adjacent punctuation match.
+pdf108-element-symbols.png	108	Four element boxes equated to x,y,z,u	kept	Complete, with each 1, asterisk, dividing rule, variable and comma checked.
+pdf108-five-differences.png	108	Two-cell box for 2z	kept	Complete; placement restored inline.
+pdf109-equations-1-3-a.png	109	Expressions (1),(2),(3) and equation (a)	kept	Complete; every coefficient, formula and label checked.
+pdf109-equations-4-5-b.png	109	Expressions (4),(5) and equation (b)	recropped	Restore missing label (b). All cells and formulas checked.
+pdf109-equations-c-d-dprime.png	109	Equations (c),(d),(d-prime)	recropped	Restore all three missing labels. All cells and formulas checked.
+pdf110-equations-6-8.png	110	Squared expressions (6),(7) and equation (8)	kept	Complete; every cell, formula and label checked.
+pdf110-equations-9-11.png	110	Elimination arrays (9),(10),(11)	kept	Complete; positive 2 in (11) matches algebra, unlike the original footnote sign.
+pdf110-equations-12-13-alpha.png	110	Arrays (12),(13),alpha	kept	Complete; all coefficients and labels checked against scan and algebra.
+pdf111-equations-14-16.png	111	Squared expressions (14),(15) and equation (16)	kept	Complete; all cells, formulas, signs and labels checked.
+pdf111-equations-17-18-beta.png	111	Equations (17),(18),beta	kept	Complete; every cell and formula matches the scan.
+pdf111-equations-19-20-gamma.png	111	Elimination arrays (19),(20),gamma	kept	Complete; all coefficients and labels checked against scan and algebra.
+pdf116-equator-ecliptic-projection.png	116	Equator and ecliptic projection with right triangles	kept	All labels and boundaries complete; placement restored left.
+pdf116-half-chord-projection.png	116	Projection of equatorial and ecliptic half chords a,b	kept	All labels and lines complete; placement restored left.
+pdf116-white-orbit-intersection.png	116	White-orbit/equator intersection construction	kept	All nine labels, arcs and lines complete; placement restored left.
+pdf119-chao-cha-table.png	119	Nine-day triangular chao-ch’a table: 45 pairs, headings and ordinals	recropped	Restored complete right border and p’ing labels; all 90 numbers and rules compared with ink.
+pdf159-ming-chord-geometry.png	159	Ming chord/arc construction with labels A through R and intersecting chords.	kept	Existing1760×1320 crop includes every line and all18 labels, no adjoining text, and is legible enlarged. Placement restored beside the closing prose.
+pdf160-third-part-chord-diagram.png	160	Third-arc chord construction, labels A–I and α,β,γ,δ.	recropped	Original asset clipped the lower part of A. Native box440,3710,1450,4510 restores A completely and retains every other label without adjacent prose.
+pdf168-rectangle-derivation-1.png	168	Rectangle area construction, stage 1, including all letter and prime labels	kept	Compared the full native asset with the scan; all edges, internal lines, hatching and labels are present and readable, with no neighboring prose.
+pdf168-rectangle-derivation-2.png	168	Rectangle area construction, stage 2, including all letter and prime labels	kept	Compared the full native asset with the scan; all edges, internal lines, hatching and labels are present and readable, with no neighboring prose.
+pdf168-rectangle-derivation-3.png	168	Rectangle area construction, stage 3, including all letter and prime labels	kept	Compared the full native asset with the scan; all edges, internal lines, hatching and labels are present and readable, with no neighboring prose.
+pdf206-seki-symbolic-notation.png	206	Three algebraic rod groups with v, s, sq and us initials.	kept	All rods and Latin labels checked enlarged against the scan; whole glyphs, no neighbouring text, adequate native resolution.
+pdf209-resultant-columns.png	209	Two boxed columns, D/C at left and B/A at right.	kept	Both complete boxes, divider strokes and all four Latin letters compared enlarged; no neighbouring text.
+pdf210-two-equation-sei-koku.png	210	Two boxed sei/koku product diagrams.	kept	All cells, letters, subscripts, circles and rules compared enlarged. Complete and legible, with no neighbouring prose.
+pdf210-three-equation-columns.png	210	Three boxed columns I/H/G, F/E/D, C/B/A.	kept	All cells, letters, subscripts, circles and rules compared enlarged. Complete and legible, with no neighbouring prose.
+pdf210-three-equation-sei-koku-tables.png	210	Two three-row tables of determinant products and excluded products.	kept	All cells, letters, subscripts, circles and rules compared enlarged. Complete and legible, with no neighbouring prose.
+pdf210-four-equation-columns.png	210	Four boxed columns D through A, with subscripts 4 through 1.	recropped	All cells, letters, subscripts, circles and rules compared enlarged. Recovered clipped left border.
+pdf211-four-equation-products.png	211	Twenty-four products with upright/italic sign coding.	recropped	Remove folio fragments; every product and typeface checked.
+pdf211-shajo-two-equations.png	211	Cross-multiplication diagram of order two.	kept	Whole figure, sei/koku and caption compared enlarged; legible.
+pdf211-shajo-three-equations.png	211	Cross-multiplication diagram of order three.	recropped	Native recrop restores clear top labels; all connections and caption checked.
+pdf211-shajo-diagrams-bottom.png	211	Cross-multiplication diagrams of orders four and five.	recropped	Native recrop restores clipped top labels; all paths, circles and captions checked.
+pdf212-koshiki-tables.png	212	Order-three, order-four and twelve order-five permutation rows, with regular/reverse labels and captions.	kept	Every entry, heading and rule compared to an enlarged native crop; complete and legible with no neighbouring text.
+pdf244-right-triangle-construction.png	244	Circumcircle of right triangle ABC and inscribed rectangle CNKM, with altitude CD.	kept	All seven labels and complete solid and dashed construction lines agree with the enlarged scan; no neighboring text, and resolution is sufficient.
+pdf252-renjutsu-three-circles.png	252	Three successive circles A,B,C tangent to the internal and external circles; centres E,I and projections M,N,H.	recropped	The old image clipped the lower outer-arc/diameter endpoint; native box [400,1550,1440,3430] includes the entire drawing and all labels without adjacent text.
+pdf253-successive-circles.png	253	Four successive tangent circles and one hatched predecessor between E and I; gap s.	kept	Full boundaries, hatching and all labels match the enlarged scan; sufficient resolution and no text contamination.
+pdf255-segment-inscribed-circles.png	255	Successive circles A1–A4 within a circular segment, sagitta s, external circle label.	kept	Every circle, chord, label and outer boundary is present and legible, with no adjoining text.
+pdf256-line-tangent-successive-circles.png	256	Circle I and a decreasing chain A1, A2, A3 and a smaller circle tangent to a straight line.	recropped	Replaced edge-tight baseline crop with native (315,3250)-(1935,3995), preserving both endpoints and all boundaries and labels.
+pdf257-crown-inscribed-circles.png	257	Crown of six successive circles A1–A6 between an external circle and I.	kept	All seven labelled circles and the full outer boundary are legible and complete without adjoining text.
+pdf263-ellipse-describer.png	263	Perspective drawing of the ellipse-describer board, two pins and adjustable groove.	kept	All board corners, pins and groove lines are complete and legible, with no text contamination.
+pdf264-ellipse-focal-chord.png	264	Ellipse axes, foci F1/F2, sagitta AD and chord PP-prime with focal segments.	recropped	Native crop (500,3230)-(1900,4025) restores clipped B-prime and excludes ink above; all remaining labels and boundaries are complete.
+pdf267-external-circles-projection-pair.png	267	Four equal external circles, an internally tangent circle and the auxiliary rectangle projection construction.	recropped	Native (1570,1940)-(3120,3000) removes prose fragments above and retains every boundary and label.
+pdf269-sphere-cylinder-projection.png	269	Compound sphere/cylinder projection, ellipse and external circles with auxiliary circles, rectangle and Greek dimensions.	recropped	Native (915,755)-(3030,3045) includes all boundaries; transparent exclusions remove only prose outside the L-shaped figure. All other native pixels are unchanged.
+pdf271-a.png	271	Ellipsoid with shaded meridional strip, axes, tangent and perpendicular.	kept	Complete scan-matching crop; all A,A-prime,B,B-prime,C,C-prime,O,P,P-prime,D labels and tangent endpoints retained. Placement restored to the right.
+pdf293-a.png	293	Three equal chords in a circular segment, diagonal e, perpendicular k, base subdivisions b and c.	kept	Whole arc, endpoints, internal segments and all p,e,k,b,c labels are legible; no neighbouring text. Placement restored to right of derivation.
+pdf300-a.png	300	Split circular wedge with parallel base chords and horizontal section; labels p(n-1),p(r+1),p(r),p2,p1,h,kr,hprime.	kept	All external labels, internal lines and lower endpoints are complete and readable; no adjacent text. Restored left-hand placement.
+pdf301-a.png	301	Oblique plane through opposite wedge endpoints; split diagram with pr,h,hr,qr.	kept	Complete labels, diagonal cut and lower endpoints; no neighbouring text. Restored right-hand placement.
+pdf302-a.png	302	Normal circular wedge construction, base chords p1,p2,p3 and widths x1,x2/2,x3/2,c,c/2.	kept	All curve and vertical boundaries plus top and bottom labels are complete; no adjacent text. Restored left-hand placement.
+pdf303-a.png	303	Circle, diameter d, chord pr and small auxiliary triangle with xr and t.	kept	Entire circle, auxiliary dashed lines, chord endpoints and labels complete. Bottom boundary has a white margin. Restored right-hand placement.
+pdf305-a.png	305	Kurushima odd-square diagonal schematic with A, B, C, D and central cross values	kept	Compared to native scan box [480,1140,1220,1890]; all strokes, labels and extending grid lines are present, no neighboring text.
+pdf306-a.png	306	9-square partial construction, entries1..12 and dotted jump	kept	All entries, borders and dotted jump match the enlarged native scan; no neighboring text, no omitted boundary.
+pdf307-a.png	307	6-square construction marking diagram	kept	All36 cells, stars, open circles and both diagonals present and match native scan; caption typeset separately.
+pdf307-b.png	307	10-square construction marking diagram	kept	All100 cells and all markings match enlarged scan; complete border with narrow margin, caption typeset separately.
+pdf307-c.png	307	14-square construction marking diagram	recropped	Old right edge clips the boundary. Native box [1850,1875,2970,2985] includes every original cell and marking with clean margins; the nine original missing stars remain absent.
+pdf309-a.png	309	Suspended-ordinate diagram with polygonal elements, increments and span/sagitta labels	kept	All labels, curves, hanging endpoints and right extension are complete and agree with enlarged native scan; old crop successfully omits nearby prose.
+pdf311-a.png	311	Two suspended weights and force-line intersection K	kept	Full boundaries, labels A1/A2,B1/B2,W1/W2,K and dashed lines agree with native [1015,360,1535,750].
+pdf311-b.png	311	Equal-horizontal-interval ordinate and polygonal-chord construction	recropped	Native [875,1310,1535,1795] restores the left line endpoint and bottom vertex with margins; no adjacent prose.
+pdf312-a.png	312	Superposed equal-horizontal-step and equal-chord-length diagrams	recropped	Native [410,1210,1470,2105] preserves all labels and braces and removes stray right-edge ink in the old crop.
+pdf317-a.png	317	Five-circle cylinder section with central lens and hatched side regions	kept	All five circles, four tangencies, crossings and hatching agree with enlarged native scan; clean margins and no neighboring text.
+pdf320-a.png	320	Half anchor-ring, moving sphere, contact locus and supporting plane	kept	All ring/sphere/locus labels, curved outlines and plane edges match native [485,3160,1420,3810], with clean margins.
+pdf321-a.png	321	Rolling-circle locus, A/B circles, M/N contact points and caption	kept	Compared to enlarged native region [2040,1540,3020,2220]; complete curves and labels, no neighboring prose.
+pdf321-b.png	321	Perpendicular circular and elliptic cylinders with s1/s2 offsets	kept	Compared to native [2200,3350,3000,4110]; all outlines and labels complete.
+pdf322-a.png	322	Bent cone and curved axis	recropped	Native [460,740,1120,1520] removes text fragment above while retaining all outlines.
+pdf322-b.png	322	Choku-bishi and its three labeled axes	recropped	Native [480,1815,1420,2530] restores the full lower B-prime label.
+pdf322-c.png	322	Tangent rod and circle involute with A/B/A-prime/B-prime/K labels	kept	Native [440,3450,1440,4260] confirms complete lines and all labels.
+pdf323-a.png	323	Intersecting equal cones and suspension string	kept	Compared with native [1430,2370,2245,3180]; complete string, caption and cone boundaries.
+pdf323-b.png	323	Five tangent circles A1–A5, marked spot and oval locus	kept	Compared with native [2250,2410,3020,3200]; all circles, labels and locus complete.
+pdf324-a.png	324	Nested alternating circles 1–8, circle T and loci of K/T	recropped	Native [470,730,1620,2260] includes complete right-hand K label and every circle/ordinal.
+pdf324-b.png	324	Solid formed by four equal cones	recropped	Native [480,2560,1410,3130] excludes neighboring prose and retains the full figure.
+pdf326-a.png	326	Whole ring, sphere and plane contact locus	recropped	Native [490,665,1480,1420] restores full platform corner with margin and excludes upper prose ink.
+pdf326-b.png	326	Ōmura construction group with all lengths and elementary area	recropped	Native [495,3110,2235,4360] retains all three diagrams and labels without preceding-line fragments.
+pdf330-a.png	330	Skew quadrilateral, projections and successive cutting planes	recropped	Native [490,730,1950,1610] restores A and full B, with all internal labels and dashed lines.
+pdf331-a.png	331	One-eighth choku-bishi patch with A/B/C/D/O and successive strips	recropped	Native [1720,680,3040,1925] removes prose at left while retaining all labels and edges.

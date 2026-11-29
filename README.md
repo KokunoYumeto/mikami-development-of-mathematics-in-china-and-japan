@@ -1,12 +1,23 @@
 # Yoshio Mikami, *The Development of Mathematics in China and Japan* (1913)
 
 A complete transcription of the English text of Yoshio Mikami's book (Leipzig: B. G. Teubner, 1913; *Abhandlungen zur
-Geschichte der mathematischen Wissenschaften*, Heft XXX), page by page, with the figures cropped from the scan.
+Geschichte der mathematischen Wissenschaften*, Heft XXX), page by page, with the figures cropped from the scan, and a
+Japanese translation. Both were read a second time against the scan on 28–29 November 2026.
 
-- **Reader:** [mikami1913_en.pdf](mikami1913_en.pdf), 427 pages, with a linked table of contents.
-- **Japanese translation (日本語訳):** [mikami1913_ja.pdf](mikami1913_ja.pdf), 412 pages; LaTeX source [source/mikami1913_ja.tex](source/mikami1913_ja.tex) (XeLaTeX, fonts Noto Serif and Harano Aji Mincho).
-- **LaTeX source:** [source/mikami1913_en.tex](source/mikami1913_en.tex) with the images in `source/img/`.
-  Compile with XeLaTeX (font: Noto Serif); run it twice for the table of contents.
+- **Reader:** [mikami1913_en.pdf](mikami1913_en.pdf), 407 pages, with a linked table of contents: the diplomatic
+  edition, the text as printed, misprints included, without editorial notes.
+- **Reader with notes:** [mikami1913_en-notes.pdf](mikami1913_en-notes.pdf), 422 pages: the same text with the second
+  pass's editorial notes on the misprints and the marks [? …] of readings not decided.
+- **Japanese translation (日本語訳):** [mikami1913_ja.pdf](mikami1913_ja.pdf), 401 pages, without notes, and
+  [mikami1913_ja-notes.pdf](mikami1913_ja-notes.pdf), 405 pages, with them; LaTeX sources
+  [source/mikami1913_ja.tex](source/mikami1913_ja.tex) and [source/mikami1913_ja-notes.tex](source/mikami1913_ja-notes.tex)
+  (XeLaTeX, fonts Noto Serif and Harano Aji Mincho).
+- **LaTeX source:** [source/mikami1913_en.tex](source/mikami1913_en.tex) and
+  [source/mikami1913_en-notes.tex](source/mikami1913_en-notes.tex) with the images in `source/img/`.
+  Compile with XeLaTeX (font: Noto Serif); run it three times for the table of contents and the references.
+- **Records of the second pass:** [second-pass-20261129/](second-pass-20261129/): every correction with its old and new
+  text, reason and evidence ([CORRECTIONS.tsv](second-pass-20261129/CORRECTIONS.tsv)), the second readings, the checks
+  and the decisions.
 
 ## Contents
 
@@ -22,8 +33,7 @@ magic squares, the catenary, Hagiwara, the skew surface, and a notice of histori
 
 Transcribed from a scan of the University of Michigan copy digitized by Google (366 PDF pages). Each page of the reader
 starts with a grey line giving the PDF page and the printed page number, so passages can be checked against the scan.
-Running heads, page numbers and the scanner's marks are left out of the text; readings that could not be decided are
-marked [? …].
+Running heads, page numbers and the scanner's marks are left out of the text.
 
 PDF pages 1–269 were AI-transcribed with OpenAI models in June–August 2026 and collated against the scan by the
 transcribing model. PDF pages 270–366 were AI-transcribed by Claude Opus 5.5 (Anthropic) at effort max, Message Batches API, in October 2026 from the scan,
@@ -31,10 +41,31 @@ page image by page image, and compared word for word with the Internet Archive t
 
 The Japanese translation follows the English text page by page and keeps Mikami's romanization of names and titles. Pages 1–269 were AI-translated with OpenAI models in June–August 2026, pages 270–366 by Claude Opus 5.5 (Anthropic) at effort max, Message Batches API, in October 2026.
 
+**The second pass (28–29 November 2026).** Every page of the English was read a second time against the scan by
+GPT-6.0 Astra (OpenAI) in ChatGPT Pro mode: the words, romanization and punctuation, every Chinese and Japanese
+character, every formula and table, and the figures, of which 36 of the 113 images were cropped anew from the scan
+(3 of them new; [FIGURES.tsv](second-pass-20261129/FIGURES.tsv)). The Japanese translation was then read
+against the corrected English. Each of the 1,085 English and 2,362 Japanese correction records was read a second time;
+the records are an edit history, so a later refinement counts as a record of its own. Mikami's spelling, romanization
+and misprints are kept as printed; where a misprint would mislead the reader, the second pass explains it in a note.
+
+**Two readers in each language.** The readers `mikami1913_en.pdf` and `mikami1913_ja.pdf` are the diplomatic edition:
+the text as printed and its translation, without notes. The readers with notes add, in each language, the second
+pass's 136 editorial footnotes (numbered E1, E2, …), its 81 notes in the text (75 paragraphs and 6 in small type), its
+32 notes on misprints and on the scanned copy (its labels, stamps and shelfmarks), and the transcriber's 10 marks [? …]
+of readings not decided. These notes are AI writing. The diplomatic sources are made from the sources with notes by
+[mikami_diplomatic_20261129.py](second-pass-20261129/diplomatic/mikami_diplomatic_20261129.py), which removes each
+note by its markup, takes the spacing around it from the text the second pass received (commit `aa7a742` of this
+repository), and checks that no text of the transcription is lost; [REMOVALS_en.tsv](second-pass-20261129/diplomatic/REMOVALS_en.tsv)
+and [REMOVALS_ja.tsv](second-pass-20261129/diplomatic/REMOVALS_ja.tsv) list every removal. The sources with notes are
+the second pass's own, with a closing paragraph on the second pass and one layout fix: the title blocks get the line
+spacing of their own size ([mikami_final_sources_20261129.py](second-pass-20261129/diplomatic/mikami_final_sources_20261129.py)).
+
 ## Status
 
-The transcription and the Japanese translation cover the whole book (all 366 scan pages). No human reader has checked
-them in full, and errors may remain.
+The transcription and the Japanese translation cover the whole book (all 366 scan pages) and have been read twice
+against the scan, the second time on 28–29 November 2026. No human reader has checked them in full, and errors may
+remain.
 
 ## Rights
 

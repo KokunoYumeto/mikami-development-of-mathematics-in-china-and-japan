@@ -1,0 +1,171 @@
+{
+  "time_utc": "2026-11-29 18:49:03 UTC",
+  "reviewer": "GPT-6 Astra, ChatGPT Pro mode, this run",
+  "scope": "Artifact and record consistency; visual verdicts remain the reviewer’s recorded judgments.",
+  "page_reviews": {
+    "en": 366,
+    "ja": 366,
+    "ordered_commits": 732,
+    "start_utc": "2026-11-28 22:38:16 UTC",
+    "english_completed_utc": "2026-11-29 05:27:23 UTC",
+    "japanese_completed_utc": "2026-11-29 08:48:12 UTC"
+  },
+  "corrections": {
+    "total": 3447,
+    "by_language": {
+      "en": 1085,
+      "ja": 2362
+    },
+    "by_kind": {
+      "character": 31,
+      "figure": 84,
+      "formula": 149,
+      "misprint of the original noted": 370,
+      "reading": 202,
+      "structure": 120,
+      "table": 105,
+      "translation": 1621,
+      "typesetting": 765
+    },
+    "second_read_status": {
+      "confirmed": 3197,
+      "amended": 242,
+      "withdrawn": 8
+    },
+    "confidence": {
+      "high": 3396,
+      "medium": 51
+    },
+    "current_row_digests_verified": 3447,
+    "category_digest_migrations_verified": 15
+  },
+  "check_events": {
+    "total": 1030,
+    "unique_ids": 1030,
+    "by_type": {
+      "computation or formal certificate": 443,
+      "carried as background without fault found": 105,
+      "refuted, with the refined statement's id": 12,
+      "targeted proof check": 225,
+      "used and rechecked in this run": 242,
+      "independent re-proof": 3
+    },
+    "mathematical_correction_pages_with_event_records": 182,
+    "event_metadata_migrations_verified": 10
+  },
+  "source_replay": {
+    "en": {
+      "changes_replayed": 1049,
+      "recorded_line_numbers_verified": 1049,
+      "exact_text_match_after_input_newline_normalization": true,
+      "source_sha256": "cf1b7c342acd076bcfbe1a6de3fddb249714f23c391c5fb0a490afcdd81d7744",
+      "all_original_macro_names_retained": true,
+      "original_literal_labels_retained": 0,
+      "required_assets_referenced": 113
+    },
+    "ja": {
+      "changes_replayed": 2360,
+      "recorded_line_numbers_verified": 2360,
+      "exact_text_match_after_input_newline_normalization": true,
+      "source_sha256": "5ad110f386ff19fcc857a61465807eb5384952efa1959b5b58d40984c41c8c99",
+      "all_original_macro_names_retained": true,
+      "original_literal_labels_retained": 0,
+      "required_assets_referenced": 113
+    }
+  },
+  "unchanged_notices": {
+    "en": {
+      "titlepage": true,
+      "original_copyright_page": true,
+      "edition_notes_and_rights": true,
+      "comparison": "exact text after input newline normalization",
+      "scan_markers": 364,
+      "blank_scans_without_markers": [
+        4,
+        8
+      ]
+    },
+    "ja": {
+      "titlepage": true,
+      "original_copyright_page": true,
+      "edition_notes_and_rights": true,
+      "comparison": "exact text after input newline normalization",
+      "scan_markers": 364,
+      "blank_scans_without_markers": [
+        4,
+        8
+      ]
+    }
+  },
+  "original_archive": {
+    "sha256": "011d7a42b38de4d3f9f8597c8030b24a66008cb758f6b8c0f40c9fae58d5f70b",
+    "manifest_entries_reverified": 546
+  },
+  "figures": {
+    "total": 113,
+    "original_names_retained": 110,
+    "by_verdict": {
+      "recropped": 35,
+      "kept": 77,
+      "replaced": 1
+    },
+    "changed_original_assets": 33,
+    "new_assets": [
+      "pdf001-teubner-spine-mark.png",
+      "pdf002-michigan-bookplate.png",
+      "pdf102-zero-symbol.png"
+    ]
+  },
+  "unchanged_supplied_files": {
+    "count": 77,
+    "scope": "Required edition figures only, under decision D001."
+  },
+  "pdfs": {
+    "en": {
+      "reader_pages": 419,
+      "pdf_sha256": "698cab1feacb1de46e1f662a679926c7a42c3d65f5b6843a74905d9769f4eee5",
+      "final_build": "build_logs/en_13.json",
+      "source_sha256": "cf1b7c342acd076bcfbe1a6de3fddb249714f23c391c5fb0a490afcdd81d7744",
+      "stable_references": true,
+      "overfull_count": 1,
+      "maximum_overfull_pt": 1.09586,
+      "over_2pt": 0,
+      "over_10pt": 0,
+      "missing_glyphs": 0,
+      "selected_visual_passes": 245,
+      "chapter_openings": 47,
+      "image_pages": 75,
+      "index_pages": 54,
+      "outline_entries": 50
+    },
+    "ja": {
+      "reader_pages": 405,
+      "pdf_sha256": "8fff2d8e8b6f2dc55cb5232488a021f233d3a1319b3a328458fbe7b948eda570",
+      "final_build": "build_logs/ja_11.json",
+      "source_sha256": "5ad110f386ff19fcc857a61465807eb5384952efa1959b5b58d40984c41c8c99",
+      "stable_references": true,
+      "overfull_count": 1,
+      "maximum_overfull_pt": 1.09586,
+      "over_2pt": 0,
+      "over_10pt": 0,
+      "missing_glyphs": 0,
+      "selected_visual_passes": 235,
+      "chapter_openings": 47,
+      "image_pages": 74,
+      "index_pages": 49,
+      "outline_entries": 50
+    }
+  },
+  "structured_files_parsed": 32,
+  "privacy": {
+    "text_files": 122,
+    "pdf_files": 2,
+    "image_metadata_files": 113,
+    "findings": []
+  },
+  "recurrence": {
+    "repeated_literal_fragments": 894,
+    "named_families": 27
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,408 @@
+language	reader_page	scan_page	reasons	pdf_sha256	date_utc	verdict	finding
+ja	1	0	distributed sample/front or end matter	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	2	0	distributed sample/front or end matter	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	3	0	distributed sample/front or end matter	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	4	1	figure or glyph crop	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	5	2	figure or glyph crop	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	6	3		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	7	5	figure or glyph crop	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	8	6		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	9	7		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	10	9		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	11	10		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	12	11		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	13	12		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	14	13		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	15	14		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	16	15	chapter opening; distributed sample/front or end matter	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	17	16		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	18	17	figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	19	18	chapter opening	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	20	19	figure or glyph crop	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	21	20		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	22	21		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	23	22	chapter opening	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	24	23		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	25	24		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	26	25		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	27	26		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	28	27		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	29	28		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	30	29		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	31	30	distributed sample/front or end matter	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	32	31		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	33	32	side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	34	33	side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	35	34	side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	36	35	side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	37	36		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	38	37		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	39	38		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	40	39	chapter opening	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	41	40	vector layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	42	41	figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	43	42	figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	44	43	figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	45	44	figure or glyph crop	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	46	45	figure or glyph crop; distributed sample/front or end matter	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	47	46		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	48	47	chapter opening	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	49	48		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	50	49		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	51	50	figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	52	51	chapter opening	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	53	52		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	54	53		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	55	54		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	56	55		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	57	56		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	58	57	figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	59	58		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	60	59		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	61	60	chapter opening; distributed sample/front or end matter	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	62	61		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	63	62		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	64	63		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	65	64		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	66	65		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	67	66		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	68	67	chapter opening	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	69	68	side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	70	69		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	71	70	chapter opening	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	72	71		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	73	72		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	74	73		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	75	74		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	76	75	chapter opening; distributed sample/front or end matter	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	77	76		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	78	77	chapter opening	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	79	78		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	80	79	side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	81	80		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	82	81		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	83	82		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	84	83	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	85	84		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	86	85	figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	87	86	figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	88	87	figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	89	88	figure or glyph crop	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	90	89	figure or glyph crop; targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	91	90	figure or glyph crop; distributed sample/front or end matter	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	92	91	figure or glyph crop	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	93	92		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	94	93	chapter opening	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	95	94		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	96	95	figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	97	96	figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	98	97		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	99	98	chapter opening	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	100	99	figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	101	100	figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	102	101	figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	103	102	figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	104	103	chapter opening	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	105	104	figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	106	105	figure or glyph crop; distributed sample/front or end matter; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	107	106		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	108	107	figure or glyph crop	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	109	108	figure or glyph crop	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	110	109	figure or glyph crop	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	111	110	figure or glyph crop	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	112	110		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	113	111	figure or glyph crop	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	114	112	chapter opening	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	115	113		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	116	114		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	117	115		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	118	116	figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	119	117		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	120	118		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	121	119	figure or glyph crop	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	122	120	distributed sample/front or end matter	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	123	121		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	124	122	chapter opening	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	125	123	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f	2026-11-29 17:12:01 UTC	pass	Rerendered after extending the note dispatcher: the two 編集注 paragraphs now sit beside the relevant displays without orphan markers. Mikami’s original notes are restored to 1), 2), 3), agreeing with the native footnote band. Formula arrays and margins are clear.
+ja	126	124		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	127	125		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	128	126	chapter opening	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	129	127		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	130	128		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	131	129		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	132	130		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	133	131		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	134	132	side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	135	133		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	136	134	chapter opening	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	137	135	distributed sample/front or end matter	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	138	136		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	139	137		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	140	138		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	141	139		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	142	140		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	143	141		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	144	142	chapter opening	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	145	143		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	146	144	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	147	145		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	148	146		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	149	147	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	150	148	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	151	149	chapter opening	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	152	150	distributed sample/front or end matter	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	153	151		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	154	152		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	155	153		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	156	154		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	157	155		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	158	156	chapter opening	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	159	157		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	160	158		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	161	159	figure or glyph crop; targeted layout; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f	2026-11-29 17:05:54 UTC	pass	Complete page image inspected. Figure and labels are clear; three original notes precede independent editorial E1 and original note 4). Series fit without collisions.
+ja	162	160	figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	163	161	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	164	162	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	165	163	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	166	164		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	167	165	distributed sample/front or end matter	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	168	166		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	169	167		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	170	168	figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	171	169	side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	172	170	chapter opening	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	173	171		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	174	172		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	175	173		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	176	174		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	177	175		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	178	176		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	179	177		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	180	178		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	181	179		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	182	180	distributed sample/front or end matter	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	183	181	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	184	182		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	185	183		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	186	184		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	187	185		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	188	186		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	189	187		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	190	188		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	191	189		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	192	190		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	193	191		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	194	192	chapter opening	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	195	193		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	196	194		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	197	195	distributed sample/front or end matter	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	198	196		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	199	197		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	200	198	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	201	199	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	202	200	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	203	201		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	204	202		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	205	203		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	206	204		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	207	205	chapter opening	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	208	206	figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	209	207	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	210	208	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	211	209	figure or glyph crop; targeted layout; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f	2026-11-29 17:06:31 UTC	pass	Complete page images inspected. Equations, tags, glyph blocks, two cylinder/locus figures and labels are clear; original footnote 1) remains independent of E1, with no clipping or collisions.
+ja	212	210	figure or glyph crop; distributed sample/front or end matter; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	213	211	figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	214	211	figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	215	212	figure or glyph crop	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	216	213		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	217	214	chapter opening	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	218	215		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	219	216		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	220	217	chapter opening	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	221	218		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	222	219		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	223	220	chapter opening	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	224	221	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	225	222		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	226	223		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	227	224	chapter opening	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	228	225	distributed sample/front or end matter	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	229	225	distributed sample/front or end matter	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	230	226		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	231	227	chapter opening; targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	232	228	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	233	229	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	234	230	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	235	231	chapter opening; targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	236	232		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	237	233		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	238	234		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	239	235		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	240	236	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	241	237	chapter opening	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	242	238		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	243	239		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	244	240	distributed sample/front or end matter	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	245	241		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	246	242		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	247	243	chapter opening	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	248	244	figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	249	244	side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	250	245	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	251	246	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	252	247		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	253	247		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	254	248		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	255	249		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	256	250	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	257	251	chapter opening	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	258	252	chapter opening; figure or glyph crop; targeted layout; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	259	253	figure or glyph crop; targeted layout; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	260	254	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	261	255	figure or glyph crop; targeted layout; distributed sample/front or end matter; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	262	256	figure or glyph crop; targeted layout; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	263	257	chapter opening; figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	264	258	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	265	259	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	266	260		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	267	261	chapter opening	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	268	262		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	269	263	chapter opening; figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	270	264	figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	271	265		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	272	266		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	273	267	figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	274	268	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	275	269	figure or glyph crop; vector layout; targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	276	270	chapter opening; distributed sample/front or end matter	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	277	271	figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	278	272		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	279	273		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	280	274	chapter opening	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	281	275		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	282	276	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	283	277	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	284	278	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	285	279	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	286	280		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	287	281		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	288	282	chapter opening	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	289	283		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	290	284	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	291	285	targeted layout; distributed sample/front or end matter	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	292	286	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	293	287	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	294	288	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	295	289	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	296	290	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	297	291	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	298	292		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	299	293	figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	300	294		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	301	295	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	302	296	targeted layout; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	303	297		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	304	298	chapter opening	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	305	299		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	306	300	figure or glyph crop; targeted layout; distributed sample/front or end matter; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	307	301	figure or glyph crop; targeted layout; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	308	302	figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	309	303	figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	310	304	chapter opening	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	311	305	figure or glyph crop; targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	312	306	figure or glyph crop; targeted layout; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	313	307	figure or glyph crop; targeted layout; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	314	308	chapter opening	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	315	309	figure or glyph crop; targeted layout; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	316	310		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	317	311	figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	318	312	figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	319	313		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	320	314		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	321	315	chapter opening; distributed sample/front or end matter	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	322	316		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	323	317	figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	324	318		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	325	319		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	326	320	figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	327	321	figure or glyph crop; targeted layout; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f	2026-11-29 17:06:31 UTC	pass	Complete page images inspected. Equations, tags, glyph blocks, two cylinder/locus figures and labels are clear; original footnote 1) remains independent of E1, with no clipping or collisions.
+ja	328	322	figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	329	323	figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	330	324	figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	331	325	chapter opening	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	332	326	figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	333	327	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	334	328		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	335	328		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	336	329	chapter opening	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	337	330	figure or glyph crop; targeted layout; distributed sample/front or end matter; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	338	331	figure or glyph crop; side-by-side layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	339	332		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	340	332		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	341	333		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	342	334		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	343	335	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	344	336	chapter opening	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	345	337		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	346	338		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	347	339		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	348	340		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	349	341		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	350	342		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	351	343	targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	352	344		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	353	345	index; distributed sample/front or end matter	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	354	345	index; distributed sample/front or end matter	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	355	345	index; distributed sample/front or end matter	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	356	346	index	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	357	346	index	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	358	346	index	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	359	347	index	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	360	347	index	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	361	347	index	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	362	348	index	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	363	348	index	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	364	348	index	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	365	349	index	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	366	349	index	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	367	349	index	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	368	350	index	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	369	350	index	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	370	350	index	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	371	351	index	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	372	351	index	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	373	351	index	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	374	352	index	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	375	352	index	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	376	352	index	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	377	353	index	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	378	353	index	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	379	353	index	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	380	354	index; targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	381	354	index; targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	382	354	index; targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	383	355	index	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	384	355	index	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	385	355	index	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	386	356	index	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	387	356	index	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	388	356	index	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	389	357	index; targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	390	357	index; targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	391	357	index; targeted layout	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	392	358	index	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	393	358	index	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	394	358	index	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	395	359	index	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	396	359	index	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	397	359	index	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	398	360	index; distributed sample/front or end matter	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	399	360	index; distributed sample/front or end matter	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	400	360	index; distributed sample/front or end matter	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	401	361	index	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	402	362		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	403	363		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	404	364		ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	405	365	distributed sample/front or end matter	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	406	366	distributed sample/front or end matter	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			
+ja	407	366	distributed sample/front or end matter	ba5717fcb97e28eaef6de5bfe58a0364ec1b8fb3deaad737984e52e1d1bdc60f			

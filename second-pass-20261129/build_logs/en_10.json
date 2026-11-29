@@ -1,0 +1,23 @@
+{
+  "language": "en",
+  "run": 10,
+  "time_utc": "2026-11-29 18:08:11 UTC",
+  "exit_code": 0,
+  "source_sha256": "52b3a30592c8531d820c4618acf309d0ec1a1795186f7e3c9f9e8a1512f2f8a5",
+  "overfull": [
+    {
+      "box": "h",
+      "pt": 1.09586,
+      "source_line": 9066,
+      "scan_page": 286,
+      "context": "Overfull \\hbox (1.09586pt too wide) in paragraph at lines 9066--9081\n [] \n []\n\n\n\n[297\n\n]\n\n[298\n\n]\n\n[299\n\n]\n\n[300\n\n]\n\n[301\n\n]\n\n[302\n\n]\n\n[303\n\n]\nFile: img/pdf293-a.png Graphic file (type bmp)\n<img/pdf293-a.png>\n\n\n[304\n\n]\n\n[305\n\n]\n\n[306\n\n]\nUnderfull \\hbox (badness 7869) in paragraph at lines 9560--9561\n[]\\TU/NotoSerif(0)/m/n/10.95 The fifth term is $\\OMS/cmsy/m/n/10.95 ^^@\\OT1/cmr\n/m/n/10.95 (\\OML/cmm/m/it/10.95 B \\OMS/cmsy/m/n/10.95 ^^@\n []\n\n\n\n[307\n\n]\n\n[308\n\n]\n\n[309\n\n]\n\n[310\n\n]\nFile: img/pdf300-a.png Graphic file (type bmp)\n<img/pdf300-a.png>\n\n\n[311\n\n]\nFile: img/pdf301-a.png Graphic file (type bmp)\n<img/pdf301-a.png>\n\n\n[312\n\n]\nFile: img/pdf302-a.png Graphic file (type bmp)\n<img/pdf302-a.png>\n\n\n[313\n\n]\nFile: img/pdf303-a.png Graphic file (type"
+    }
+  ],
+  "overfull_count": 1,
+  "over_2pt": 0,
+  "over_10pt": 0,
+  "missing_characters": [],
+  "warnings": [],
+  "reference_sha256": "8ce1134a719af17dc6a57607a3613bf55e0ad076aadc23128b1062194f340bda",
+  "references_equal_previous_pass": false
+}

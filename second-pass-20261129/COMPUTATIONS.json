@@ -1,0 +1,306 @@
+{
+  "page016": {
+    "examples": {
+      "1": true,
+      "2": true,
+      "10": true,
+      "11": true,
+      "12": true,
+      "13": true,
+      "20": true,
+      "21": true,
+      "24": true,
+      "25": true,
+      "26": true,
+      "50": true,
+      "51": true,
+      "59": true,
+      "60": true
+    },
+    "period": 60,
+    "printed_stem_count": 9,
+    "printed_branch_count": 12
+  },
+  "page017": {
+    "row_column_diagonal_sums": [
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15
+    ],
+    "entries": "1 through 9 exactly once"
+  },
+  "page019": {
+    "nine_times_nine": 81,
+    "three_squared_plus_four_squared": 25,
+    "five_squared": 25
+  },
+  "page022": {
+    "separation": 119000,
+    "summer_diameter": 238000,
+    "summer_circumference_at_pi_3": 714000,
+    "winter_diameter": 476000,
+    "winter_circumference_at_pi_3": 1428000,
+    "121.75_times_3": "1461/4",
+    "division": "952000/1461",
+    "scaled_dividend": 952000,
+    "scaled_divisor": 1461
+  },
+  "page025": {
+    "gcd_49_91": 7,
+    "reduced_fraction": "7/13",
+    "mixed_number_counterexample_printed": "1/4",
+    "mixed_number_counterexample_proposed": "1/6",
+    "unit_semicircle_rule": "3/2",
+    "unit_semicircle_exact": "pi/2"
+  },
+  "page026": {
+    "string_weights": "83/15",
+    "unit_fraction_sum_1_through_11": "83711/27720",
+    "field_breadth": "11/6",
+    "field_length": "1440/11",
+    "scaled_dividend": 1440,
+    "scaled_divisor": 11
+  },
+  "page029": {
+    "tapered_end_solid": "84",
+    "wedge": "5000",
+    "checked_by": "exact integration via Simpson for quadratic section areas"
+  },
+  "page030": {
+    "runner_distance": 250,
+    "dog_further_distance": "750/7",
+    "purchase_cases": [
+      {
+        "persons": "7",
+        "price": "53",
+        "printed_price_expression": "64",
+        "stage3_printed_numerator": 45,
+        "correct_numerator": 53
+      },
+      {
+        "persons": "9",
+        "price": "70",
+        "printed_price_expression": "96",
+        "stage3_printed_numerator": 165,
+        "correct_numerator": 210
+      }
+    ]
+  },
+  "page032": {
+    "deficiency": "3/2",
+    "surplus": "7/4",
+    "days": "32/13",
+    "height_feet": "63/13",
+    "corn_solution": [
+      "37/4",
+      "17/4",
+      "11/4"
+    ]
+  },
+  "page035": {
+    "cows_sheep_hogs": [
+      1200,
+      500,
+      300
+    ],
+    "column_totals_left_to_right": [
+      -600,
+      0,
+      1000
+    ]
+  },
+  "page036": {
+    "vine_length": 29,
+    "pond_depth": "12",
+    "reed_length": "13",
+    "string_length": "73/6",
+    "pole_length": "101/2",
+    "printed_pole_length": 55,
+    "wood_diameter": "13/5"
+  },
+  "page037": {
+    "first_door_breadth": "14/5",
+    "first_door_height": "48/5",
+    "second_door_dimensions": [
+      6,
+      8,
+      10
+    ],
+    "bamboo_break_height": "91/20"
+  },
+  "page038": {
+    "rates": [
+      "29",
+      "20",
+      "21"
+    ],
+    "oblique_walk": "29/2",
+    "east_walk": "21/2",
+    "square_village_distance": "2000/3",
+    "rectangular_town_distance": "21/20",
+    "square_town_side": 250
+  },
+  "page040": {
+    "stanza_ideographs": 1827,
+    "wheel_revolutions_at_1800_feet_per_mile": "1620000/11",
+    "yin_in_hu": 100000000,
+    "shih_weight_in_grains": 4608000,
+    "hu_capacity_in_grains": 60000000,
+    "i": 100000000
+  },
+  "page062": {
+    "sqrt_075": "0.86602540378443864676372317075293618347140262690519",
+    "first_complement_correct": "0.1339746",
+    "first_complement_printed": "0.1339946",
+    "dodecagon_squared_side_micro_units": "6698729836129/25",
+    "dodecagon_truncated": 267949193445,
+    "apothem12": "965925.82615786291025988122899836445920038240559188",
+    "next_squared_side_using_printed_inputs": "6814834946689/100",
+    "next_integer_part": 68148349466,
+    "next_integer_part_printed": 68148349446,
+    "apothem24": "991444.86111861006508658057004148268055412774892455",
+    "last_complement_correct": "42776/5",
+    "last_complement_printed": "42976/5"
+  },
+  "page063": {
+    "squared_side48_from_consistent_previous_inputs": "855513940677/50",
+    "squared_side96": "214107700623/50",
+    "roots": [
+      "130806.26442567649443301706899609023413310174813646",
+      "65438.169381485604024684232240069442565182104047522"
+    ],
+    "apothem48": "997858.92304310733161532382166261718306856578363275",
+    "products": [
+      3139344000000,
+      3141024000000
+    ],
+    "required_conversion_divisor": 10000000000,
+    "area96": "196209/625",
+    "area192": "196314/625",
+    "twice_difference": "42/125",
+    "upper_area": "196419/625",
+    "pi_approximation": "157/50"
+  },
+  "page064": {
+    "pi_interval_midpoint": 3.141592653589793,
+    "pi_interval_width": 8.618617454504425e-30,
+    "printed_bounds_certified": true,
+    "355_over_113": 3.1415929203539825,
+    "355_over_113_error_interval": [
+      2.667641890624223e-07,
+      2.667641890624223e-07
+    ],
+    "22_over_7": 3.142857142857143,
+    "method": "Machin identity with exact rational alternating-series remainder bounds"
+  },
+  "page068": {
+    "first_triangle_sides": [
+      "287/20",
+      "246/5",
+      "205/4"
+    ],
+    "first_product": "35301/50",
+    "first_printed_surplus": "603/20",
+    "first_required_surplus": "369/10",
+    "first_printed_cubic_residual": "-94641981/42880",
+    "second_required_difference": "11/10",
+    "second_printed_difference": "1/10",
+    "second_residual_at_printed_difference": "-40737441/5",
+    "second_consistent_sides": [
+      "143/10",
+      "462/5",
+      "187/2"
+    ]
+  },
+  "page082": {
+    "coprime_cases": 6817,
+    "modulus_range": "2 <= m < 150",
+    "invariants": [
+      "a*v+b*u=m",
+      "u=a*R (mod m)",
+      "v=-b*R (mod m)"
+    ],
+    "initial_cells": "left (a,b)=(1,0), right (u,v)=(R,m)",
+    "terminal_inverse": "a in upper-left when u=1",
+    "printed_wrong_cell": "left under"
+  },
+  "page083": {
+    "concurrence_days": 555180,
+    "years": "1520",
+    "months": "18800",
+    "cycles": "9253",
+    "rice_scaled_share": 24600,
+    "rice_scaled_period": 246510,
+    "rice_total": 738,
+    "rice_local_measure_counts": [
+      296,
+      223,
+      182
+    ],
+    "keg": {
+      "A": "9152/125",
+      "A_prime": "42",
+      "B": "69/50",
+      "C": "48/25",
+      "D": "20601/2500",
+      "D_prime": "672/25",
+      "lower_volume": "4576/2625",
+      "printed_upper_volume": "981/3200",
+      "printed_cylinder_depth": "688733/370440",
+      "water_surface_diameter": "69/40",
+      "corrected_upper_volume": "10791/8000",
+      "corrected_cylinder_depth": "9445/2646"
+    }
+  },
+  "page086": {
+    "printed_tenth_degree_residual_at_9": 4427956206,
+    "correct_geometric_cubic": "x^3+a*x^2-4*a*b^2=0",
+    "diameter": 9,
+    "circumference_with_pi_3": 27,
+    "original_timbers": 153,
+    "remaining_timbers": 117,
+    "payments_interest_before_month_end_payment": [
+      {
+        "month": 1,
+        "due": "503250",
+        "payment": "100000",
+        "balance": "403250"
+      },
+      {
+        "month": 2,
+        "due": "3246969/8",
+        "payment": "100000",
+        "balance": "2446969/8"
+      },
+      {
+        "month": 3,
+        "due": "4925748597/16000",
+        "payment": "100000",
+        "balance": "3325748597/16000"
+      },
+      {
+        "month": 4,
+        "due": "6694731925761/32000000",
+        "payment": "100000",
+        "balance": "3494731925761/32000000"
+      },
+      {
+        "month": 5,
+        "due": "7034895366556893/64000000000",
+        "payment": "100000",
+        "balance": "634895366556893/64000000000"
+      },
+      {
+        "month": 6,
+        "due": "1278044372879025609/128000000000000",
+        "payment": "1278044372879025609/128000000000000",
+        "balance": "0"
+      }
+    ]
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "language": "ja",
+  "run": 5,
+  "time_utc": "2026-11-29 17:09:57 UTC",
+  "exit_code": 0,
+  "source_sha256": "15f8a240805790250fbd8d685af6aa2102ca7c20fb5283e7e0870eeeaa571933",
+  "overfull": [
+    {
+      "box": "h",
+      "pt": 1.39063,
+      "source_line": 15,
+      "scan_page": null,
+      "context": "Overfull \\hbox (1.39063pt too wide) detected at line 15\n []\\TU/NotoSerif(0)/m/n/10.95 103\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 16\n []\\TU/NotoSerif(0)/m/n/10.95 113\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 17\n []\\TU/NotoSerif(0)/m/n/10.95 123\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 18\n []\\TU/NotoSerif(0)/m/n/10.95 127\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 19\n []\\TU/NotoSerif(0)/m/n/10.95 135\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 20\n []\\TU/NotoSerif(0)/m/n/10.95 143\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 21\n []\\TU/NotoSerif(0)/m/n/10.95 150\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 22\n []\\TU/NotoSerif(0)/m/"
+    },
+    {
+      "box": "h",
+      "pt": 1.39063,
+      "source_line": 16,
+      "scan_page": null,
+      "context": "Overfull \\hbox (1.39063pt too wide) detected at line 16\n []\\TU/NotoSerif(0)/m/n/10.95 113\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 17\n []\\TU/NotoSerif(0)/m/n/10.95 123\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 18\n []\\TU/NotoSerif(0)/m/n/10.95 127\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 19\n []\\TU/NotoSerif(0)/m/n/10.95 135\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 20\n []\\TU/NotoSerif(0)/m/n/10.95 143\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 21\n []\\TU/NotoSerif(0)/m/n/10.95 150\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 22\n []\\TU/NotoSerif(0)/m/n/10.95 157\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 24\n []\\TU/NotoSerif(0)/m/"
+    },
+    {
+      "box": "h",
+      "pt": 1.39063,
+      "source_line": 17,
+      "scan_page": null,
+      "context": "Overfull \\hbox (1.39063pt too wide) detected at line 17\n []\\TU/NotoSerif(0)/m/n/10.95 123\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 18\n []\\TU/NotoSerif(0)/m/n/10.95 127\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 19\n []\\TU/NotoSerif(0)/m/n/10.95 135\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 20\n []\\TU/NotoSerif(0)/m/n/10.95 143\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 21\n []\\TU/NotoSerif(0)/m/n/10.95 150\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 22\n []\\TU/NotoSerif(0)/m/n/10.95 157\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 24\n []\\TU/NotoSerif(0)/m/n/10.95 171\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 25\n []\\TU/NotoSerif(0)/m/"
+    },
+    {
+      "box": "h",
+      "pt": 1.39063,
+      "source_line": 18,
+      "scan_page": null,
+      "context": "Overfull \\hbox (1.39063pt too wide) detected at line 18\n []\\TU/NotoSerif(0)/m/n/10.95 127\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 19\n []\\TU/NotoSerif(0)/m/n/10.95 135\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 20\n []\\TU/NotoSerif(0)/m/n/10.95 143\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 21\n []\\TU/NotoSerif(0)/m/n/10.95 150\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 22\n []\\TU/NotoSerif(0)/m/n/10.95 157\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 24\n []\\TU/NotoSerif(0)/m/n/10.95 171\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 25\n []\\TU/NotoSerif(0)/m/n/10.95 193\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 26\n []\\TU/NotoSerif(0)/m/"
+    },
+    {
+      "box": "h",
+      "pt": 1.39063,
+      "source_line": 19,
+      "scan_page": null,
+      "context": "Overfull \\hbox (1.39063pt too wide) detected at line 19\n []\\TU/NotoSerif(0)/m/n/10.95 135\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 20\n []\\TU/NotoSerif(0)/m/n/10.95 143\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 21\n []\\TU/NotoSerif(0)/m/n/10.95 150\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 22\n []\\TU/NotoSerif(0)/m/n/10.95 157\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 24\n []\\TU/NotoSerif(0)/m/n/10.95 171\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 25\n []\\TU/NotoSerif(0)/m/n/10.95 193\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 26\n []\\TU/NotoSerif(0)/m/n/10.95 206\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 27\n []\\TU/NotoSerif(0)/m/"
+    },
+    {
+      "box": "h",
+      "pt": 1.39063,
+      "source_line": 20,
+      "scan_page": null,
+      "context": "Overfull \\hbox (1.39063pt too wide) detected at line 20\n []\\TU/NotoSerif(0)/m/n/10.95 143\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 21\n []\\TU/NotoSerif(0)/m/n/10.95 150\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 22\n []\\TU/NotoSerif(0)/m/n/10.95 157\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 24\n []\\TU/NotoSerif(0)/m/n/10.95 171\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 25\n []\\TU/NotoSerif(0)/m/n/10.95 193\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 26\n []\\TU/NotoSerif(0)/m/n/10.95 206\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 27\n []\\TU/NotoSerif(0)/m/n/10.95 216\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 28\n []\\TU/NotoSerif(0)/m/"
+    },
+    {
+      "box": "h",
+      "pt": 1.39063,
+      "source_line": 21,
+      "scan_page": null,
+      "context": "Overfull \\hbox (1.39063pt too wide) detected at line 21\n []\\TU/NotoSerif(0)/m/n/10.95 150\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 22\n []\\TU/NotoSerif(0)/m/n/10.95 157\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 24\n []\\TU/NotoSerif(0)/m/n/10.95 171\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 25\n []\\TU/NotoSerif(0)/m/n/10.95 193\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 26\n []\\TU/NotoSerif(0)/m/n/10.95 206\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 27\n []\\TU/NotoSerif(0)/m/n/10.95 216\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 28\n []\\TU/NotoSerif(0)/m/n/10.95 219\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 29\n []\\TU/NotoSerif(0)/m/"
+    },
+    {
+      "box": "h",
+      "pt": 1.39063,
+      "source_line": 22,
+      "scan_page": null,
+      "context": "Overfull \\hbox (1.39063pt too wide) detected at line 22\n []\\TU/NotoSerif(0)/m/n/10.95 157\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 24\n []\\TU/NotoSerif(0)/m/n/10.95 171\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 25\n []\\TU/NotoSerif(0)/m/n/10.95 193\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 26\n []\\TU/NotoSerif(0)/m/n/10.95 206\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 27\n []\\TU/NotoSerif(0)/m/n/10.95 216\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 28\n []\\TU/NotoSerif(0)/m/n/10.95 219\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 29\n []\\TU/NotoSerif(0)/m/n/10.95 222\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 30\n []\\TU/NotoSerif(0)/m/"
+    },
+    {
+      "box": "h",
+      "pt": 1.39063,
+      "source_line": 24,
+      "scan_page": null,
+      "context": "Overfull \\hbox (1.39063pt too wide) detected at line 24\n []\\TU/NotoSerif(0)/m/n/10.95 171\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 25\n []\\TU/NotoSerif(0)/m/n/10.95 193\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 26\n []\\TU/NotoSerif(0)/m/n/10.95 206\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 27\n []\\TU/NotoSerif(0)/m/n/10.95 216\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 28\n []\\TU/NotoSerif(0)/m/n/10.95 219\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 29\n []\\TU/NotoSerif(0)/m/n/10.95 222\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 30\n []\\TU/NotoSerif(0)/m/n/10.95 226\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 31\n []\\TU/NotoSerif(0)/m/"
+    },
+    {
+      "box": "h",
+      "pt": 1.39063,
+      "source_line": 25,
+      "scan_page": null,
+      "context": "Overfull \\hbox (1.39063pt too wide) detected at line 25\n []\\TU/NotoSerif(0)/m/n/10.95 193\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 26\n []\\TU/NotoSerif(0)/m/n/10.95 206\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 27\n []\\TU/NotoSerif(0)/m/n/10.95 216\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 28\n []\\TU/NotoSerif(0)/m/n/10.95 219\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 29\n []\\TU/NotoSerif(0)/m/n/10.95 222\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 30\n []\\TU/NotoSerif(0)/m/n/10.95 226\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 31\n []\\TU/NotoSerif(0)/m/n/10.95 230\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 32\n []\\TU/NotoSerif(0)/m/"
+    },
+    {
+      "box": "h",
+      "pt": 1.39063,
+      "source_line": 26,
+      "scan_page": null,
+      "context": "Overfull \\hbox (1.39063pt too wide) detected at line 26\n []\\TU/NotoSerif(0)/m/n/10.95 206\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 27\n []\\TU/NotoSerif(0)/m/n/10.95 216\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 28\n []\\TU/NotoSerif(0)/m/n/10.95 219\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 29\n []\\TU/NotoSerif(0)/m/n/10.95 222\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 30\n []\\TU/NotoSerif(0)/m/n/10.95 226\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 31\n []\\TU/NotoSerif(0)/m/n/10.95 230\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 32\n []\\TU/NotoSerif(0)/m/n/10.95 234\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 33\n []\\TU/NotoSerif(0)/m/"
+    },
+    {
+      "box": "h",
+      "pt": 1.39063,
+      "source_line": 27,
+      "scan_page": null,
+      "context": "Overfull \\hbox (1.39063pt too wide) detected at line 27\n []\\TU/NotoSerif(0)/m/n/10.95 216\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 28\n []\\TU/NotoSerif(0)/m/n/10.95 219\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 29\n []\\TU/NotoSerif(0)/m/n/10.95 222\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 30\n []\\TU/NotoSerif(0)/m/n/10.95 226\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 31\n []\\TU/NotoSerif(0)/m/n/10.95 230\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 32\n []\\TU/NotoSerif(0)/m/n/10.95 234\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 33\n []\\TU/NotoSerif(0)/m/n/10.95 240\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 34\n []\\TU/NotoSerif(0)/m/"
+    },
+    {
+      "box": "h",
+      "pt": 1.39063,
+      "source_line": 28,
+      "scan_page": null,
+      "context": "Overfull \\hbox (1.39063pt too wide) detected at line 28\n []\\TU/NotoSerif(0)/m/n/10.95 219\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 29\n []\\TU/NotoSerif(0)/m/n/10.95 222\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 30\n []\\TU/NotoSerif(0)/m/n/10.95 226\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 31\n []\\TU/NotoSerif(0)/m/n/10.95 230\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 32\n []\\TU/NotoSerif(0)/m/n/10.95 234\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 33\n []\\TU/NotoSerif(0)/m/n/10.95 240\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 34\n []\\TU/NotoSerif(0)/m/n/10.95 246\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 35\n []\\TU/NotoSerif(0)/m/"
+    },
+    {
+      "box": "h",
+      "pt": 1.39063,
+      "source_line": 29,
+      "scan_page": null,
+      "context": "Overfull \\hbox (1.39063pt too wide) detected at line 29\n []\\TU/NotoSerif(0)/m/n/10.95 222\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 30\n []\\TU/NotoSerif(0)/m/n/10.95 226\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 31\n []\\TU/NotoSerif(0)/m/n/10.95 230\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 32\n []\\TU/NotoSerif(0)/m/n/10.95 234\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 33\n []\\TU/NotoSerif(0)/m/n/10.95 240\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 34\n []\\TU/NotoSerif(0)/m/n/10.95 246\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 35\n []\\TU/NotoSerif(0)/m/n/10.95 256\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 36\n []\\TU/NotoSerif(0)/m/"
+    },
+    {
+      "box": "h",
+      "pt": 1.39063,
+      "source_line": 30,
+      "scan_page": null,
+      "context": "Overfull \\hbox (1.39063pt too wide) detected at line 30\n []\\TU/NotoSerif(0)/m/n/10.95 226\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 31\n []\\TU/NotoSerif(0)/m/n/10.95 230\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 32\n []\\TU/NotoSerif(0)/m/n/10.95 234\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 33\n []\\TU/NotoSerif(0)/m/n/10.95 240\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 34\n []\\TU/NotoSerif(0)/m/n/10.95 246\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 35\n []\\TU/NotoSerif(0)/m/n/10.95 256\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 36\n []\\TU/NotoSerif(0)/m/n/10.95 257\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 37\n []\\TU/NotoSerif(0)/m/"
+    },
+    {
+      "box": "h",
+      "pt": 1.39063,
+      "source_line": 31,
+      "scan_page": null,
+      "context": "Overfull \\hbox (1.39063pt too wide) detected at line 31\n []\\TU/NotoSerif(0)/m/n/10.95 230\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 32\n []\\TU/NotoSerif(0)/m/n/10.95 234\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 33\n []\\TU/NotoSerif(0)/m/n/10.95 240\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 34\n []\\TU/NotoSerif(0)/m/n/10.95 246\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 35\n []\\TU/NotoSerif(0)/m/n/10.95 256\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 36\n []\\TU/NotoSerif(0)/m/n/10.95 257\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 37\n []\\TU/NotoSerif(0)/m/n/10.95 262\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 38\n []\\TU/NotoSerif(0)/m/"
+    },
+    {
+      "box": "h",
+      "pt": 1.39063,
+      "source_line": 32,
+      "scan_page": null,
+      "context": "Overfull \\hbox (1.39063pt too wide) detected at line 32\n []\\TU/NotoSerif(0)/m/n/10.95 234\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 33\n []\\TU/NotoSerif(0)/m/n/10.95 240\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 34\n []\\TU/NotoSerif(0)/m/n/10.95 246\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 35\n []\\TU/NotoSerif(0)/m/n/10.95 256\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 36\n []\\TU/NotoSerif(0)/m/n/10.95 257\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 37\n []\\TU/NotoSerif(0)/m/n/10.95 262\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 38\n []\\TU/NotoSerif(0)/m/n/10.95 266\n []\n\n\n\n[1]\nOverfull \\hbox (1.39063pt too wide) detected at line 39\n []\\TU/NotoSerif("
+    },
+    {
+      "box": "h",
+      "pt": 1.39063,
+      "source_line": 33,
+      "scan_page": null,
+      "context": "Overfull \\hbox (1.39063pt too wide) detected at line 33\n []\\TU/NotoSerif(0)/m/n/10.95 240\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 34\n []\\TU/NotoSerif(0)/m/n/10.95 246\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 35\n []\\TU/NotoSerif(0)/m/n/10.95 256\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 36\n []\\TU/NotoSerif(0)/m/n/10.95 257\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 37\n []\\TU/NotoSerif(0)/m/n/10.95 262\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 38\n []\\TU/NotoSerif(0)/m/n/10.95 266\n []\n\n\n\n[1]\nOverfull \\hbox (1.39063pt too wide) detected at line 39\n []\\TU/NotoSerif(0)/m/n/10.95 268\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 40\n []\\TU/NotoSerif("
+    },
+    {
+      "box": "h",
+      "pt": 1.39063,
+      "source_line": 34,
+      "scan_page": null,
+      "context": "Overfull \\hbox (1.39063pt too wide) detected at line 34\n []\\TU/NotoSerif(0)/m/n/10.95 246\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 35\n []\\TU/NotoSerif(0)/m/n/10.95 256\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 36\n []\\TU/NotoSerif(0)/m/n/10.95 257\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 37\n []\\TU/NotoSerif(0)/m/n/10.95 262\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 38\n []\\TU/NotoSerif(0)/m/n/10.95 266\n []\n\n\n\n[1]\nOverfull \\hbox (1.39063pt too wide) detected at line 39\n []\\TU/NotoSerif(0)/m/n/10.95 268\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 40\n []\\TU/NotoSerif(0)/m/n/10.95 275\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 41\n []\\TU/NotoSerif("
+    },
+    {
+      "box": "h",
+      "pt": 1.39063,
+      "source_line": 35,
+      "scan_page": null,
+      "context": "Overfull \\hbox (1.39063pt too wide) detected at line 35\n []\\TU/NotoSerif(0)/m/n/10.95 256\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 36\n []\\TU/NotoSerif(0)/m/n/10.95 257\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 37\n []\\TU/NotoSerif(0)/m/n/10.95 262\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 38\n []\\TU/NotoSerif(0)/m/n/10.95 266\n []\n\n\n\n[1]\nOverfull \\hbox (1.39063pt too wide) detected at line 39\n []\\TU/NotoSerif(0)/m/n/10.95 268\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 40\n []\\TU/NotoSerif(0)/m/n/10.95 275\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 41\n []\\TU/NotoSerif(0)/m/n/10.95 279\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 42\n []\\TU/NotoSerif("
+    },
+    {
+      "box": "h",
+      "pt": 1.39063,
+      "source_line": 36,
+      "scan_page": null,
+      "context": "Overfull \\hbox (1.39063pt too wide) detected at line 36\n []\\TU/NotoSerif(0)/m/n/10.95 257\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 37\n []\\TU/NotoSerif(0)/m/n/10.95 262\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 38\n []\\TU/NotoSerif(0)/m/n/10.95 266\n []\n\n\n\n[1]\nOverfull \\hbox (1.39063pt too wide) detected at line 39\n []\\TU/NotoSerif(0)/m/n/10.95 268\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 40\n []\\TU/NotoSerif(0)/m/n/10.95 275\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 41\n []\\TU/NotoSerif(0)/m/n/10.95 279\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 42\n []\\TU/NotoSerif(0)/m/n/10.95 287\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 43\n []\\TU/NotoSerif("
+    },
+    {
+      "box": "h",
+      "pt": 1.39063,
+      "source_line": 37,
+      "scan_page": null,
+      "context": "Overfull \\hbox (1.39063pt too wide) detected at line 37\n []\\TU/NotoSerif(0)/m/n/10.95 262\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 38\n []\\TU/NotoSerif(0)/m/n/10.95 266\n []\n\n\n\n[1]\nOverfull \\hbox (1.39063pt too wide) detected at line 39\n []\\TU/NotoSerif(0)/m/n/10.95 268\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 40\n []\\TU/NotoSerif(0)/m/n/10.95 275\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 41\n []\\TU/NotoSerif(0)/m/n/10.95 279\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 42\n []\\TU/NotoSerif(0)/m/n/10.95 287\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 43\n []\\TU/NotoSerif(0)/m/n/10.95 303\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 44\n []\\TU/NotoSerif("
+    },
+    {
+      "box": "h",
+      "pt": 1.39063,
+      "source_line": 38,
+      "scan_page": null,
+      "context": "Overfull \\hbox (1.39063pt too wide) detected at line 38\n []\\TU/NotoSerif(0)/m/n/10.95 266\n []\n\n\n\n[1]\nOverfull \\hbox (1.39063pt too wide) detected at line 39\n []\\TU/NotoSerif(0)/m/n/10.95 268\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 40\n []\\TU/NotoSerif(0)/m/n/10.95 275\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 41\n []\\TU/NotoSerif(0)/m/n/10.95 279\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 42\n []\\TU/NotoSerif(0)/m/n/10.95 287\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 43\n []\\TU/NotoSerif(0)/m/n/10.95 303\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 44\n []\\TU/NotoSerif(0)/m/n/10.95 309\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 45\n []\\TU/NotoSerif("
+    },
+    {
+      "box": "h",
+      "pt": 1.39063,
+      "source_line": 39,
+      "scan_page": null,
+      "context": "Overfull \\hbox (1.39063pt too wide) detected at line 39\n []\\TU/NotoSerif(0)/m/n/10.95 268\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 40\n []\\TU/NotoSerif(0)/m/n/10.95 275\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 41\n []\\TU/NotoSerif(0)/m/n/10.95 279\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 42\n []\\TU/NotoSerif(0)/m/n/10.95 287\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 43\n []\\TU/NotoSerif(0)/m/n/10.95 303\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 44\n []\\TU/NotoSerif(0)/m/n/10.95 309\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 45\n []\\TU/NotoSerif(0)/m/n/10.95 313\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 46\n []\\TU/NotoSerif(0)/m/"
+    },
+    {
+      "box": "h",
+      "pt": 1.39063,
+      "source_line": 40,
+      "scan_page": null,
+      "context": "Overfull \\hbox (1.39063pt too wide) detected at line 40\n []\\TU/NotoSerif(0)/m/n/10.95 275\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 41\n []\\TU/NotoSerif(0)/m/n/10.95 279\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 42\n []\\TU/NotoSerif(0)/m/n/10.95 287\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 43\n []\\TU/NotoSerif(0)/m/n/10.95 303\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 44\n []\\TU/NotoSerif(0)/m/n/10.95 309\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 45\n []\\TU/NotoSerif(0)/m/n/10.95 313\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 46\n []\\TU/NotoSerif(0)/m/n/10.95 320\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 47\n []\\TU/NotoSerif(0)/m/"
+    },
+    {
+      "box": "h",
+      "pt": 1.39063,
+      "source_line": 41,
+      "scan_page": null,
+      "context": "Overfull \\hbox (1.39063pt too wide) detected at line 41\n []\\TU/NotoSerif(0)/m/n/10.95 279\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 42\n []\\TU/NotoSerif(0)/m/n/10.95 287\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 43\n []\\TU/NotoSerif(0)/m/n/10.95 303\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 44\n []\\TU/NotoSerif(0)/m/n/10.95 309\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 45\n []\\TU/NotoSerif(0)/m/n/10.95 313\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 46\n []\\TU/NotoSerif(0)/m/n/10.95 320\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 47\n []\\TU/NotoSerif(0)/m/n/10.95 330\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 48\n []\\TU/NotoSerif(0)/m/"
+    },
+    {
+      "box": "h",
+      "pt": 1.39063,
+      "source_line": 42,
+      "scan_page": null,
+      "context": "Overfull \\hbox (1.39063pt too wide) detected at line 42\n []\\TU/NotoSerif(0)/m/n/10.95 287\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 43\n []\\TU/NotoSerif(0)/m/n/10.95 303\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 44\n []\\TU/NotoSerif(0)/m/n/10.95 309\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 45\n []\\TU/NotoSerif(0)/m/n/10.95 313\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 46\n []\\TU/NotoSerif(0)/m/n/10.95 320\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 47\n []\\TU/NotoSerif(0)/m/n/10.95 330\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 48\n []\\TU/NotoSerif(0)/m/n/10.95 335\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 49\n []\\TU/NotoSerif(0)/m/"
+    },
+    {
+      "box": "h",
+      "pt": 1.39063,
+      "source_line": 43,
+      "scan_page": null,
+      "context": "Overfull \\hbox (1.39063pt too wide) detected at line 43\n []\\TU/NotoSerif(0)/m/n/10.95 303\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 44\n []\\TU/NotoSerif(0)/m/n/10.95 309\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 45\n []\\TU/NotoSerif(0)/m/n/10.95 313\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 46\n []\\TU/NotoSerif(0)/m/n/10.95 320\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 47\n []\\TU/NotoSerif(0)/m/n/10.95 330\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 48\n []\\TU/NotoSerif(0)/m/n/10.95 335\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 49\n []\\TU/NotoSerif(0)/m/n/10.95 343\n []\n\n)\n\\tf@toc=\\write5\n\\openout5 = `mikami1913_ja.toc'.\n\n\n\n[2]\nFile: img/pdf001-teub"
+    },
+    {
+      "box": "h",
+      "pt": 1.39063,
+      "source_line": 44,
+      "scan_page": null,
+      "context": "Overfull \\hbox (1.39063pt too wide) detected at line 44\n []\\TU/NotoSerif(0)/m/n/10.95 309\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 45\n []\\TU/NotoSerif(0)/m/n/10.95 313\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 46\n []\\TU/NotoSerif(0)/m/n/10.95 320\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 47\n []\\TU/NotoSerif(0)/m/n/10.95 330\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 48\n []\\TU/NotoSerif(0)/m/n/10.95 335\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 49\n []\\TU/NotoSerif(0)/m/n/10.95 343\n []\n\n)\n\\tf@toc=\\write5\n\\openout5 = `mikami1913_ja.toc'.\n\n\n\n[2]\nFile: img/pdf001-teubner-spine-mark.png Graphic file (type bmp)\n<img/pdf001-teubner-spine-mark.png>\n\n\nLaTeX Font Warn"
+    },
+    {
+      "box": "h",
+      "pt": 1.39063,
+      "source_line": 45,
+      "scan_page": null,
+      "context": "Overfull \\hbox (1.39063pt too wide) detected at line 45\n []\\TU/NotoSerif(0)/m/n/10.95 313\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 46\n []\\TU/NotoSerif(0)/m/n/10.95 320\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 47\n []\\TU/NotoSerif(0)/m/n/10.95 330\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 48\n []\\TU/NotoSerif(0)/m/n/10.95 335\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 49\n []\\TU/NotoSerif(0)/m/n/10.95 343\n []\n\n)\n\\tf@toc=\\write5\n\\openout5 = `mikami1913_ja.toc'.\n\n\n\n[2]\nFile: img/pdf001-teubner-spine-mark.png Graphic file (type bmp)\n<img/pdf001-teubner-spine-mark.png>\n\n\nLaTeX Font Warning: Font shape `TU/HaranoAjiMincho(0)/m/it' undefined\n(Font)              using `TU/HaranoAjiMi"
+    },
+    {
+      "box": "h",
+      "pt": 1.39063,
+      "source_line": 46,
+      "scan_page": null,
+      "context": "Overfull \\hbox (1.39063pt too wide) detected at line 46\n []\\TU/NotoSerif(0)/m/n/10.95 320\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 47\n []\\TU/NotoSerif(0)/m/n/10.95 330\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 48\n []\\TU/NotoSerif(0)/m/n/10.95 335\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 49\n []\\TU/NotoSerif(0)/m/n/10.95 343\n []\n\n)\n\\tf@toc=\\write5\n\\openout5 = `mikami1913_ja.toc'.\n\n\n\n[2]\nFile: img/pdf001-teubner-spine-mark.png Graphic file (type bmp)\n<img/pdf001-teubner-spine-mark.png>\n\n\nLaTeX Font Warning: Font shape `TU/HaranoAjiMincho(0)/m/it' undefined\n(Font)              using `TU/HaranoAjiMincho(0)/m/n' instead on input line 237\n.\n\n\n\n[3\n\n]\nFile: img/pdf002-michigan-bookplate.png Graphi"
+    },
+    {
+      "box": "h",
+      "pt": 1.39063,
+      "source_line": 47,
+      "scan_page": null,
+      "context": "Overfull \\hbox (1.39063pt too wide) detected at line 47\n []\\TU/NotoSerif(0)/m/n/10.95 330\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 48\n []\\TU/NotoSerif(0)/m/n/10.95 335\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 49\n []\\TU/NotoSerif(0)/m/n/10.95 343\n []\n\n)\n\\tf@toc=\\write5\n\\openout5 = `mikami1913_ja.toc'.\n\n\n\n[2]\nFile: img/pdf001-teubner-spine-mark.png Graphic file (type bmp)\n<img/pdf001-teubner-spine-mark.png>\n\n\nLaTeX Font Warning: Font shape `TU/HaranoAjiMincho(0)/m/it' undefined\n(Font)              using `TU/HaranoAjiMincho(0)/m/n' instead on input line 237\n.\n\n\n\n[3\n\n]\nFile: img/pdf002-michigan-bookplate.png Graphic file (type bmp)\n<img/pdf002-michigan-bookplate.png>\n\n\n[4\n\n]\n\n[5\n\n]\nFile: img/pdf005-teubner-mo"
+    },
+    {
+      "box": "h",
+      "pt": 1.39063,
+      "source_line": 48,
+      "scan_page": null,
+      "context": "Overfull \\hbox (1.39063pt too wide) detected at line 48\n []\\TU/NotoSerif(0)/m/n/10.95 335\n []\n\n\nOverfull \\hbox (1.39063pt too wide) detected at line 49\n []\\TU/NotoSerif(0)/m/n/10.95 343\n []\n\n)\n\\tf@toc=\\write5\n\\openout5 = `mikami1913_ja.toc'.\n\n\n\n[2]\nFile: img/pdf001-teubner-spine-mark.png Graphic file (type bmp)\n<img/pdf001-teubner-spine-mark.png>\n\n\nLaTeX Font Warning: Font shape `TU/HaranoAjiMincho(0)/m/it' undefined\n(Font)              using `TU/HaranoAjiMincho(0)/m/n' instead on input line 237\n.\n\n\n\n[3\n\n]\nFile: img/pdf002-michigan-bookplate.png Graphic file (type bmp)\n<img/pdf002-michigan-bookplate.png>\n\n\n[4\n\n]\n\n[5\n\n]\nFile: img/pdf005-teubner-monogram.png Graphic file (type bmp)\n<img/pdf005-teubner-monogram.png>\n\n\n[6\n\n]\n\n[7\n\n]\n\n[8\n\n]\n\n[9\n\n"
+    },
+    {
+      "box": "h",
+      "pt": 1.39063,
+      "source_line": 49,
+      "scan_page": null,
+      "context": "Overfull \\hbox (1.39063pt too wide) detected at line 49\n []\\TU/NotoSerif(0)/m/n/10.95 343\n []\n\n)\n\\tf@toc=\\write5\n\\openout5 = `mikami1913_ja.toc'.\n\n\n\n[2]\nFile: img/pdf001-teubner-spine-mark.png Graphic file (type bmp)\n<img/pdf001-teubner-spine-mark.png>\n\n\nLaTeX Font Warning: Font shape `TU/HaranoAjiMincho(0)/m/it' undefined\n(Font)              using `TU/HaranoAjiMincho(0)/m/n' instead on input line 237\n.\n\n\n\n[3\n\n]\nFile: img/pdf002-michigan-bookplate.png Graphic file (type bmp)\n<img/pdf002-michigan-bookplate.png>\n\n\n[4\n\n]\n\n[5\n\n]\nFile: img/pdf005-teubner-monogram.png Graphic file (type bmp)\n<img/pdf005-teubner-monogram.png>\n\n\n[6\n\n]\n\n[7\n\n]\n\n[8\n\n]\n\n[9\n\n]\n\n[10\n\n]\n\n[11\n\n]\n\n[12\n\n]\n\n[13\n\n]\n\n[14\n\n]\n\n[15\n\n]\n\n[16\n\n]\nFile: img/pdf017-hotu-loshu.png Graphi"
+    },
+    {
+      "box": "h",
+      "pt": 1.09586,
+      "source_line": 9195,
+      "scan_page": 286,
+      "context": "Overfull \\hbox (1.09586pt too wide) in paragraph at lines 9195--9210\n [] \n []\n\n\n\n[291\n\n]\n\n[292\n\n]\n\n[293\n\n]\n\n[294\n\n]\n\n[295\n\n]\n\n[296\n\n]\n\n[297\n\n]\nFile: img/pdf293-a.png Graphic file (type bmp)\n<img/pdf293-a.png>\n\nUnderfull \\hbox (badness 10000) in paragraph at lines 9524--9527\n[]\\TU/HaranoAjiMincho(0)/m/it/10.95 三 辺 の 折 れ 線 に つ い て は、|  添 付 の 通 り に 図 を 描 \nく。|  こ こ で\n []\n\n\n\n[298\n\n]\n\n[299\n\n]\n\n[300\n\n]\n\n[301\n\n]\n\n[302\n\n]\n\n[303\n\n]\n\n[304\n\n]\nFile: img/pdf300-a.png Graphic file (type bmp)\n<img/pdf300-a.png>\n\n\n[305\n\n]\nFile: img/pdf301-a.png Graphic file (type bmp)\n<img/pdf301-a.png>\n\nUnderfull \\hbox (badness 4217) in paragraph at lines 9829--9832\n[]\\TU/NotoSerif(0)/m/n/10.95 6. \\TU/HaranoAjiMincho(0)/m/it/10.95 次 に、|  稜 の 一 \n端 と、|  そ れ に 平 行 な 底 面 の 直 径"
+    }
+  ],
+  "overfull_count": 35,
+  "over_2pt": 0,
+  "over_10pt": 0,
+  "missing_characters": [],
+  "warnings": [],
+  "reference_sha256": "3b94dbb7b1ee147930d855c5b909e3e4a60a78e277b523e6ebaa181a5bcd00a8",
+  "references_equal_previous_pass": true
+}

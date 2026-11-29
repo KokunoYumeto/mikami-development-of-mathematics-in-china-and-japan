@@ -1,0 +1,52 @@
+{
+  "language": "ja",
+  "run": 1,
+  "time_utc": "2026-11-29 16:51:42 UTC",
+  "exit_code": 0,
+  "source_sha256": "d314eb19a112967827c8d7b1dd105f68620162b2e6aa06e9c33d387e4bd3a1c2",
+  "overfull": [
+    {
+      "box": "h",
+      "pt": 1.09586,
+      "source_line": 9195,
+      "scan_page": 286,
+      "context": "Overfull \\hbox (1.09586pt too wide) in paragraph at lines 9195--9210\n [] \n []\n\n\n\n[290\n\n]\n\n[291\n\n]\n\n[292\n\n]\n\n[293\n\n]\n\n[294\n\n]\n\n[295\n\n]\n\n[296\n\n]\nFile: img/pdf293-a.png Graphic file (type bmp)\n<img/pdf293-a.png>\n\nUnderfull \\hbox (badness 10000) in paragraph at lines 9524--9527\n[]\\TU/HaranoAjiMincho(0)<runtime-file> 三 辺 の 折 れ 線 に つ い て は、|  添 付 の 通 り に 図 を 描 \nく。|  こ こ で\n []\n\n\n\n[297\n\n]\n\n[298\n\n]\n\n[299\n\n]\n\n[300\n\n]\n\n[301\n\n]\n\n[302\n\n]\n\n[303\n\n]\nFile: img/pdf300-a.png Graphic file (type bmp)\n<img/pdf300-a.png>\n\n\n[304\n\n]\nFile: img/pdf301-a.png Graphic file (type bmp)\n<img/pdf301-a.png>\n\nUnderfull \\hbox (badness 4217) in paragraph at lines 9829--9832\n[]\\TU/NotoSerif(0)<runtime-file> 6. \\TU/HaranoAjiMincho(0)<runtime-file> 次 に、|  稜 の 一 \n端 と、|  そ れ に 平 行 な 底 面 の 直 径"
+    }
+  ],
+  "overfull_count": 1,
+  "over_2pt": 0,
+  "over_10pt": 0,
+  "missing_characters": [],
+  "warnings": [
+    "Package hyperref Warning: Rerun to get /PageLabels entry.",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package rerunfilecheck Warning: File `mikami1913_ja.out' has changed.",
+    "(rerunfilecheck)                Rerun to get outlines right"
+  ],
+  "reference_sha256": "e70f4ec36a5ba494eb03a210b7d953895b7680640ec5d31b5a00df5153900b50",
+  "references_equal_previous_pass": false
+}

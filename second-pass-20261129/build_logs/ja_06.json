@@ -1,0 +1,23 @@
+{
+  "language": "ja",
+  "run": 6,
+  "time_utc": "2026-11-29 17:41:35 UTC",
+  "exit_code": 0,
+  "source_sha256": "5d4bd4ba4b7df3ebf07081a1992cac22981caeb105eca9ff305107bfe7a0dec4",
+  "overfull": [
+    {
+      "box": "h",
+      "pt": 1.09586,
+      "source_line": 9199,
+      "scan_page": 286,
+      "context": "Overfull \\hbox (1.09586pt too wide) in paragraph at lines 9199--9214\n [] \n []\n\n\n\n[290\n\n]\n\n[291\n\n]\n\n[292\n\n]\n\n[293\n\n]\n\n[294\n\n]\n\n[295\n\n]\n\n[296\n\n]\nFile: img/pdf293-a.png Graphic file (type bmp)\n<img/pdf293-a.png>\n\n\n[297\n\n]\n\n[298\n\n]\n\n[299\n\n]\n\n[300\n\n]\n\n[301\n\n]\n\n[302\n\n]\n\n[303\n\n]\nFile: img/pdf300-a.png Graphic file (type bmp)\n<img/pdf300-a.png>\n\n\n[304\n\n]\nFile: img/pdf301-a.png Graphic file (type bmp)\n<img/pdf301-a.png>\n\nUnderfull \\hbox (badness 4217) in paragraph at lines 9833--9836\n[]\\TU/NotoSerif(0)/m/n/10.95 6. \\TU/HaranoAjiMincho(0)/m/it/10.95 次 に、|  稜 の 一 \n端 と、|  そ れ に 平 行 な 底 面 の 直 径 の 反 対 側 の 端 と を 通 り、|\n []\n\n\n\n[305\n\n]\nFile: img/pdf302-a.png Graphic file (type bmp)\n<img/pdf302-a.png>\n\n\n[306\n\n]\nFile: img/pdf303-a.png Graphic file (type bmp)\n<"
+    }
+  ],
+  "overfull_count": 1,
+  "over_2pt": 0,
+  "over_10pt": 0,
+  "missing_characters": [],
+  "warnings": [],
+  "reference_sha256": "e1108616de02a9d5e07f49367bdec882d9dd6ccec9062efabea190474aa060f8",
+  "references_equal_previous_pass": false
+}

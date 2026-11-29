@@ -1,0 +1,52 @@
+{
+  "language": "en",
+  "run": 1,
+  "time_utc": "2026-11-29 16:50:45 UTC",
+  "exit_code": 0,
+  "source_sha256": "9173db9c1fa863130c9703792a2df969ec250180c48676fc6f17130bdae422dc",
+  "overfull": [
+    {
+      "box": "h",
+      "pt": 1.09586,
+      "source_line": 9062,
+      "scan_page": 286,
+      "context": "Overfull \\hbox (1.09586pt too wide) in paragraph at lines 9062--9077\n [] \n []\n\n\n\n[297\n\n]\n\n[298\n\n]\n\n[299\n\n]\n\n[300\n\n]\n\n[301\n\n]\n\n[302\n\n]\n\n[303\n\n]\nFile: img/pdf293-a.png Graphic file (type bmp)\n<img/pdf293-a.png>\n\nUnderfull \\hbox (badness 10000) in paragraph at lines 9388--9391\n[]\\TU/NotoSerif(0)<runtime-file> For the 3-gonal line a figure is drawn as annexed.\n Here we have\n []\n\n\n\n[304\n\n]\n\n[305\n\n]\n\n[306\n\n]\nUnderfull \\hbox (badness 7869) in paragraph at lines 9556--9557\n[]\\TU/NotoSerif(0)<runtime-file> The fifth term is $\\OMS/cmsy/m/n/10.95 ^^@\\OT1/cmr\n/m/n/10.95 (\\OML/cmm/m/it/10.95 B \\OMS/cmsy/m/n/10.95 ^^@\n []\n\n\n\n[307\n\n]\n\n[308\n\n]\n\n[309\n\n]\n\n[310\n\n]\nFile: img/pdf300-a.png Graphic file (type bmp)\n<img/pdf300-a.png>\n\nUnderfull \\hbox (badness 2635) in par"
+    }
+  ],
+  "overfull_count": 1,
+  "over_2pt": 0,
+  "over_10pt": 0,
+  "missing_characters": [],
+  "warnings": [
+    "Package hyperref Warning: Rerun to get /PageLabels entry.",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package hyperref Warning: Token not allowed in a PDF string (Unicode):",
+    "Package rerunfilecheck Warning: File `mikami1913_en.out' has changed.",
+    "(rerunfilecheck)                Rerun to get outlines right"
+  ],
+  "reference_sha256": "736d0e7fce2de7eb257cf76bcc7e665775951a570eab7bc9f8591f5463169e38",
+  "references_equal_previous_pass": false
+}

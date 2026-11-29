@@ -1,0 +1,22 @@
+{
+  "restored_access_utc": "2026-11-29 00:32:09 UTC",
+  "last_completed_en_page": 110,
+  "current_correction_rows": 167,
+  "source_replay_from_checkpoint_01": "exact match through page 110",
+  "image_crops_verified": [
+    "sources/img/pdf105-four-elements.png",
+    "sources/img/pdf105-distribution-grids.png",
+    "sources/img/pdf107-equations-a-d.png",
+    "sources/img/pdf109-equations-4-5-b.png",
+    "sources/img/pdf109-equations-c-d-dprime.png"
+  ],
+  "image_crops_without_parseable_coordinates": [
+    "sources/img/pdf086-castle-tree.png",
+    "sources/img/pdf088-initial-root-arrangement.png",
+    "sources/img/pdf091-shifted-root-arrangement.png",
+    "sources/img/pdf095-li-yeh-diagram.png",
+    "sources/img/pdf102-zero-symbol.png",
+    "sources/img/pdf104-arithmetical-triangle.png"
+  ],
+  "checkpoint_01_sha256": "1fe52057110da5ece1f94354c8b2e389e576e3f1d346398542926e0a4d09d4bb"
+}

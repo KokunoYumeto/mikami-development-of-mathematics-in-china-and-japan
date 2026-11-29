@@ -1,0 +1,12 @@
+{
+  "date_utc": "2026-11-29 08:05:09 UTC",
+  "event": "Disk-capacity failure while appending the first correction row for JA270",
+  "source_edits_completed_before_failure": 8,
+  "incomplete_correction_row_bytes_removed": 99,
+  "recovery": "All eight source edits reversed in memory and replayed through the normal sequential writer; complete corrections, event, page record and progress entry verified.",
+  "files_relocated": 588,
+  "all_relocated_file_hashes_verified": true,
+  "earlier_checkpoint_files_untouched": true,
+  "new_commit_free_space_guard_bytes": 16000000,
+  "review_work_continued_during_recovery": true
+}
