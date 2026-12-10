@@ -35,11 +35,11 @@ Transcribed from a scan of the University of Michigan copy digitized by Google (
 starts with a grey line giving the PDF page and the printed page number, so passages can be checked against the scan.
 Running heads, page numbers and the scanner's marks are left out of the text.
 
-PDF pages 1–269 were AI-transcribed with OpenAI models in June–August 2026 and collated against the scan by the
+PDF pages 1–269 were AI-transcribed with OpenAI models at reasoning effort ultra in June–August 2026 and collated against the scan by the
 transcribing model. PDF pages 270–366 were AI-transcribed by Claude Opus 5.5 (Anthropic) at effort max, Message Batches API, in October 2026 from the scan,
 page image by page image, and compared word for word with the Internet Archive text of the same printing.
 
-The Japanese translation follows the English text page by page and keeps Mikami's romanization of names and titles. Pages 1–269 were AI-translated with OpenAI models in June–August 2026, pages 270–366 by Claude Opus 5.5 (Anthropic) at effort max, Message Batches API, in October 2026.
+The Japanese translation follows the English text page by page and keeps Mikami's romanization of names and titles. Pages 1–269 were AI-translated with OpenAI models at reasoning effort ultra in June–August 2026, pages 270–366 by Claude Opus 5.5 (Anthropic) at effort max, Message Batches API, in October 2026.
 
 **The second pass (28–29 November 2026).** Every page of the English was read a second time against the scan by
 GPT-6.0 Astra (OpenAI) in ChatGPT Pro mode: the words, romanization and punctuation, every Chinese and Japanese
