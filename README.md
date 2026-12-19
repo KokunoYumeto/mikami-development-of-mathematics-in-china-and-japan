@@ -64,8 +64,8 @@ spacing of their own size ([mikami_final_sources_20261129.py](second-pass-202611
 ## Status
 
 The transcription and the Japanese translation cover the whole book (all 366 scan pages) and have been read twice
-against the scan, the second time on 28–29 November 2026. No human reader has checked them in full, and errors may
-remain.
+against the scan, the second time on 28–29 November 2026. They were made by AI models under the coordination of
+Floris Alderliefste, who has checked them and takes responsibility for their quality.
 
 ## Rights
 
