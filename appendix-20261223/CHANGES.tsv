@@ -1,0 +1,3 @@
+place	original	text before	text after	case
+scan 0196, printed p. 182 (chronology, Matsunaga Ryōhitsu); en, en-notes, ja, ja-notes	Darui Shōsa Shinjutsu (the print; the index, p. 334, the same)	\emph{Darui Shōsū Shinjutsu}	\emph{Darui Shōsa Shinjutsu}	transcription error, corrected on the scan (23 Dec 2026, Claude Opus 5.5 at effort max): the print has an italic a without a macron; the scan's own OCR reads "Shos2"
+scan 0202, printed p. 188 (chronology, Uchida Gokan); en, en-notes, ja, ja-notes	Kansai Shōchū Rekisho (the print; the index, p. 337, the same)	\emph{Kansui Shōchū Rekisho}	\emph{Kansai Shōchū Rekisho}	transcription error, corrected on the scan (23 Dec 2026, Claude Opus 5.5 at effort max); the scan's own OCR reads "Kansai"

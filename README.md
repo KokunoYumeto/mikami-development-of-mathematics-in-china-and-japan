@@ -2,19 +2,26 @@
 
 A complete transcription of the English text of Yoshio Mikami's book (Leipzig: B. G. Teubner, 1913; *Abhandlungen zur
 Geschichte der mathematischen Wissenschaften*, Heft XXX), page by page, with the figures cropped from the scan, and a
-Japanese translation. Both were read a second time against the scan on 28–29 November 2026.
+Japanese translation. Both were read a second time against the scan on 28–29 November 2026. On 23 December 2026 an
+editorial appendix was added to the English readers: the notation and conventions of the print, and a glossary of the
+Chinese and Japanese terms and book titles with their characters and sources.
 
-- **Reader:** [mikami1913_en.pdf](mikami1913_en.pdf), 407 pages, with a linked table of contents: the diplomatic
-  edition, the text as printed, misprints included, without editorial notes.
-- **Reader with notes:** [mikami1913_en-notes.pdf](mikami1913_en-notes.pdf), 422 pages: the same text with the second
-  pass's editorial notes on the misprints and the marks [? …] of readings not decided.
+- **Reader:** [mikami1913_en.pdf](mikami1913_en.pdf), 452 pages, with a linked table of contents: the diplomatic
+  edition, the text as printed, misprints included, without editorial notes, followed by the editorial appendix.
+- **Reader with notes:** [mikami1913_en-notes.pdf](mikami1913_en-notes.pdf), 467 pages: the same text with the second
+  pass's editorial notes on the misprints and the marks [? …] of readings not decided, and the editorial appendix.
 - **Japanese translation (日本語訳):** [mikami1913_ja.pdf](mikami1913_ja.pdf), 401 pages, without notes, and
   [mikami1913_ja-notes.pdf](mikami1913_ja-notes.pdf), 405 pages, with them; LaTeX sources
   [source/mikami1913_ja.tex](source/mikami1913_ja.tex) and [source/mikami1913_ja-notes.tex](source/mikami1913_ja-notes.tex)
   (XeLaTeX, fonts Noto Serif and Harano Aji Mincho).
 - **LaTeX source:** [source/mikami1913_en.tex](source/mikami1913_en.tex) and
-  [source/mikami1913_en-notes.tex](source/mikami1913_en-notes.tex) with the images in `source/img/`.
-  Compile with XeLaTeX (font: Noto Serif); run it three times for the table of contents and the references.
+  [source/mikami1913_en-notes.tex](source/mikami1913_en-notes.tex) with the images in `source/img/`; both input the
+  appendix, [source/mikami1913_appendix_en.tex](source/mikami1913_appendix_en.tex), at their end. Compile with XeLaTeX
+  (fonts: Noto Serif, and Noto Serif CJK SC, file `NotoSerifCJKsc-Regular.otf`, for the characters of the glossary); run
+  it three times for the table of contents and the references.
+- **Editorial appendix and the check of 23 December 2026:** [appendix-20261223/](appendix-20261223/): the glossary
+  and notation as tables and LaTeX, their sources, the script that makes the appendix, and the record of the two
+  transcription errors corrected that day ([CHANGES.tsv](appendix-20261223/CHANGES.tsv)).
 - **Records of the second pass:** [second-pass-20261129/](second-pass-20261129/): every correction with its old and new
   text, reason and evidence ([CORRECTIONS.tsv](second-pass-20261129/CORRECTIONS.tsv)), the second readings, the checks
   and the decisions.
@@ -65,7 +72,14 @@ spacing of their own size ([mikami_final_sources_20261129.py](second-pass-202611
 
 The transcription and the Japanese translation cover the whole book (all 366 scan pages) and have been read twice
 against the scan, the second time on 28–29 November 2026. They were made by AI models under the coordination of
-Floris Alderliefste, who has checked them and takes responsibility for their quality.
+Floris Alderliefste, who takes responsibility for them.
+
+Proofreading status, 23 December 2026: Claude Opus 5.5 (Anthropic) at effort max checked on the scan sixteen places
+that the work on the glossary had marked as doubtful (nine book titles in the chronology of chapter 23, pages 176–191,
+and seven English words). Two were transcription errors and are corrected in the English and the Japanese text:
+*Darui Shōsa Shinjutsu* (p. 182) and *Kansai Shōchū Rekisho* (p. 188). Nine are printed as transcribed. In five titles
+a letter that looks like u may be a broken a; they are kept as transcribed and listed in the
+[appendix folder](appendix-20261223/README.md). This was a check of these places only, not a new reading of the book.
 
 ## Rights
 
