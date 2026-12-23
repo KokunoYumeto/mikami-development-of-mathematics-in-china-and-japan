@@ -7,6 +7,7 @@
 
 IN_DIR holds notation_en.tex, glossary_en.tsv and references.tsv. In the edition's repository:
   python appendix-20261223/make_appendix.py appendix-20261223 source
+The page numbers of the print in both appendices are links (\\mikaP, defined in the readers; 23 December 2026).
 Written with Claude Opus 5.5 (Anthropic) at effort max, 23 December 2026. CC0 1.0.
 """
 import itertools
@@ -69,12 +70,30 @@ def tex(s, lang, used):
     return "".join(out)
 
 
+LAST_PAGE = 347   # the last printed page of the book; \mikaP{N} (defined in the readers' preamble) leads to printed page N
+
+
+def link(m):
+    n = int(m.group(0))
+    assert 1 <= n <= LAST_PAGE, n
+    return "\\mikaP{%d}" % n
+
+
 def pages(p):
+    """the pages of the print where a term occurs, each a link to its page (23 Dec 2026)"""
     p = p.strip()
     if not p:
         return ""
     many = "," in p or "-" in p or "–" in p
-    return ("pp.~" if many else "p.~") + latin(p.replace("–", "-"))
+    return ("pp.~" if many else "p.~") + re.sub(r"\d+", link, latin(p.replace("–", "-")))
+
+
+# in Appendix A every page named with p.~ or pp.~ is a page of the print (read through on 23 Dec 2026): each becomes a link
+PLIST = re.compile(r"(pp?\.~)(\d+(?:(?:--|–|, | and )\d+)*)")
+
+
+def link_pages(t):
+    return PLIST.sub(lambda m: m.group(1) + re.sub(r"\d+", link, m.group(2)), t)
 
 
 SECTIONS = [("zh", "term", "Chinese terms"), ("zh", "title", "Chinese book titles"), ("ja", "term", "Japanese terms"),
@@ -166,7 +185,7 @@ def notation():
 
 def main():
     used = {"zh": set(), "ja": set()}
-    body_a = INTRO_A + notation()
+    body_a = link_pages(INTRO_A + notation())
     body_b = glossary(used)
     if A is None:
         sys.exit(__doc__)
@@ -182,15 +201,15 @@ def main():
     head = ("% Editorial appendix of the edition (23 December 2026): notation and glossary. Not part of Mikami's book.\n"
             "% Made by make_appendix.py (folder appendix-20261223 of the edition's repository) from notation_en.tex,\n"
             "% glossary_en.tsv and references.tsv. CC0 1.0.\n")
-    (B / "mikami1913_appendix_en.tex").write_text(head + xe_fonts + body_a + body_b, encoding="utf-8")
+    (B / "mikami1913_appendix_en.tex").write_text(head + xe_fonts + body_a + body_b, encoding="utf-8", newline="\n")
     pdf_cmds = ("\\providecommand{\\zhc}[1]{{\\GlyphFace{ZH}#1}}\n"
                 "\\providecommand{\\jac}[1]{{\\GlyphFace{JA}#1}}\n"
                 "\\providecommand{\\mikabox}{\\ensuremath{\\square}}\n")
     if P is not None:
         P.mkdir(parents=True, exist_ok=True)
-        (P / "mikami_appendix.tex").write_text(head + pdf_cmds + body_a + body_b, encoding="utf-8")
+        (P / "mikami_appendix.tex").write_text(head + pdf_cmds + body_a + body_b, encoding="utf-8", newline="\n")
         for lang in ("zh", "ja"):
-            (P / ("text-%s.txt" % lang)).write_text("".join(sorted(used[lang])) + "\n", encoding="utf-8")
+            (P / ("text-%s.txt" % lang)).write_text("".join(sorted(used[lang])) + "\n", encoding="utf-8", newline="\n")
     print("entries written; CJK characters: zh %d, ja %d" % (len(used["zh"]), len(used["ja"])))
 
 

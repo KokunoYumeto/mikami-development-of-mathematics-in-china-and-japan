@@ -22,6 +22,10 @@ Chinese and Japanese terms and book titles with their characters and sources.
 - **Editorial appendix and the check of 23 December 2026:** [appendix-20261223/](appendix-20261223/): the glossary
   and notation as tables and LaTeX, their sources, the script that makes the appendix, and the record of the two
   transcription errors corrected that day ([CHANGES.tsv](appendix-20261223/CHANGES.tsv)).
+- **Links (23 December 2026):** [links-20261223/](links-20261223/): in all four readers Mikami's table of contents,
+  every page number of his index, the text's references to its own pages and the page numbers of the editorial appendix lead
+  to their pages, and links are shown in a quiet blue. Made by macro and program; no word changed, and the text of every page
+  is the same as before.
 - **Records of the second pass:** [second-pass-20261129/](second-pass-20261129/): every correction with its old and new
   text, reason and evidence ([CORRECTIONS.tsv](second-pass-20261129/CORRECTIONS.tsv)), the second readings, the checks
   and the decisions.

@@ -1,0 +1,188 @@
+{
+ "report": {
+  "en": {
+   "contents lines": 53,
+   "index entries with pages": 1655,
+   "index page numbers": 4139,
+   "references in the text": 2,
+   "references": [
+    "the circumference of a circle (see p. 201) will give",
+    "obtained from Takebe's series (given on p. 164) by writin"
+   ]
+  },
+  "en-notes": {
+   "contents lines": 53,
+   "index entries with pages": 1655,
+   "index page numbers": 4139,
+   "references in the text": 8,
+   "references": [
+    "the circumference of a circle (see p. 201) will give",
+    "obtained from Takebe's series (given on p. 164) by writin",
+    "l note.} As in the example on printed page 88, these qu",
+    "in the corrected identity on printed page 320 gives, wi",
+    "d as 22; the work is named on printed page 223.}\\par \\em",
+    "under 1774; the discussion on printed p. 168 (PDF 182)",
+    "y gives 1794; the footnote on printed p. 172 (PDF 186)",
+    "the opening of this chapter (printed p. 260). Both da"
+   ]
+  },
+  "ja": {
+   "contents lines": 53,
+   "index entries with pages": 1655,
+   "index page numbers": 4139,
+   "references in the text": 2,
+   "references": [
+    "frac14\\pi$ を省いている。円周計算で用いた補正過程（201頁参照）をこれら三量に施すと",
+    "dots\\right), \\] であり、Takebe の級数（164頁に掲げた）に、それぞれ $s="
+   ]
+  },
+  "ja-notes": {
+   "contents lines": 53,
+   "index entries with pages": 1655,
+   "index page numbers": 4139,
+   "references in the text": 10,
+   "references": [
+    "frac14\\pi$ を省いている。円周計算で用いた補正過程（201頁参照）をこれら三量に施すと",
+    "dots\\right), \\] であり、Takebe の級数（164頁に掲げた）に、それぞれ $s=",
+    "\\par{\\footnotesize\\emph{編集注。} 印刷頁 88 の例と同様に、これ",
+    "が七十一歳で没した」という同じ項目が、ここでは一七五四年、印刷頁182（PDF196頁）で",
+    "e{編者注：この年表では解が一七七四年の項に置かれているが、印刷頁168（PDF182頁）の",
+    "た\\footnote{編者注：この年表は一七九四年とするが、印刷頁172（PDF186頁）の",
+    "ō Gichō が六十歳で没した\\footnote{編者注：印刷頁184の1774年の出生記",
+    "e{編者注：ここに記された一八〇一年という年は、本章の冒頭（印刷頁260）に同じ稿本について",
+    "'$ の項の分母 $2.2$ は、このとおり印刷されている。印刷頁320の修正後の恒等式に代",
+    "note{編者注：参照頁は原文どおり22とした。この著作名は印刷頁223に現れる。}\\par"
+   ]
+  }
+ },
+ "review": [
+  {
+   "file": "en",
+   "entry": "Chu Shih-chieh, 61, 83, 89 to 99, 103, 106, 108, 109, 98, 110, 112, 114, 124, 126, 157, 163, 180, 181.",
+   "pages": [
+    61,
+    83,
+    89,
+    99,
+    103,
+    106,
+    108,
+    109,
+    98,
+    110,
+    112,
+    114,
+    124,
+    126,
+    157,
+    163,
+    180,
+    181
+   ]
+  },
+  {
+   "file": "en",
+   "entry": "\\emph{ku} (length of a right triangle) 5, 21.",
+   "pages": [
+    5,
+    21
+   ]
+  },
+  {
+   "file": "en-notes",
+   "entry": "Chu Shih-chieh, 61, 83, 89 to 99, 103, 106, 108, 109, 98, 110, 112, 114, 124, 126, 157, 163, 180, 181.",
+   "pages": [
+    61,
+    83,
+    89,
+    99,
+    103,
+    106,
+    108,
+    109,
+    98,
+    110,
+    112,
+    114,
+    124,
+    126,
+    157,
+    163,
+    180,
+    181
+   ]
+  },
+  {
+   "file": "en-notes",
+   "entry": "\\emph{ku} (length of a right triangle) 5, 21.",
+   "pages": [
+    5,
+    21
+   ]
+  },
+  {
+   "file": "ja",
+   "entry": "Chu Shih-chieh、61、83、89 から 99、103、106、108、109、98、110、112、114、124、126、157、163、180、181。",
+   "pages": [
+    61,
+    83,
+    89,
+    99,
+    103,
+    106,
+    108,
+    109,
+    98,
+    110,
+    112,
+    114,
+    124,
+    126,
+    157,
+    163,
+    180,
+    181
+   ]
+  },
+  {
+   "file": "ja",
+   "entry": "\\emph{ku}（直角三角形の長さ） 5, 21.",
+   "pages": [
+    5,
+    21
+   ]
+  },
+  {
+   "file": "ja-notes",
+   "entry": "Chu Shih-chieh、61、83、89 から 99、103、106、108、109、98、110、112、114、124、126、157、163、180、181。",
+   "pages": [
+    61,
+    83,
+    89,
+    99,
+    103,
+    106,
+    108,
+    109,
+    98,
+    110,
+    112,
+    114,
+    124,
+    126,
+    157,
+    163,
+    180,
+    181
+   ]
+  },
+  {
+   "file": "ja-notes",
+   "entry": "\\emph{ku}（直角三角形の長さ） 5, 21.",
+   "pages": [
+    5,
+    21
+   ]
+  }
+ ]
+}

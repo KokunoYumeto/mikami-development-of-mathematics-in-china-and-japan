@@ -7,7 +7,7 @@
 \setCJKmainfont{Harano Aji Mincho}
 \setCJKsansfont{Harano Aji Gothic}
 \usepackage{amsmath,amssymb,array,longtable,booktabs,tikz,enumitem,graphicx,multicol,xcolor}
-\usepackage[hidelinks]{hyperref}
+\usepackage{hyperref}
 \usetikzlibrary{calc}
 \graphicspath{{img/}}
 \setlength{\parindent}{1em}
@@ -44,7 +44,18 @@
     {\mikaEditorialNote{#2}}
     {\IfNoValueTF{#1}{\mikaSourceFootnote{#2}}{\mikaSourceFootnote[#1]{#2}}}}
 \ExplSyntaxOff
-\newcommand{\scanpage}[2]{\clearpage\setcounter{footnote}{0}\setcounter{editorialnote}{0}\noindent{\footnotesize\color{gray}PDF #1 頁 · #2}\par\medskip}
+\newcommand{\scanpage}[2]{\clearpage\setcounter{footnote}{0}\setcounter{editorialnote}{0}\noindent\mikaAnchors{#1}{\footnotesize\color{gray}PDF #1 頁 · #2}\par\medskip}
+% Links (23 Dec 2026): each scan page is a link target, mikascan.NNNN, and each printed page also mikapage.N (printed page N
+% is scan page N+14; pages V to X are scans 0009 to 0014). \mikaP{N} leads to printed page N: Mikami's contents and index and
+% the references of the text to pages of this book use it. Links are set in a quiet colour instead of being hidden.
+\definecolor{mikalink}{RGB}{38,79,120}
+\hypersetup{colorlinks=true,linkcolor=mikalink,urlcolor=mikalink,citecolor=mikalink,filecolor=mikalink,menucolor=mikalink,runcolor=mikalink}
+\newcommand{\mikaTarget}[1]{\hypertarget{mikapage.#1}{}}
+\newcommand{\mikaAnchors}[1]{\hypertarget{mikascan.#1}{}%
+  \ifnum#1>14 \ifnum#1<362 \edef\mikaPg{\the\numexpr#1-14\relax}\expandafter\mikaTarget\expandafter{\mikaPg}\fi\fi
+  \ifnum#1>8 \ifnum#1<15 \edef\mikaPg{\ifcase\numexpr#1-8\relax\or V\or VI\or VII\or VIII\or IX\or X\fi}%
+    \expandafter\mikaTarget\expandafter{\mikaPg}\fi\fi}
+\newcommand{\mikaP}[1]{\hyperlink{mikapage.#1}{#1}}
 \newcommand{\scanfooter}{}
 \newcommand{\unclear}[1]{\textsuperscript{[?~#1]}}
 \providecommand{\textls}[2][]{#2}
@@ -91,8 +102,8 @@
 \node[font=\scriptsize] at (6,-3.4) {The \emph{lo-shu}.};
 \end{tikzpicture}}
 \newcommand{\magicsquare}{\begin{array}{|c|c|c|}\hline 4&9&2\\\hline 3&5&7\\\hline 8&1&6\\\hline\end{array}}
-\newcommand{\tocline}[2]{\noindent\parbox[t]{0.82\linewidth}{#1}\dotfill #2\par}
-\newcommand{\toclinewide}[2]{\noindent\parbox[t]{0.86\linewidth}{#1}\dotfill #2\par}
+\newcommand{\tocline}[2]{\noindent\parbox[t]{0.82\linewidth}{\hyperlink{mikapage.#2}{#1}}\dotfill \mikaP{#2}\par}
+\newcommand{\toclinewide}[2]{\noindent\parbox[t]{0.86\linewidth}{\hyperlink{mikapage.#2}{#1}}\dotfill \mikaP{#2}\par}
 \newcommand{\scandetail}[1]{{\footnotesize\emph{#1}}}
 \newcommand{\teubnermark}{%
 \begin{tikzpicture}[scale=.42,baseline=(current bounding box.center)]
@@ -6075,7 +6086,7 @@ Miyagi&Wakan Sampō&1695&$0\cdot51$
 \[
 a=0\cdot6664,\qquad b=0\cdot6666,\qquad c=0\cdot66665
 \]
-と求める。ここでは因子 $\frac14\pi$ を省いている。円周計算で用いた補正過程（201頁参照）をこれら三量に施すと、$0\cdot666\frac23$ を得る。これに $\frac\pi4=\frac14\times\frac{355}{113}$ を掛け、球体積の最終結果
+と求める。ここでは因子 $\frac14\pi$ を省いている。円周計算で用いた補正過程（\mikaP{201}頁参照）をこれら三量に施すと、$0\cdot666\frac23$ を得る。これに $\frac\pi4=\frac14\times\frac{355}{113}$ を掛け、球体積の最終結果
 \[
 0\cdot523\frac{203}{339}=\frac{355}{6\times113}=d^3\times\frac\pi6
 \]
@@ -6402,7 +6413,7 @@ $\alpha$、$\beta$、$\gamma$ などの実際の値は、それらが徐々に�
 \[
 \tag{2}\pi^2=4\left(1+\frac26+\frac{2.8}{6.15}+\frac{2.8.18}{6.15.28}+\cdots\right),
 \]
-であり、Takebe の級数（164頁に掲げた）に、それぞれ $s=\frac12d$ と $s=d$ を置いて得られた。
+であり、Takebe の級数（\mikaP{164}頁に掲げた）に、それぞれ $s=\frac12d$ と $s=d$ を置いて得られた。
 
 Matsunaga は一七三九年または一七三八年の \emph{Hōyen Sankyō} に、二級数
 \[
@@ -10841,1717 +10852,1717 @@ Hayashi Tsuruichi は徳島に生まれ、東京帝国大学で教育を受け�
 索引。
 \end{center}
 
-\emph{A-ar-ji-pa-la}（すなわち代数）、120.\par
-計算盤・そろばん、14, 27, 86, 107, 110, 111, 156.\par
-計算盤による代数、117.\par
-計算盤による算術、73.\par
-Abe no Seimei、179.\par
-加法、代数的、21, 89.\par
-Ai Yüeh-so、126, 128.\par
-Aida Ammei、168, 169, 170, 174, 183, 185, 186, 187, 247---256, 269, 324.\par
-Aida-Fujita 論争、168, 169.\par
-Ajima Chokuyen、168, 170, 171, 172, 173, 177, 183, 184, 185, 186, 205, 223, 227, 228, 238---246, 248, 278.\par
-Akita Giichi、189.\par
-A-lao-wa-ting、100.\par
-代数、36, 117, 120, 121, 127, 160.\par
-代数、この語のアラビア起源、160.\par
-代数、中国の、36, 61, 77, 79, 84, 90, 94, 99.\par
-代数、中国の計算盤による、87.\par
-代数、ヨーロッパの、77, 120.\par
-代数、道具を用いる、157.\par
-代数、日本の、162, 181, 182.\par
-代数、西洋の、160.\par
-代数的加法、21, 89.\par
-代数的な考察・操作・取扱いなど、17, 36, 53, 56, 63, 78, 79, 81, 84, 89, 117, 118, 121, 161, 168.\par
-代数式、23, 81, 151.\par
-代数的記法、162.\par
-代数的減法、21.\par
-混合法、16.\par
-交互交換（\emph{hu-huan}）、86.\par
-交互交換、二重の（\emph{chung hu-huan}）、86.\par
-Amano Yeishin、191, 326.\par
-Andō Kichiji、181.\par
-Andō Yūyeki、180, 200.\par
-太陽の視運動の角速度、104.\par
-環状の田、11.\par
-Anthoniszoon, Adriaan、Metius の父、50.\par
-An-ti 帝、46.\par
-Aoyama Riyei、182, 291.\par
-アラビア、70, 98---108, 136.\par
-アラビアの天文学者、99, 101, 106, 107; 111.\par
-アラビアの天文器械、100, 111.\par
-アラビアの暦、100, 108.\par
-アラビア人、50, 70, 98, 99, 100, 106, 107.\par
-アラビアの科学、98, 101, 107.\par
-Araki Son-yei、180, 182, 322, 323.\par
-Arashi Shichō、191.\par
-Archimedes、50.\par
-Arima Raidō 侯、160, 182, 184, 185, 202, 324.\par
-算術、2, 8, 9, 37, 39, 64, 110, 117, 127, 157, 179.\par
-算術、筆算の一方式、59.\par
-算術、ヨーロッパの、113, 122, 190.\par
-『五経算術』、45.\par
-『九章算術』、2, 3, 8---25, 29, 32, 34, 38, 45, 46, 47, 53, 55, 57, 61, 63, 65.\par
-『孫子算経』、25---33, 38.\par
-算術三角形、90, 106.\par
-Arizawa Chitei、183.\par
-Asada Gōryū、184, 186.\par
-Ashikaga 幕府、179, 200.\par
-天文学者、65, 99, 107, 116.\par
-天文局、53, 58, 59, 61, 64, 101, 106, 107, 114, 115, 116, 145.\par
-天文局、Hui-hui の、101, 106, 107.\par
-天文局、Yuen の、106.\par
-幕府の天文局、177, 324.\par
-天文学または天文理論など、7, 9, 10, 58, 98, 101, 112, 127, 135, 175, 179, 180.\par
-天文学、ヨーロッパまたは西洋の、110, 113.\par
-自動船、52.\par
-Awayama、164.\par
+\emph{A-ar-ji-pa-la}（すなわち代数）、\mikaP{120}.\par
+計算盤・そろばん、\mikaP{14}, \mikaP{27}, \mikaP{86}, \mikaP{107}, \mikaP{110}, \mikaP{111}, \mikaP{156}.\par
+計算盤による代数、\mikaP{117}.\par
+計算盤による算術、\mikaP{73}.\par
+Abe no Seimei、\mikaP{179}.\par
+加法、代数的、\mikaP{21}, \mikaP{89}.\par
+Ai Yüeh-so、\mikaP{126}, \mikaP{128}.\par
+Aida Ammei、\mikaP{168}, \mikaP{169}, \mikaP{170}, \mikaP{174}, \mikaP{183}, \mikaP{185}, \mikaP{186}, \mikaP{187}, \mikaP{247}---\mikaP{256}, \mikaP{269}, \mikaP{324}.\par
+Aida-Fujita 論争、\mikaP{168}, \mikaP{169}.\par
+Ajima Chokuyen、\mikaP{168}, \mikaP{170}, \mikaP{171}, \mikaP{172}, \mikaP{173}, \mikaP{177}, \mikaP{183}, \mikaP{184}, \mikaP{185}, \mikaP{186}, \mikaP{205}, \mikaP{223}, \mikaP{227}, \mikaP{228}, \mikaP{238}---\mikaP{246}, \mikaP{248}, \mikaP{278}.\par
+Akita Giichi、\mikaP{189}.\par
+A-lao-wa-ting、\mikaP{100}.\par
+代数、\mikaP{36}, \mikaP{117}, \mikaP{120}, \mikaP{121}, \mikaP{127}, \mikaP{160}.\par
+代数、この語のアラビア起源、\mikaP{160}.\par
+代数、中国の、\mikaP{36}, \mikaP{61}, \mikaP{77}, \mikaP{79}, \mikaP{84}, \mikaP{90}, \mikaP{94}, \mikaP{99}.\par
+代数、中国の計算盤による、\mikaP{87}.\par
+代数、ヨーロッパの、\mikaP{77}, \mikaP{120}.\par
+代数、道具を用いる、\mikaP{157}.\par
+代数、日本の、\mikaP{162}, \mikaP{181}, \mikaP{182}.\par
+代数、西洋の、\mikaP{160}.\par
+代数的加法、\mikaP{21}, \mikaP{89}.\par
+代数的な考察・操作・取扱いなど、\mikaP{17}, \mikaP{36}, \mikaP{53}, \mikaP{56}, \mikaP{63}, \mikaP{78}, \mikaP{79}, \mikaP{81}, \mikaP{84}, \mikaP{89}, \mikaP{117}, \mikaP{118}, \mikaP{121}, \mikaP{161}, \mikaP{168}.\par
+代数式、\mikaP{23}, \mikaP{81}, \mikaP{151}.\par
+代数的記法、\mikaP{162}.\par
+代数的減法、\mikaP{21}.\par
+混合法、\mikaP{16}.\par
+交互交換（\emph{hu-huan}）、\mikaP{86}.\par
+交互交換、二重の（\emph{chung hu-huan}）、\mikaP{86}.\par
+Amano Yeishin、\mikaP{191}, \mikaP{326}.\par
+Andō Kichiji、\mikaP{181}.\par
+Andō Yūyeki、\mikaP{180}, \mikaP{200}.\par
+太陽の視運動の角速度、\mikaP{104}.\par
+環状の田、\mikaP{11}.\par
+Anthoniszoon, Adriaan、Metius の父、\mikaP{50}.\par
+An-ti 帝、\mikaP{46}.\par
+Aoyama Riyei、\mikaP{182}, \mikaP{291}.\par
+アラビア、\mikaP{70}, \mikaP{98}---\mikaP{108}, \mikaP{136}.\par
+アラビアの天文学者、\mikaP{99}, \mikaP{101}, \mikaP{106}, \mikaP{107}; \mikaP{111}.\par
+アラビアの天文器械、\mikaP{100}, \mikaP{111}.\par
+アラビアの暦、\mikaP{100}, \mikaP{108}.\par
+アラビア人、\mikaP{50}, \mikaP{70}, \mikaP{98}, \mikaP{99}, \mikaP{100}, \mikaP{106}, \mikaP{107}.\par
+アラビアの科学、\mikaP{98}, \mikaP{101}, \mikaP{107}.\par
+Araki Son-yei、\mikaP{180}, \mikaP{182}, \mikaP{322}, \mikaP{323}.\par
+Arashi Shichō、\mikaP{191}.\par
+Archimedes、\mikaP{50}.\par
+Arima Raidō 侯、\mikaP{160}, \mikaP{182}, \mikaP{184}, \mikaP{185}, \mikaP{202}, \mikaP{324}.\par
+算術、\mikaP{2}, \mikaP{8}, \mikaP{9}, \mikaP{37}, \mikaP{39}, \mikaP{64}, \mikaP{110}, \mikaP{117}, \mikaP{127}, \mikaP{157}, \mikaP{179}.\par
+算術、筆算の一方式、\mikaP{59}.\par
+算術、ヨーロッパの、\mikaP{113}, \mikaP{122}, \mikaP{190}.\par
+『五経算術』、\mikaP{45}.\par
+『九章算術』、\mikaP{2}, \mikaP{3}, \mikaP{8}---\mikaP{25}, \mikaP{29}, \mikaP{32}, \mikaP{34}, \mikaP{38}, \mikaP{45}, \mikaP{46}, \mikaP{47}, \mikaP{53}, \mikaP{55}, \mikaP{57}, \mikaP{61}, \mikaP{63}, \mikaP{65}.\par
+『孫子算経』、\mikaP{25}---\mikaP{33}, \mikaP{38}.\par
+算術三角形、\mikaP{90}, \mikaP{106}.\par
+Arizawa Chitei、\mikaP{183}.\par
+Asada Gōryū、\mikaP{184}, \mikaP{186}.\par
+Ashikaga 幕府、\mikaP{179}, \mikaP{200}.\par
+天文学者、\mikaP{65}, \mikaP{99}, \mikaP{107}, \mikaP{116}.\par
+天文局、\mikaP{53}, \mikaP{58}, \mikaP{59}, \mikaP{61}, \mikaP{64}, \mikaP{101}, \mikaP{106}, \mikaP{107}, \mikaP{114}, \mikaP{115}, \mikaP{116}, \mikaP{145}.\par
+天文局、Hui-hui の、\mikaP{101}, \mikaP{106}, \mikaP{107}.\par
+天文局、Yuen の、\mikaP{106}.\par
+幕府の天文局、\mikaP{177}, \mikaP{324}.\par
+天文学または天文理論など、\mikaP{7}, \mikaP{9}, \mikaP{10}, \mikaP{58}, \mikaP{98}, \mikaP{101}, \mikaP{112}, \mikaP{127}, \mikaP{135}, \mikaP{175}, \mikaP{179}, \mikaP{180}.\par
+天文学、ヨーロッパまたは西洋の、\mikaP{110}, \mikaP{113}.\par
+自動船、\mikaP{52}.\par
+Awayama、\mikaP{164}.\par
 \medskip
-Baba Nobutake、182.\par
-Baba Seitō、188, 190.\par
-Baba Seitoku、189.\par
-バビロン、1, 7.\par
-バビロニア人、1, 7.\par
-珠算（\emph{chu-suan}）、111.\par
-Ban Seiyei、170, 184.\par
-バナナの葉の形をした田、71.\par
-Bansho Shirabe-sho、190.\par
-定母、66, 67.\par
-Bernoulli, Johann、149.\par
-\emph{Bikai Sampō}、182.\par
-二項係数、106.\par
-二項級数、164, 167, 171, 274.\par
+Baba Nobutake、\mikaP{182}.\par
+Baba Seitō、\mikaP{188}, \mikaP{190}.\par
+Baba Seitoku、\mikaP{189}.\par
+バビロン、\mikaP{1}, \mikaP{7}.\par
+バビロニア人、\mikaP{1}, \mikaP{7}.\par
+珠算（\emph{chu-suan}）、\mikaP{111}.\par
+Ban Seiyei、\mikaP{170}, \mikaP{184}.\par
+バナナの葉の形をした田、\mikaP{71}.\par
+Bansho Shirabe-sho、\mikaP{190}.\par
+定母、\mikaP{66}, \mikaP{67}.\par
+Bernoulli, Johann、\mikaP{149}.\par
+\emph{Bikai Sampō}、\mikaP{182}.\par
+二項係数、\mikaP{106}.\par
+二項級数、\mikaP{164}, \mikaP{167}, \mikaP{171}, \mikaP{274}.\par
 
 \scanpage{0346}{印刷頁332（左上）}
-Bôdhidharma, 56.\par
-Brahmagupta, 23, 136, 137.\par
-\emph{Brahman Chieh-ch'ieh Hsien-jên T'ien-wen-shuo}（バラモン Chieh-ch'ieh Hsien-jên の天文学説）, 58.\par
-\emph{Brahman Suan-ching}（バラモンの算術古典）, 58.\par
-\emph{Brahman Suan-fa}（バラモンの\emph{算術規則}）, 58.\par
-\emph{Brahman T'ien-ching}（バラモンの天の理論）, 58.\par
-\emph{Brahman T'ien-wen-ching}（バラモンの天文学古典）, 58.\par
-仏陀, 58, 187.\par
-仏教, 25, 38, 45, 56, 57, 58, 98, 156, 179.\par
-仏教の経典, 56, 58.\par
-仏教徒, 56.\par
-\emph{Bukkoku Rekishō-hen}, 187.\par
-\emph{Bundo Seizu}, 187.\par
-\emph{Bun-ya Seizu}, 190.\par
-\emph{Burin Inken-roku}, 325.\par
-\emph{Burin Kembun-roku}, 325\par
-\emph{Byōdai Meichi}, 162, 181.\par
+Bôdhidharma, \mikaP{56}.\par
+Brahmagupta, \mikaP{23}, \mikaP{136}, \mikaP{137}.\par
+\emph{Brahman Chieh-ch'ieh Hsien-jên T'ien-wen-shuo}（バラモン Chieh-ch'ieh Hsien-jên の天文学説）, \mikaP{58}.\par
+\emph{Brahman Suan-ching}（バラモンの算術古典）, \mikaP{58}.\par
+\emph{Brahman Suan-fa}（バラモンの\emph{算術規則}）, \mikaP{58}.\par
+\emph{Brahman T'ien-ching}（バラモンの天の理論）, \mikaP{58}.\par
+\emph{Brahman T'ien-wen-ching}（バラモンの天文学古典）, \mikaP{58}.\par
+仏陀, \mikaP{58}, \mikaP{187}.\par
+仏教, \mikaP{25}, \mikaP{38}, \mikaP{45}, \mikaP{56}, \mikaP{57}, \mikaP{58}, \mikaP{98}, \mikaP{156}, \mikaP{179}.\par
+仏教の経典, \mikaP{56}, \mikaP{58}.\par
+仏教徒, \mikaP{56}.\par
+\emph{Bukkoku Rekishō-hen}, \mikaP{187}.\par
+\emph{Bundo Seizu}, \mikaP{187}.\par
+\emph{Bun-ya Seizu}, \mikaP{190}.\par
+\emph{Burin Inken-roku}, \mikaP{325}.\par
+\emph{Burin Kembun-roku}, \mikaP{325}\par
+\emph{Byōdai Meichi}, \mikaP{162}, \mikaP{181}.\par
 \medskip
-計算盤, 73, 74, 77.\par
-算木, 13, 14, 17, 20, 24, 27, 28, 44, 59, 73, 74, 81, 82, 84, 88, 91, 94, 99, 157, 158, 161, 163.\par
-微積分学, 126, 178, 262.\par
-微分学, 220.\par
-微分積分学, 127, 171.\par
-積分学, 301.\par
-暦または暦法, 5, 45, 51, 52, 53, 59, 60, 68, 99. 100, 101, 115, 122.\par
-暦に関する規定, 1.\par
-暦に関する事項, 4, 46, 121, 135, 138, 151, 179.\par
-暦の理論または暦学, 7, 44, 51, 107, 117, 163\par
-Cantor, Moritz, 6, 79, 101, 106, 136.\par
-懸垂線, 176, 190, 191, 294---300.\par
-天元, 65, 66, 68, 81, 83, 84, 88, 90, 91, 109, 117, 121, 124, 161.\par
-天元代数、または天元術の代数, 36, 83, 90, 109, 110, 112, 120, 158, 160.\par
-天元術, 25, 89, 90, 120, 124, 128, 157, 158, 159, 161, 162, 167, 180, 181, 182, 262, 281.\par
-天球儀, 100, 186.\par
-天の単子, 65.\par
-天球, 101, 102.\par
-中央アジア, 56, 98.\par
-重心, 170, 175, 176, 188, 190, 296, 297, 303.\par
-Chai 王朝, 52.\par
-Cha-ma-li-ting または Cha-ma-lu-ting, 100.\par
-Chang Chi, 135.\par
-Chang Chiao, 111.\par
-Chang Chien, 125.\par
-Chang Ch'i-mei, 64.\par
-Chang Ch'iu-chien, 37, 39 から 43, 45, 46, 52, 53, 61.\par
-\emph{Chang Ch'iu-chien Suan-ching}（Chang Ch'iu-ching の算術古典）, 39---43, 45.\par
-Chang Chun-ch'ing, 4, 5, 6.\par
-Chang Hêng, 4, 46, 47, 57. 70, 136, 137.\par
-Chang Hung, 145.\par
-Chang 先生, 144.\par
-Chang T'sang, 9, 10, 73.\par
-Chang Tun-jen, 125.\par
-Chang Yu, 106.\par
-Chang Yu-chin, 53, 135, 136.\par
-Chang-i, 2\par
-\emph{chao-ch'a} 法, 103, 104, 106, 122, 163.\par
-\emph{chao-ch'a} 表, 105.\par
-\emph{Chao-tan}, 90.\par
-Ch'ên Chi-hsin, 145.\par
-Ch'ên Chin-fei, 125.\par
-Ch'ên Chin-mo, 138.\par
-Ch'ên Huo, 51, 61--63, 136, 137.\par
-Ch'ên Jang, 107.\par
-Ch'ên Luan, 4, 13, 37, 38, 43, 44, 45, 46, 52, 57, 58, 111, 138.\par
-Ch'ên Pi-chih, 111.\par
-Ch'ên Shih-jen, 122.\par
-Ch'ên Yüan-ching, 60.\par
-\emph{chêng}（正）, 18, 20.\par
-Chêng Kao-shong, 111.\par
-Ch'êng Tai-wai, 59, 110. 111, 114, 139, 157, 163, 179, 181, 200.\par
-\emph{chêng-fu-shu}, 20.\par
-\emph{Ch'êng-ming Suan-fa}, 111.\par
-Ch'êng-Wang, 5.\par
-Ch'en-liu-Wang, 9, 34.\par
-Ch'ên-Tsŭ, 4, 7, 8.\par
-\emph{ch'i}, 68.\par
-Chi Li-an, 116.\par
-Chia Hong, 89.\par
-Chiang Chou, 90.\par
-Chiao Hsün, 80, 124, 125, 126, 132.\par
-\emph{chia-tsŭ} または \emph{kia-tsŭ}, 2, 68.\par
-Chiba Saiin, 184.\par
-Chiba Tsuneichi, 191.\par
-Chiba Yūshichi, 188, 190.\par
-\emph{chi-ch'a}（量の差）, 104\par
-\emph{chi-chü}, 5.\par
-Chieh-ch'ieh Hsin-jên, 58.\par
-\emph{chieh-ken-fang}, 117, 119, 120.\par
-Ch'ien Tai-hsin, 124.\par
-Ch'ien T'ang, 111, 137, 138.\par
-\emph{Chien-ching}, 90.\par
-\emph{Chien-hsiao Chou-pei}, 135.\par
-\emph{Ch'ien-k'un K'uo-nang}, 91.\par
-Chih, 139.\par
-\emph{Chih-ch'ü-shu}, 127.\par
-\emph{Chih-ch'ü T'u-hsieh}, 127.\par
-\emph{Chih-ming Suan-fa}, 111.\par
-\emph{Chi-ho Lun-yüeh}, 116.\par
-\emph{Chihō Sampō-shū}, \emph{Shimpen}, 182.\par
-\emph{Chihō Sanhenshū}, 180.\par
-\emph{Chi-ho Yüan-pen}（幾何学原論）, 113.\par
-\emph{Ch'ih-shui I-chei}, 120, 141, 142.\par
+計算盤, \mikaP{73}, \mikaP{74}, \mikaP{77}.\par
+算木, \mikaP{13}, \mikaP{14}, \mikaP{17}, \mikaP{20}, \mikaP{24}, \mikaP{27}, \mikaP{28}, \mikaP{44}, \mikaP{59}, \mikaP{73}, \mikaP{74}, \mikaP{81}, \mikaP{82}, \mikaP{84}, \mikaP{88}, \mikaP{91}, \mikaP{94}, \mikaP{99}, \mikaP{157}, \mikaP{158}, \mikaP{161}, \mikaP{163}.\par
+微積分学, \mikaP{126}, \mikaP{178}, \mikaP{262}.\par
+微分学, \mikaP{220}.\par
+微分積分学, \mikaP{127}, \mikaP{171}.\par
+積分学, \mikaP{301}.\par
+暦または暦法, \mikaP{5}, \mikaP{45}, \mikaP{51}, \mikaP{52}, \mikaP{53}, \mikaP{59}, \mikaP{60}, \mikaP{68}, \mikaP{99}. \mikaP{100}, \mikaP{101}, \mikaP{115}, \mikaP{122}.\par
+暦に関する規定, \mikaP{1}.\par
+暦に関する事項, \mikaP{4}, \mikaP{46}, \mikaP{121}, \mikaP{135}, \mikaP{138}, \mikaP{151}, \mikaP{179}.\par
+暦の理論または暦学, \mikaP{7}, \mikaP{44}, \mikaP{51}, \mikaP{107}, \mikaP{117}, \mikaP{163}\par
+Cantor, Moritz, \mikaP{6}, \mikaP{79}, \mikaP{101}, \mikaP{106}, \mikaP{136}.\par
+懸垂線, \mikaP{176}, \mikaP{190}, \mikaP{191}, \mikaP{294}---\mikaP{300}.\par
+天元, \mikaP{65}, \mikaP{66}, \mikaP{68}, \mikaP{81}, \mikaP{83}, \mikaP{84}, \mikaP{88}, \mikaP{90}, \mikaP{91}, \mikaP{109}, \mikaP{117}, \mikaP{121}, \mikaP{124}, \mikaP{161}.\par
+天元代数、または天元術の代数, \mikaP{36}, \mikaP{83}, \mikaP{90}, \mikaP{109}, \mikaP{110}, \mikaP{112}, \mikaP{120}, \mikaP{158}, \mikaP{160}.\par
+天元術, \mikaP{25}, \mikaP{89}, \mikaP{90}, \mikaP{120}, \mikaP{124}, \mikaP{128}, \mikaP{157}, \mikaP{158}, \mikaP{159}, \mikaP{161}, \mikaP{162}, \mikaP{167}, \mikaP{180}, \mikaP{181}, \mikaP{182}, \mikaP{262}, \mikaP{281}.\par
+天球儀, \mikaP{100}, \mikaP{186}.\par
+天の単子, \mikaP{65}.\par
+天球, \mikaP{101}, \mikaP{102}.\par
+中央アジア, \mikaP{56}, \mikaP{98}.\par
+重心, \mikaP{170}, \mikaP{175}, \mikaP{176}, \mikaP{188}, \mikaP{190}, \mikaP{296}, \mikaP{297}, \mikaP{303}.\par
+Chai 王朝, \mikaP{52}.\par
+Cha-ma-li-ting または Cha-ma-lu-ting, \mikaP{100}.\par
+Chang Chi, \mikaP{135}.\par
+Chang Chiao, \mikaP{111}.\par
+Chang Chien, \mikaP{125}.\par
+Chang Ch'i-mei, \mikaP{64}.\par
+Chang Ch'iu-chien, \mikaP{37}, \mikaP{39} から \mikaP{43}, \mikaP{45}, \mikaP{46}, \mikaP{52}, \mikaP{53}, \mikaP{61}.\par
+\emph{Chang Ch'iu-chien Suan-ching}（Chang Ch'iu-ching の算術古典）, \mikaP{39}---\mikaP{43}, \mikaP{45}.\par
+Chang Chun-ch'ing, \mikaP{4}, \mikaP{5}, \mikaP{6}.\par
+Chang Hêng, \mikaP{4}, \mikaP{46}, \mikaP{47}, \mikaP{57}. \mikaP{70}, \mikaP{136}, \mikaP{137}.\par
+Chang Hung, \mikaP{145}.\par
+Chang 先生, \mikaP{144}.\par
+Chang T'sang, \mikaP{9}, \mikaP{10}, \mikaP{73}.\par
+Chang Tun-jen, \mikaP{125}.\par
+Chang Yu, \mikaP{106}.\par
+Chang Yu-chin, \mikaP{53}, \mikaP{135}, \mikaP{136}.\par
+Chang-i, \mikaP{2}\par
+\emph{chao-ch'a} 法, \mikaP{103}, \mikaP{104}, \mikaP{106}, \mikaP{122}, \mikaP{163}.\par
+\emph{chao-ch'a} 表, \mikaP{105}.\par
+\emph{Chao-tan}, \mikaP{90}.\par
+Ch'ên Chi-hsin, \mikaP{145}.\par
+Ch'ên Chin-fei, \mikaP{125}.\par
+Ch'ên Chin-mo, \mikaP{138}.\par
+Ch'ên Huo, \mikaP{51}, \mikaP{61}--\mikaP{63}, \mikaP{136}, \mikaP{137}.\par
+Ch'ên Jang, \mikaP{107}.\par
+Ch'ên Luan, \mikaP{4}, \mikaP{13}, \mikaP{37}, \mikaP{38}, \mikaP{43}, \mikaP{44}, \mikaP{45}, \mikaP{46}, \mikaP{52}, \mikaP{57}, \mikaP{58}, \mikaP{111}, \mikaP{138}.\par
+Ch'ên Pi-chih, \mikaP{111}.\par
+Ch'ên Shih-jen, \mikaP{122}.\par
+Ch'ên Yüan-ching, \mikaP{60}.\par
+\emph{chêng}（正）, \mikaP{18}, \mikaP{20}.\par
+Chêng Kao-shong, \mikaP{111}.\par
+Ch'êng Tai-wai, \mikaP{59}, \mikaP{110}. \mikaP{111}, \mikaP{114}, \mikaP{139}, \mikaP{157}, \mikaP{163}, \mikaP{179}, \mikaP{181}, \mikaP{200}.\par
+\emph{chêng-fu-shu}, \mikaP{20}.\par
+\emph{Ch'êng-ming Suan-fa}, \mikaP{111}.\par
+Ch'êng-Wang, \mikaP{5}.\par
+Ch'en-liu-Wang, \mikaP{9}, \mikaP{34}.\par
+Ch'ên-Tsŭ, \mikaP{4}, \mikaP{7}, \mikaP{8}.\par
+\emph{ch'i}, \mikaP{68}.\par
+Chi Li-an, \mikaP{116}.\par
+Chia Hong, \mikaP{89}.\par
+Chiang Chou, \mikaP{90}.\par
+Chiao Hsün, \mikaP{80}, \mikaP{124}, \mikaP{125}, \mikaP{126}, \mikaP{132}.\par
+\emph{chia-tsŭ} または \emph{kia-tsŭ}, \mikaP{2}, \mikaP{68}.\par
+Chiba Saiin, \mikaP{184}.\par
+Chiba Tsuneichi, \mikaP{191}.\par
+Chiba Yūshichi, \mikaP{188}, \mikaP{190}.\par
+\emph{chi-ch'a}（量の差）, \mikaP{104}\par
+\emph{chi-chü}, \mikaP{5}.\par
+Chieh-ch'ieh Hsin-jên, \mikaP{58}.\par
+\emph{chieh-ken-fang}, \mikaP{117}, \mikaP{119}, \mikaP{120}.\par
+Ch'ien Tai-hsin, \mikaP{124}.\par
+Ch'ien T'ang, \mikaP{111}, \mikaP{137}, \mikaP{138}.\par
+\emph{Chien-ching}, \mikaP{90}.\par
+\emph{Chien-hsiao Chou-pei}, \mikaP{135}.\par
+\emph{Ch'ien-k'un K'uo-nang}, \mikaP{91}.\par
+Chih, \mikaP{139}.\par
+\emph{Chih-ch'ü-shu}, \mikaP{127}.\par
+\emph{Chih-ch'ü T'u-hsieh}, \mikaP{127}.\par
+\emph{Chih-ming Suan-fa}, \mikaP{111}.\par
+\emph{Chi-ho Lun-yüeh}, \mikaP{116}.\par
+\emph{Chihō Sampō-shū}, \emph{Shimpen}, \mikaP{182}.\par
+\emph{Chihō Sanhenshū}, \mikaP{180}.\par
+\emph{Chi-ho Yüan-pen}（幾何学原論）, \mikaP{113}.\par
+\emph{Ch'ih-shui I-chei}, \mikaP{120}, \mikaP{141}, \mikaP{142}.\par
 Chih の値, 139.
 
 \scanpage{0347}{印刷頁 333}
-\emph{Chikei Kaigi}、190\par
-\emph{Chi-ku Hsi-t'ao}、125。\par
-\emph{Chi-ku Suan-ching}、53 から 56、125。\par
-\emph{Chi-mong Fa-ming Suan-fa}、111。\par
-Chin 王国、68、79、83、100。\par
-Ch'in 王国、4、9、10、56。\par
-Ch'in Chiu-shao、36、51、60、61、63---78、79、81、82、83、84、88、89、90、92、99、112、125、129、136、137、163。\par
-Chin 王朝、34、47、49。\par
-Chin Hsieh、111。\par
-Ch'ing または Shing 王朝、77、110、115、116、121、128、138。\par
-Ching Ch'ou-ch'ang、9、10、73。\par
-\emph{Ching-chai Wen-chi}、80。\par
-\emph{Chin-kō Shū}、227。\par
-\emph{Chin-shu}（Chin 王朝の記録）、9、34。\par
-\emph{ch'i-su}（合同式の剰余）、66。\par
-\emph{Chiu-chang}（九章）、2、8、9、151、284。\par
-\emph{Chiu-chang Hsiang-chu Suan-fa}、111。\par
-\emph{Chiu-chang Hsiang-t'ung Suan-fa}、111。\par
-\emph{Chiu-chang Pi-lei}、111。\par
-\emph{Chiu-chang Suan-fa}、109。\par
-\emph{Chiu-chang Suan-shu}（九章算術）、2、8---25、63。\par
-\emph{Chiu-chang T'ung-ming Suan-fa}、111。\par
-\emph{Chiu-chih-Li} または \emph{Chiu-chih 暦}、59、60、61、73、99。\par
-\emph{Chiu-i Suan-shu}、125。\par
-\emph{Chōken Bengi}、183。\par
-\emph{choku-bishi}、308、315、316、318、320。\par
-Chong-a-li、107。\par
-\emph{Ch'ong-ch'u T'ung-pien Suan-pong}、86。\par
-Chou 王朝、4。\par
-Chou 王国または王朝、38、45。\par
-Chou Mi、64。\par
-Chou Shu-hsiao、109。\par
-\emph{Chou-ching Shuo}、138。\par
-\emph{Chou-jen Ch'uan}（天文学者および数学者の伝記集）、2、26、123。\par
-Chou-Kong、4、5、7、9、46。\par
-Chou-Kong の定理、95、139。\par
-\emph{Chou-pei}、4---8、45、46、57、185。\par
-\emph{Chou-pei Suan-ching}、4。\par
-キリスト教、108、113、180。\par
-キリスト教徒、98、112。\par
-Chu Hung、141、144、150、151。\par
-Chu I-tsun、25。\par
-Chu K'o-pao、124、126、128、138、144、150、151、152、153。\par
-Chu Shih-chieh、61、83、89 から 99、103、106、108、109、98、110、112、114、124、126、157、163、180、181。\par
-Chu Yuen-ying、111。\par
-\emph{Chūgaku Sampō}、182。\par
-\emph{Chui-shu}、45、50、51、52。\par
-\emph{chui-shu}、50、51。\par
-\emph{Chui-shu Shih-ming}、145。\par
-\emph{Chung-ch'a}、34。\par
-\emph{chung-ch'a}、34、35。\par
-\emph{Ch'ung-chên Li-shu} または \emph{Ch'ung-chên 暦}、114、115。\par
-\emph{chung hu-huan}（二重交互交換）、86。\par
-\emph{Chung-hsiao}（力学）、126。\par
-\emph{chün-shu}（混合法）、16。\par
-\emph{chüs}（定規）、5。\par
-\emph{Chūsan-shiki}、183。\par
-\emph{Chūsan Shinan}、184。\par
-\emph{chu-suan}（珠算）、111。\par
-Chü-t'an（または Gudon）、58。\par
-Chü-t'an（仏陀）、59。\par
-Chü-t'an Ch'ien、58、59、60。\par
-Chü-t'an Chüan、58、59。\par
-Chü-t'an Hsi-ta、58、59、60。\par
-Chü-t'an Lo、58、59。\par
-円の弧、または円弧、62、80、164、165、166、189、210---212、217、218、278。\par
-円の面積、または円面積、6、10、29、39、49。\par
-円周、6、8、14、46、47、128、141、143、153、166、204。\par
-円の矢高、80。\par
-円の扇形、11。\par
-円測、または円の測定、46---53、57、80、108、109、128、135、138、142---155、164、165、180、183、188、200、201、202、217---222、278。\par
-円の原理、164、165、166、182。\par
-円錐、15、42、176。\par
-円柱、15、151、172、176。\par
-円形の樽の体積、69。\par
-円弓形の高さ、42、88、97、98、103、123、153、166。\par
-円弓形の面積、11、22、38、39、42、71、80、109。\par
-円弓形の矢高と弧長との比の最大値、218。\par
-円の理論、164、166、167、170、171、172、173、175、185、188、189、190、191、205、222、279、284、304、307。\par
-共同購入、16。\par
-速度と労役の質の比較、16。\par
-Confucius、123。\par
-Congobaldi、114。\par
-円錐曲線論、127。\par
-円錐曲線、126。\par
-連分数、183、185、223---229。\par
-無限連乗積、186。\par
-Corvino、113。\par
-宇宙の創成論、47。\par
-交差乗法、16、17、197、254、255。\par
+\emph{Chikei Kaigi}、\mikaP{190}\par
+\emph{Chi-ku Hsi-t'ao}、\mikaP{125}。\par
+\emph{Chi-ku Suan-ching}、\mikaP{53} から \mikaP{56}、\mikaP{125}。\par
+\emph{Chi-mong Fa-ming Suan-fa}、\mikaP{111}。\par
+Chin 王国、\mikaP{68}、\mikaP{79}、\mikaP{83}、\mikaP{100}。\par
+Ch'in 王国、\mikaP{4}、\mikaP{9}、\mikaP{10}、\mikaP{56}。\par
+Ch'in Chiu-shao、\mikaP{36}、\mikaP{51}、\mikaP{60}、\mikaP{61}、\mikaP{63}---\mikaP{78}、\mikaP{79}、\mikaP{81}、\mikaP{82}、\mikaP{83}、\mikaP{84}、\mikaP{88}、\mikaP{89}、\mikaP{90}、\mikaP{92}、\mikaP{99}、\mikaP{112}、\mikaP{125}、\mikaP{129}、\mikaP{136}、\mikaP{137}、\mikaP{163}。\par
+Chin 王朝、\mikaP{34}、\mikaP{47}、\mikaP{49}。\par
+Chin Hsieh、\mikaP{111}。\par
+Ch'ing または Shing 王朝、\mikaP{77}、\mikaP{110}、\mikaP{115}、\mikaP{116}、\mikaP{121}、\mikaP{128}、\mikaP{138}。\par
+Ching Ch'ou-ch'ang、\mikaP{9}、\mikaP{10}、\mikaP{73}。\par
+\emph{Ching-chai Wen-chi}、\mikaP{80}。\par
+\emph{Chin-kō Shū}、\mikaP{227}。\par
+\emph{Chin-shu}（Chin 王朝の記録）、\mikaP{9}、\mikaP{34}。\par
+\emph{ch'i-su}（合同式の剰余）、\mikaP{66}。\par
+\emph{Chiu-chang}（九章）、\mikaP{2}、\mikaP{8}、\mikaP{9}、\mikaP{151}、\mikaP{284}。\par
+\emph{Chiu-chang Hsiang-chu Suan-fa}、\mikaP{111}。\par
+\emph{Chiu-chang Hsiang-t'ung Suan-fa}、\mikaP{111}。\par
+\emph{Chiu-chang Pi-lei}、\mikaP{111}。\par
+\emph{Chiu-chang Suan-fa}、\mikaP{109}。\par
+\emph{Chiu-chang Suan-shu}（九章算術）、\mikaP{2}、\mikaP{8}---\mikaP{25}、\mikaP{63}。\par
+\emph{Chiu-chang T'ung-ming Suan-fa}、\mikaP{111}。\par
+\emph{Chiu-chih-Li} または \emph{Chiu-chih 暦}、\mikaP{59}、\mikaP{60}、\mikaP{61}、\mikaP{73}、\mikaP{99}。\par
+\emph{Chiu-i Suan-shu}、\mikaP{125}。\par
+\emph{Chōken Bengi}、\mikaP{183}。\par
+\emph{choku-bishi}、\mikaP{308}、\mikaP{315}、\mikaP{316}、\mikaP{318}、\mikaP{320}。\par
+Chong-a-li、\mikaP{107}。\par
+\emph{Ch'ong-ch'u T'ung-pien Suan-pong}、\mikaP{86}。\par
+Chou 王朝、\mikaP{4}。\par
+Chou 王国または王朝、\mikaP{38}、\mikaP{45}。\par
+Chou Mi、\mikaP{64}。\par
+Chou Shu-hsiao、\mikaP{109}。\par
+\emph{Chou-ching Shuo}、\mikaP{138}。\par
+\emph{Chou-jen Ch'uan}（天文学者および数学者の伝記集）、\mikaP{2}、\mikaP{26}、\mikaP{123}。\par
+Chou-Kong、\mikaP{4}、\mikaP{5}、\mikaP{7}、\mikaP{9}、\mikaP{46}。\par
+Chou-Kong の定理、\mikaP{95}、\mikaP{139}。\par
+\emph{Chou-pei}、\mikaP{4}---\mikaP{8}、\mikaP{45}、\mikaP{46}、\mikaP{57}、\mikaP{185}。\par
+\emph{Chou-pei Suan-ching}、\mikaP{4}。\par
+キリスト教、\mikaP{108}、\mikaP{113}、\mikaP{180}。\par
+キリスト教徒、\mikaP{98}、\mikaP{112}。\par
+Chu Hung、\mikaP{141}、\mikaP{144}、\mikaP{150}、\mikaP{151}。\par
+Chu I-tsun、\mikaP{25}。\par
+Chu K'o-pao、\mikaP{124}、\mikaP{126}、\mikaP{128}、\mikaP{138}、\mikaP{144}、\mikaP{150}、\mikaP{151}、\mikaP{152}、\mikaP{153}。\par
+Chu Shih-chieh、\mikaP{61}、\mikaP{83}、\mikaP{89} から \mikaP{99}、\mikaP{103}、\mikaP{106}、\mikaP{108}、\mikaP{109}、\mikaP{98}、\mikaP{110}、\mikaP{112}、\mikaP{114}、\mikaP{124}、\mikaP{126}、\mikaP{157}、\mikaP{163}、\mikaP{180}、\mikaP{181}。\par
+Chu Yuen-ying、\mikaP{111}。\par
+\emph{Chūgaku Sampō}、\mikaP{182}。\par
+\emph{Chui-shu}、\mikaP{45}、\mikaP{50}、\mikaP{51}、\mikaP{52}。\par
+\emph{chui-shu}、\mikaP{50}、\mikaP{51}。\par
+\emph{Chui-shu Shih-ming}、\mikaP{145}。\par
+\emph{Chung-ch'a}、\mikaP{34}。\par
+\emph{chung-ch'a}、\mikaP{34}、\mikaP{35}。\par
+\emph{Ch'ung-chên Li-shu} または \emph{Ch'ung-chên 暦}、\mikaP{114}、\mikaP{115}。\par
+\emph{chung hu-huan}（二重交互交換）、\mikaP{86}。\par
+\emph{Chung-hsiao}（力学）、\mikaP{126}。\par
+\emph{chün-shu}（混合法）、\mikaP{16}。\par
+\emph{chüs}（定規）、\mikaP{5}。\par
+\emph{Chūsan-shiki}、\mikaP{183}。\par
+\emph{Chūsan Shinan}、\mikaP{184}。\par
+\emph{chu-suan}（珠算）、\mikaP{111}。\par
+Chü-t'an（または Gudon）、\mikaP{58}。\par
+Chü-t'an（仏陀）、\mikaP{59}。\par
+Chü-t'an Ch'ien、\mikaP{58}、\mikaP{59}、\mikaP{60}。\par
+Chü-t'an Chüan、\mikaP{58}、\mikaP{59}。\par
+Chü-t'an Hsi-ta、\mikaP{58}、\mikaP{59}、\mikaP{60}。\par
+Chü-t'an Lo、\mikaP{58}、\mikaP{59}。\par
+円の弧、または円弧、\mikaP{62}、\mikaP{80}、\mikaP{164}、\mikaP{165}、\mikaP{166}、\mikaP{189}、\mikaP{210}---\mikaP{212}、\mikaP{217}、\mikaP{218}、\mikaP{278}。\par
+円の面積、または円面積、\mikaP{6}、\mikaP{10}、\mikaP{29}、\mikaP{39}、\mikaP{49}。\par
+円周、\mikaP{6}、\mikaP{8}、\mikaP{14}、\mikaP{46}、\mikaP{47}、\mikaP{128}、\mikaP{141}、\mikaP{143}、\mikaP{153}、\mikaP{166}、\mikaP{204}。\par
+円の矢高、\mikaP{80}。\par
+円の扇形、\mikaP{11}。\par
+円測、または円の測定、\mikaP{46}---\mikaP{53}、\mikaP{57}、\mikaP{80}、\mikaP{108}、\mikaP{109}、\mikaP{128}、\mikaP{135}、\mikaP{138}、\mikaP{142}---\mikaP{155}、\mikaP{164}、\mikaP{165}、\mikaP{180}、\mikaP{183}、\mikaP{188}、\mikaP{200}、\mikaP{201}、\mikaP{202}、\mikaP{217}---\mikaP{222}、\mikaP{278}。\par
+円の原理、\mikaP{164}、\mikaP{165}、\mikaP{166}、\mikaP{182}。\par
+円錐、\mikaP{15}、\mikaP{42}、\mikaP{176}。\par
+円柱、\mikaP{15}、\mikaP{151}、\mikaP{172}、\mikaP{176}。\par
+円形の樽の体積、\mikaP{69}。\par
+円弓形の高さ、\mikaP{42}、\mikaP{88}、\mikaP{97}、\mikaP{98}、\mikaP{103}、\mikaP{123}、\mikaP{153}、\mikaP{166}。\par
+円弓形の面積、\mikaP{11}、\mikaP{22}、\mikaP{38}、\mikaP{39}、\mikaP{42}、\mikaP{71}、\mikaP{80}、\mikaP{109}。\par
+円弓形の矢高と弧長との比の最大値、\mikaP{218}。\par
+円の理論、\mikaP{164}、\mikaP{166}、\mikaP{167}、\mikaP{170}、\mikaP{171}、\mikaP{172}、\mikaP{173}、\mikaP{175}、\mikaP{185}、\mikaP{188}、\mikaP{189}、\mikaP{190}、\mikaP{191}、\mikaP{205}、\mikaP{222}、\mikaP{279}、\mikaP{284}、\mikaP{304}、\mikaP{307}。\par
+共同購入、\mikaP{16}。\par
+速度と労役の質の比較、\mikaP{16}。\par
+Confucius、\mikaP{123}。\par
+Congobaldi、\mikaP{114}。\par
+円錐曲線論、\mikaP{127}。\par
+円錐曲線、\mikaP{126}。\par
+連分数、\mikaP{183}、\mikaP{185}、\mikaP{223}---\mikaP{229}。\par
+無限連乗積、\mikaP{186}。\par
+Corvino、\mikaP{113}。\par
+宇宙の創成論、\mikaP{47}。\par
+交差乗法、\mikaP{16}、\mikaP{17}、\mikaP{197}、\mikaP{254}、\mikaP{255}。\par
 
 \scanpage{0348}{印刷頁 334}
-立方根、14, 31, 42, 54, 74。\par
-空間曲線、172。\par
-曲線の面積、117, 170。\par
-曲線の長さ、170。\par
-曲線論、126。\par
-尖点をもつ卵形線、190, 285。\par
-サイクロイド、127, 175, 309。\par
-穿たれた円柱の問題、172, 184。\par
+立方根、\mikaP{14}, \mikaP{31}, \mikaP{42}, \mikaP{54}, \mikaP{74}。\par
+空間曲線、\mikaP{172}。\par
+曲線の面積、\mikaP{117}, \mikaP{170}。\par
+曲線の長さ、\mikaP{170}。\par
+曲線論、\mikaP{126}。\par
+尖点をもつ卵形線、\mikaP{190}, \mikaP{285}。\par
+サイクロイド、\mikaP{127}, \mikaP{175}, \mikaP{309}。\par
+穿たれた円柱の問題、\mikaP{172}, \mikaP{184}。\par
 \medskip
-\emph{Daijutsu Bengi}、162。\par
-\emph{Dai Nippon Sūgaku-Shi}、191, 328。\par
-\emph{daisū-gaku}（代数学）、160。\par
-\emph{Daizen Jinkōki}、188。\par
-\emph{Danren Henkyoku-jutsu}、184。\par
-\emph{Danren Sōjutsu}、183。\par
-\emph{Darui Shōsa Shinjutsu}、182。\par
-Davis, J. F.、115, 116。\par
-\emph{Dayen Kai}、\emph{Sampō}、189。\par
-\emph{Dayen-shū Tsūjutsu}、250。\par
-十進分数、48, 86, 143。\par
-小数、12, 13。\par
-定母（\emph{ting-mu}）、66, 67。\par
-定用数、67。\par
-\emph{Denroku Zukyō}、182。\par
-導関数、163。\par
-Descartes、180。\par
-行列式、163, 181, 191〜199, 254。\par
-微分量、171。\par
-微分法、220。\par
-除法、8, 12, 25, 28, 29, 39, 40, 86。\par
-除法表、86, 89, 110。\par
-\emph{Dōkai-shō}、180, 203。\par
-\emph{Doryōkō Setsutō}、186。\par
-鼓形の田、38。\par
-オランダの科学など、175, 177, 178, 181, 182, 184, 186, 188, 190, 191。\par
+\emph{Daijutsu Bengi}、\mikaP{162}。\par
+\emph{Dai Nippon Sūgaku-Shi}、\mikaP{191}, \mikaP{328}。\par
+\emph{daisū-gaku}（代数学）、\mikaP{160}。\par
+\emph{Daizen Jinkōki}、\mikaP{188}。\par
+\emph{Danren Henkyoku-jutsu}、\mikaP{184}。\par
+\emph{Danren Sōjutsu}、\mikaP{183}。\par
+\emph{Darui Shōsa Shinjutsu}、\mikaP{182}。\par
+Davis, J. F.、\mikaP{115}, \mikaP{116}。\par
+\emph{Dayen Kai}、\emph{Sampō}、\mikaP{189}。\par
+\emph{Dayen-shū Tsūjutsu}、\mikaP{250}。\par
+十進分数、\mikaP{48}, \mikaP{86}, \mikaP{143}。\par
+小数、\mikaP{12}, \mikaP{13}。\par
+定母（\emph{ting-mu}）、\mikaP{66}, \mikaP{67}。\par
+定用数、\mikaP{67}。\par
+\emph{Denroku Zukyō}、\mikaP{182}。\par
+導関数、\mikaP{163}。\par
+Descartes、\mikaP{180}。\par
+行列式、\mikaP{163}, \mikaP{181}, \mikaP{191}〜\mikaP{199}, \mikaP{254}。\par
+微分量、\mikaP{171}。\par
+微分法、\mikaP{220}。\par
+除法、\mikaP{8}, \mikaP{12}, \mikaP{25}, \mikaP{28}, \mikaP{29}, \mikaP{39}, \mikaP{40}, \mikaP{86}。\par
+除法表、\mikaP{86}, \mikaP{89}, \mikaP{110}。\par
+\emph{Dōkai-shō}、\mikaP{180}, \mikaP{203}。\par
+\emph{Doryōkō Setsutō}、\mikaP{186}。\par
+鼓形の田、\mikaP{38}。\par
+オランダの科学など、\mikaP{175}, \mikaP{177}, \mikaP{178}, \mikaP{181}, \mikaP{182}, \mikaP{184}, \mikaP{186}, \mikaP{188}, \mikaP{190}, \mikaP{191}。\par
 \medskip
-地元、91, 92。\par
-日月食、100, 106, 114, 181, 184。\par
-エジプト、1。\par
-\emph{Eijiku Otchinhō}、184。\par
-線素、または弧長要素、171, 257。\par
-幾何学原論、113, 114, 117。\par
-体積要素、172, 205, 287, 289。\par
-楕円、126, 151, 172, 176, 187, 189, 249—256。\par
-楕円の求長、150, 153, 173, 187, 252。\par
-楕円描画器、185, 249, 250。\par
-楕円体、172, 188, 209, 256〜260。\par
-回転楕円体、152, 207, 208, 209, 256。\par
-楕円弧の長さ、151, 187。\par
-楕円錐、152。\par
-楕円柱、152, 173。\par
-楕円の周長、151, 153, 187。\par
-Endō Toshisada、161, 191, 200, 203, 205, 214, 223, 278, 279, 323, 327, 328, 329, 330。\par
-Eneström, G、149。\par
-イングランド、127, 128。\par
-イギリス人教師、191。\par
-外サイクロイド、175。\par
-無限次の方程式、167, 220, 275—284。\par
-四次方程式、63, 74, 87, 92, 97, 98, 103, 109。\par
-方程式の作成、79, 81, 82, 89, 192。\par
-三次方程式、53—56, 73, 74, 109, 118, 119, 129, 186, 260—263, 279。\par
-高次方程式、25, 55, 56, 63, 72, 73, 74, 88, 118, 119, 129, 134, 159, 167, 168, 181, 182, 186, 263—268, 278。\par
-不定方程式、32, 43, 125, 162, 163, 187, 231—237, 247-248。\par
-文字係数の方程式、25, 53, 167。\par
-数値係数の方程式、25, 53, 54, 63, 73, 74, 77, 78, 81, 87, 89, 128, 134, 158, 161。\par
-二次方程式、23, 24, 42, 43, 53, 73, 74, 87, 109, 118, 129, 167, 278, 281。\par
-連立方程式、18〜21, 40, 53, 73, 89, 114, 117, 122, 199。\par
-方程式の解法、16, 17, 63, 74—78, 79, 99, 119, 124, 125, 128—134, 158, 163, 166, 167, 183, 186, 190, 260—268。\par
-方程式系、17, 125,\par
-方程式論、128, 129, 162, 181, 182, 183。\par
-超越方程式、167, 295。\par
-Euclid、7, 113, 114, 116, 117, 126, 166。\par
-Euler, Leonhard、149, 170。\par
-ヨーロッパ、40, 50, 77, 117, 139, 148, 149, 174。\par
-ヨーロッパ人、77, 112, 113, 114, 120, 128。\par
-ヨーロッパの科学など、114, 121, 125, 127, 149, 175。\par
-展開、51, 148, 149, 150, 151, 154, 164, 167, 222。\par
-説明過程、161。\par
+地元、\mikaP{91}, \mikaP{92}。\par
+日月食、\mikaP{100}, \mikaP{106}, \mikaP{114}, \mikaP{181}, \mikaP{184}。\par
+エジプト、\mikaP{1}。\par
+\emph{Eijiku Otchinhō}、\mikaP{184}。\par
+線素、または弧長要素、\mikaP{171}, \mikaP{257}。\par
+幾何学原論、\mikaP{113}, \mikaP{114}, \mikaP{117}。\par
+体積要素、\mikaP{172}, \mikaP{205}, \mikaP{287}, \mikaP{289}。\par
+楕円、\mikaP{126}, \mikaP{151}, \mikaP{172}, \mikaP{176}, \mikaP{187}, \mikaP{189}, \mikaP{249}—\mikaP{256}。\par
+楕円の求長、\mikaP{150}, \mikaP{153}, \mikaP{173}, \mikaP{187}, \mikaP{252}。\par
+楕円描画器、\mikaP{185}, \mikaP{249}, \mikaP{250}。\par
+楕円体、\mikaP{172}, \mikaP{188}, \mikaP{209}, \mikaP{256}〜\mikaP{260}。\par
+回転楕円体、\mikaP{152}, \mikaP{207}, \mikaP{208}, \mikaP{209}, \mikaP{256}。\par
+楕円弧の長さ、\mikaP{151}, \mikaP{187}。\par
+楕円錐、\mikaP{152}。\par
+楕円柱、\mikaP{152}, \mikaP{173}。\par
+楕円の周長、\mikaP{151}, \mikaP{153}, \mikaP{187}。\par
+Endō Toshisada、\mikaP{161}, \mikaP{191}, \mikaP{200}, \mikaP{203}, \mikaP{205}, \mikaP{214}, \mikaP{223}, \mikaP{278}, \mikaP{279}, \mikaP{323}, \mikaP{327}, \mikaP{328}, \mikaP{329}, \mikaP{330}。\par
+Eneström, G、\mikaP{149}。\par
+イングランド、\mikaP{127}, \mikaP{128}。\par
+イギリス人教師、\mikaP{191}。\par
+外サイクロイド、\mikaP{175}。\par
+無限次の方程式、\mikaP{167}, \mikaP{220}, \mikaP{275}—\mikaP{284}。\par
+四次方程式、\mikaP{63}, \mikaP{74}, \mikaP{87}, \mikaP{92}, \mikaP{97}, \mikaP{98}, \mikaP{103}, \mikaP{109}。\par
+方程式の作成、\mikaP{79}, \mikaP{81}, \mikaP{82}, \mikaP{89}, \mikaP{192}。\par
+三次方程式、\mikaP{53}—\mikaP{56}, \mikaP{73}, \mikaP{74}, \mikaP{109}, \mikaP{118}, \mikaP{119}, \mikaP{129}, \mikaP{186}, \mikaP{260}—\mikaP{263}, \mikaP{279}。\par
+高次方程式、\mikaP{25}, \mikaP{55}, \mikaP{56}, \mikaP{63}, \mikaP{72}, \mikaP{73}, \mikaP{74}, \mikaP{88}, \mikaP{118}, \mikaP{119}, \mikaP{129}, \mikaP{134}, \mikaP{159}, \mikaP{167}, \mikaP{168}, \mikaP{181}, \mikaP{182}, \mikaP{186}, \mikaP{263}—\mikaP{268}, \mikaP{278}。\par
+不定方程式、\mikaP{32}, \mikaP{43}, \mikaP{125}, \mikaP{162}, \mikaP{163}, \mikaP{187}, \mikaP{231}—\mikaP{237}, \mikaP{247}-\mikaP{248}。\par
+文字係数の方程式、\mikaP{25}, \mikaP{53}, \mikaP{167}。\par
+数値係数の方程式、\mikaP{25}, \mikaP{53}, \mikaP{54}, \mikaP{63}, \mikaP{73}, \mikaP{74}, \mikaP{77}, \mikaP{78}, \mikaP{81}, \mikaP{87}, \mikaP{89}, \mikaP{128}, \mikaP{134}, \mikaP{158}, \mikaP{161}。\par
+二次方程式、\mikaP{23}, \mikaP{24}, \mikaP{42}, \mikaP{43}, \mikaP{53}, \mikaP{73}, \mikaP{74}, \mikaP{87}, \mikaP{109}, \mikaP{118}, \mikaP{129}, \mikaP{167}, \mikaP{278}, \mikaP{281}。\par
+連立方程式、\mikaP{18}〜\mikaP{21}, \mikaP{40}, \mikaP{53}, \mikaP{73}, \mikaP{89}, \mikaP{114}, \mikaP{117}, \mikaP{122}, \mikaP{199}。\par
+方程式の解法、\mikaP{16}, \mikaP{17}, \mikaP{63}, \mikaP{74}—\mikaP{78}, \mikaP{79}, \mikaP{99}, \mikaP{119}, \mikaP{124}, \mikaP{125}, \mikaP{128}—\mikaP{134}, \mikaP{158}, \mikaP{163}, \mikaP{166}, \mikaP{167}, \mikaP{183}, \mikaP{186}, \mikaP{190}, \mikaP{260}—\mikaP{268}。\par
+方程式系、\mikaP{17}, \mikaP{125},\par
+方程式論、\mikaP{128}, \mikaP{129}, \mikaP{162}, \mikaP{181}, \mikaP{182}, \mikaP{183}。\par
+超越方程式、\mikaP{167}, \mikaP{295}。\par
+Euclid、\mikaP{7}, \mikaP{113}, \mikaP{114}, \mikaP{116}, \mikaP{117}, \mikaP{126}, \mikaP{166}。\par
+Euler, Leonhard、\mikaP{149}, \mikaP{170}。\par
+ヨーロッパ、\mikaP{40}, \mikaP{50}, \mikaP{77}, \mikaP{117}, \mikaP{139}, \mikaP{148}, \mikaP{149}, \mikaP{174}。\par
+ヨーロッパ人、\mikaP{77}, \mikaP{112}, \mikaP{113}, \mikaP{114}, \mikaP{120}, \mikaP{128}。\par
+ヨーロッパの科学など、\mikaP{114}, \mikaP{121}, \mikaP{125}, \mikaP{127}, \mikaP{149}, \mikaP{175}。\par
+展開、\mikaP{51}, \mikaP{148}, \mikaP{149}, \mikaP{150}, \mikaP{151}, \mikaP{154}, \mikaP{164}, \mikaP{167}, \mikaP{222}。\par
+説明過程、\mikaP{161}。\par
 \medskip
-\emph{fa}、12, 16, 17, 19, 29。\par
-数の因数分解、236。\par
-Fa-hsien、56。\par
-\emph{fang}、74。\par
-Fang Ching-fu、150。\par
-\emph{fang-ch'êng}（一次連立方程式）、18。\par
-\emph{fang-fa}、30, 31, 54。\par
-\emph{fang-t'ien}（田地の求積）、10。\par
-\emph{fan-shuai}、12。\par
-\emph{Fan-shuo}、80。\par
-\emph{fan-yung}（還用数）、67。\par
-種々の形の田、10。\par
-有限差分法、163。\par
-畳む、174, 268。\par
-畳むこと、171, 172, 206, 268, 289, 295, 311, 318, 321。\par
-畳表、174, 188, 206, 268—274, 277。\par
+\emph{fa}、\mikaP{12}, \mikaP{16}, \mikaP{17}, \mikaP{19}, \mikaP{29}。\par
+数の因数分解、\mikaP{236}。\par
+Fa-hsien、\mikaP{56}。\par
+\emph{fang}、\mikaP{74}。\par
+Fang Ching-fu、\mikaP{150}。\par
+\emph{fang-ch'êng}（一次連立方程式）、\mikaP{18}。\par
+\emph{fang-fa}、\mikaP{30}, \mikaP{31}, \mikaP{54}。\par
+\emph{fang-t'ien}（田地の求積）、\mikaP{10}。\par
+\emph{fan-shuai}、\mikaP{12}。\par
+\emph{Fan-shuo}、\mikaP{80}。\par
+\emph{fan-yung}（還用数）、\mikaP{67}。\par
+種々の形の田、\mikaP{10}。\par
+有限差分法、\mikaP{163}。\par
+畳む、\mikaP{174}, \mikaP{268}。\par
+畳むこと、\mikaP{171}, \mikaP{172}, \mikaP{206}, \mikaP{268}, \mikaP{289}, \mikaP{295}, \mikaP{311}, \mikaP{318}, \mikaP{321}。\par
+畳表、\mikaP{174}, \mikaP{188}, \mikaP{206}, \mikaP{268}—\mikaP{274}, \mikaP{277}。\par
 
 \scanpage{0349}{印刷頁 335}
-占い、3、33。\par
-四元、91、92、93、94、121、124、126。\par
-四元法、91---98、126。\par
-四元代数、94。\par
-分数、8、11、12、13、14、29、39、40。\par
-分数の除法、8、12、39、40。\par
-フランス人教師、191。\par
-Fridelli, Xaverius Ehrenbertus、143。\par
-\emph{fu}（負）、18、20。\par
-Fu Jên-chün、53。\par
-Fu Lan-ya、127。\par
-Fu-hi 帝、3、5、37。\par
-Fujii Yōhon、182。\par
-Fujioka Yūtei、189、315。\par
-Fujisawa, R.、329。\par
-Fujita Kagen、185、186、187、188。\par
-Fujita Sadasuke、168、169、170、183、184、185、187、323。\par
-Fujita Seishin、260、261、263、302。\par
-Fujita Yoshikatsu、181。\par
-Fukuda Fuku、189、190。\par
-Fukuda Riken、191、284、326。\par
-\emph{Fukyū Sampō}、186。\par
-\emph{Fukyū Tetsujutsu}、165、183、201、202、207。\par
-Funayama Sukeyuki、186。\par
-Furukawa Ken、189、325。\par
-Furukawa Ujikiyo、185、187、188、189、325。\par
-Furuya Dōsei、190。\par
-\emph{Futsudan-kai}, \emph{Sampō}、181。\par
+占い、\mikaP{3}、\mikaP{33}。\par
+四元、\mikaP{91}、\mikaP{92}、\mikaP{93}、\mikaP{94}、\mikaP{121}、\mikaP{124}、\mikaP{126}。\par
+四元法、\mikaP{91}---\mikaP{98}、\mikaP{126}。\par
+四元代数、\mikaP{94}。\par
+分数、\mikaP{8}、\mikaP{11}、\mikaP{12}、\mikaP{13}、\mikaP{14}、\mikaP{29}、\mikaP{39}、\mikaP{40}。\par
+分数の除法、\mikaP{8}、\mikaP{12}、\mikaP{39}、\mikaP{40}。\par
+フランス人教師、\mikaP{191}。\par
+Fridelli, Xaverius Ehrenbertus、\mikaP{143}。\par
+\emph{fu}（負）、\mikaP{18}、\mikaP{20}。\par
+Fu Jên-chün、\mikaP{53}。\par
+Fu Lan-ya、\mikaP{127}。\par
+Fu-hi 帝、\mikaP{3}、\mikaP{5}、\mikaP{37}。\par
+Fujii Yōhon、\mikaP{182}。\par
+Fujioka Yūtei、\mikaP{189}、\mikaP{315}。\par
+Fujisawa, R.、\mikaP{329}。\par
+Fujita Kagen、\mikaP{185}、\mikaP{186}、\mikaP{187}、\mikaP{188}。\par
+Fujita Sadasuke、\mikaP{168}、\mikaP{169}、\mikaP{170}、\mikaP{183}、\mikaP{184}、\mikaP{185}、\mikaP{187}、\mikaP{323}。\par
+Fujita Seishin、\mikaP{260}、\mikaP{261}、\mikaP{263}、\mikaP{302}。\par
+Fujita Yoshikatsu、\mikaP{181}。\par
+Fukuda Fuku、\mikaP{189}、\mikaP{190}。\par
+Fukuda Riken、\mikaP{191}、\mikaP{284}、\mikaP{326}。\par
+\emph{Fukyū Sampō}、\mikaP{186}。\par
+\emph{Fukyū Tetsujutsu}、\mikaP{165}、\mikaP{183}、\mikaP{201}、\mikaP{202}、\mikaP{207}。\par
+Funayama Sukeyuki、\mikaP{186}。\par
+Furukawa Ken、\mikaP{189}、\mikaP{325}。\par
+Furukawa Ujikiyo、\mikaP{185}、\mikaP{187}、\mikaP{188}、\mikaP{189}、\mikaP{325}。\par
+Furuya Dōsei、\mikaP{190}。\par
+\emph{Futsudan-kai}, \emph{Sampō}、\mikaP{181}。\par
 \medskip
-\emph{Gaiden}、188。\par
-Galileo、158。\par
-Gautama（Ch'ü-t'an）、59。\par
-Gautama Sidharta、59。\par
-Genghis Khan、63。\par
-\emph{Genkai Sampō}、182。\par
-Genshō、179。\par
-幾何学的作図、44。\par
-幾何学的図形、41。\par
-幾何学的関係、162、164、188。\par
-幾何学的問題、176。\par
-幾何学、117、122、166、168。\par
-Gion 寺の問題、168、170、184。\par
-測影表、7、8、101、106。\par
-Godharna、56。\par
-Gokai Ampon、189、190、292、293、326。\par
-\emph{Gomei Sampō}、187、188。\par
-\emph{Gōrui Sampō}、189。\par
-太極、91。\par
-大数、26、27。\par
-最大公約数、29。\par
-ギリシア人、50、98。\par
-Gregory, James、142、148。\par
-Gudon（または Ch'ü-t'an）、58。\par
-砲術、100、113。\par
-\emph{Gu-ō Sampō}、182。\par
-\emph{Gyokuseki Shinjutsu}、205。\par
-\emph{Gyoku-seki Tsūkō}、185。\par
-\emph{Gyokuyen Kyoku-seki}、182、200。\par
+\emph{Gaiden}、\mikaP{188}。\par
+Galileo、\mikaP{158}。\par
+Gautama（Ch'ü-t'an）、\mikaP{59}。\par
+Gautama Sidharta、\mikaP{59}。\par
+Genghis Khan、\mikaP{63}。\par
+\emph{Genkai Sampō}、\mikaP{182}。\par
+Genshō、\mikaP{179}。\par
+幾何学的作図、\mikaP{44}。\par
+幾何学的図形、\mikaP{41}。\par
+幾何学的関係、\mikaP{162}、\mikaP{164}、\mikaP{188}。\par
+幾何学的問題、\mikaP{176}。\par
+幾何学、\mikaP{117}、\mikaP{122}、\mikaP{166}、\mikaP{168}。\par
+Gion 寺の問題、\mikaP{168}、\mikaP{170}、\mikaP{184}。\par
+測影表、\mikaP{7}、\mikaP{8}、\mikaP{101}、\mikaP{106}。\par
+Godharna、\mikaP{56}。\par
+Gokai Ampon、\mikaP{189}、\mikaP{190}、\mikaP{292}、\mikaP{293}、\mikaP{326}。\par
+\emph{Gomei Sampō}、\mikaP{187}、\mikaP{188}。\par
+\emph{Gōrui Sampō}、\mikaP{189}。\par
+太極、\mikaP{91}。\par
+大数、\mikaP{26}、\mikaP{27}。\par
+最大公約数、\mikaP{29}。\par
+ギリシア人、\mikaP{50}、\mikaP{98}。\par
+Gregory, James、\mikaP{142}、\mikaP{148}。\par
+Gudon（または Ch'ü-t'an）、\mikaP{58}。\par
+砲術、\mikaP{100}、\mikaP{113}。\par
+\emph{Gu-ō Sampō}、\mikaP{182}。\par
+\emph{Gyokuseki Shinjutsu}、\mikaP{205}。\par
+\emph{Gyoku-seki Tsūkō}、\mikaP{185}。\par
+\emph{Gyokuyen Kyoku-seki}、\mikaP{182}、\mikaP{200}。\par
 \medskip
-Hachiya Teishō、183。\par
-Hagiwara Teisuke、173、174、190、191、294、301---322、330。\par
-\emph{Hai-tao Suan-ching}（海島算経）、33---36、185。\par
-Halde, Père du、115。\par
-Han Chai、44、57。\par
-Han 朝、9、10、25、27、34、37、43、45、46、47、56、111、112。\par
-Hanai Kenkichi、190。\par
-吊り下げた糸（または懸垂線）、176、294。\par
-Han-lin 院、80。\par
-\emph{Han-shu}（Han 朝の記録）、9、10、27。\par
-Harriot, Thomas、78。\par
-Harris（または Wallis）、127。\par
-Hartsingius, Petrus、180。\par
-Harzer, P.、149、329。\par
-Hasegawa Kan、167、176、187、188、189、209、213、278、279、280、281、283。\par
-Hasegawa Kō、189、191、213、260、284---290、326、327。\par
-Hashimoto Shōhō、175、188。\par
-Hasu Shigeru、183、223。\par
-Hatono Sōha、162、180。\par
-\emph{Hatsubi Sampō}、159、181。\par
-\emph{Hatsumō-shū}, \emph{Sampō}、180。\par
-\emph{Hatsuran Sampō}、186。\par
-Hatsuzaka Jūshun、180。\par
-Hattori Yoshitaka、187。\par
-Hayashi Tsuruichi、10、143、144、145、149、163、192、329。\par
-Hayton、113。\par
-Hazama Shigetomi（Jūfū）、185、186、250。\par
-天元、91、92、93、95、96、97。\par
-\emph{Heihō Reiyaku Genkai}、183、223。\par
-\emph{heihō reiyaku jutsu}、223、227。\par
-\emph{Heihō Reiyaku Kai}、22\par
-\emph{Heitengi Zokkai}、189。\par
-\emph{Heitengi Zukai}、186。\par
-Hei-ti-êr、106。\par
-\emph{hengyō jutsu}、176。\par
-\emph{Hengyō Shinan}, \emph{Sampō}、187。\par
-\emph{Henkan Seitsū Hen}、191。\par
-\emph{Henshiki Jutsu}, \emph{Sampō}、185。\par
-Herschel, John、127。\par
-Herschel, William、184。\par
-\emph{Hichijō Yenshiki}、181。\par
-インドの著作、58。\par
-インド人、インドの学者など、23、50、57、58、70、98。\par
-Hiraga Yasuhide、180、181、206。\par
-Hirano Kihō、190。\par
-Hirauchi Teishin、187、188、189。\par
-Hirayama Senri、185。\par
-Hirata Atsutane、189。\par
-Hirose Bijū、182。\par
-Hiroye Yeitei、188。\par
-Hisada（または Kuda）Gentetsu、180。\par
-Hitomi, C.、247、248。\par
+Hachiya Teishō、\mikaP{183}。\par
+Hagiwara Teisuke、\mikaP{173}、\mikaP{174}、\mikaP{190}、\mikaP{191}、\mikaP{294}、\mikaP{301}---\mikaP{322}、\mikaP{330}。\par
+\emph{Hai-tao Suan-ching}（海島算経）、\mikaP{33}---\mikaP{36}、\mikaP{185}。\par
+Halde, Père du、\mikaP{115}。\par
+Han Chai、\mikaP{44}、\mikaP{57}。\par
+Han 朝、\mikaP{9}、\mikaP{10}、\mikaP{25}、\mikaP{27}、\mikaP{34}、\mikaP{37}、\mikaP{43}、\mikaP{45}、\mikaP{46}、\mikaP{47}、\mikaP{56}、\mikaP{111}、\mikaP{112}。\par
+Hanai Kenkichi、\mikaP{190}。\par
+吊り下げた糸（または懸垂線）、\mikaP{176}、\mikaP{294}。\par
+Han-lin 院、\mikaP{80}。\par
+\emph{Han-shu}（Han 朝の記録）、\mikaP{9}、\mikaP{10}、\mikaP{27}。\par
+Harriot, Thomas、\mikaP{78}。\par
+Harris（または Wallis）、\mikaP{127}。\par
+Hartsingius, Petrus、\mikaP{180}。\par
+Harzer, P.、\mikaP{149}、\mikaP{329}。\par
+Hasegawa Kan、\mikaP{167}、\mikaP{176}、\mikaP{187}、\mikaP{188}、\mikaP{189}、\mikaP{209}、\mikaP{213}、\mikaP{278}、\mikaP{279}、\mikaP{280}、\mikaP{281}、\mikaP{283}。\par
+Hasegawa Kō、\mikaP{189}、\mikaP{191}、\mikaP{213}、\mikaP{260}、\mikaP{284}---\mikaP{290}、\mikaP{326}、\mikaP{327}。\par
+Hashimoto Shōhō、\mikaP{175}、\mikaP{188}。\par
+Hasu Shigeru、\mikaP{183}、\mikaP{223}。\par
+Hatono Sōha、\mikaP{162}、\mikaP{180}。\par
+\emph{Hatsubi Sampō}、\mikaP{159}、\mikaP{181}。\par
+\emph{Hatsumō-shū}, \emph{Sampō}、\mikaP{180}。\par
+\emph{Hatsuran Sampō}、\mikaP{186}。\par
+Hatsuzaka Jūshun、\mikaP{180}。\par
+Hattori Yoshitaka、\mikaP{187}。\par
+Hayashi Tsuruichi、\mikaP{10}、\mikaP{143}、\mikaP{144}、\mikaP{145}、\mikaP{149}、\mikaP{163}、\mikaP{192}、\mikaP{329}。\par
+Hayton、\mikaP{113}。\par
+Hazama Shigetomi（Jūfū）、\mikaP{185}、\mikaP{186}、\mikaP{250}。\par
+天元、\mikaP{91}、\mikaP{92}、\mikaP{93}、\mikaP{95}、\mikaP{96}、\mikaP{97}。\par
+\emph{Heihō Reiyaku Genkai}、\mikaP{183}、\mikaP{223}。\par
+\emph{heihō reiyaku jutsu}、\mikaP{223}、\mikaP{227}。\par
+\emph{Heihō Reiyaku Kai}、\mikaP{22}\par
+\emph{Heitengi Zokkai}、\mikaP{189}。\par
+\emph{Heitengi Zukai}、\mikaP{186}。\par
+Hei-ti-êr、\mikaP{106}。\par
+\emph{hengyō jutsu}、\mikaP{176}。\par
+\emph{Hengyō Shinan}, \emph{Sampō}、\mikaP{187}。\par
+\emph{Henkan Seitsū Hen}、\mikaP{191}。\par
+\emph{Henshiki Jutsu}, \emph{Sampō}、\mikaP{185}。\par
+Herschel, John、\mikaP{127}。\par
+Herschel, William、\mikaP{184}。\par
+\emph{Hichijō Yenshiki}、\mikaP{181}。\par
+インドの著作、\mikaP{58}。\par
+インド人、インドの学者など、\mikaP{23}、\mikaP{50}、\mikaP{57}、\mikaP{58}、\mikaP{70}、\mikaP{98}。\par
+Hiraga Yasuhide、\mikaP{180}、\mikaP{181}、\mikaP{206}。\par
+Hirano Kihō、\mikaP{190}。\par
+Hirauchi Teishin、\mikaP{187}、\mikaP{188}、\mikaP{189}。\par
+Hirayama Senri、\mikaP{185}。\par
+Hirata Atsutane、\mikaP{189}。\par
+Hirose Bijū、\mikaP{182}。\par
+Hiroye Yeitei、\mikaP{188}。\par
+Hisada（または Kuda）Gentetsu、\mikaP{180}。\par
+Hitomi, C.、\mikaP{247}、\mikaP{248}。\par
 
 \scanpage{0350}{印刷頁 336}
-Ho Ch'êng-t'ien, 45, 49, 52.\par
-Hōdōji Wajūrō, 173, 176, 191, 311, 315, 316, 317, 318, 319, 320.\par
-オランダ, 117, 175, 177.\par
-\emph{Honchō Mukyū-reki}, 189.\par
-\emph{Honchō Sankan}, 187.\par
-\emph{Honchō Sūgaku Shiryō}, 326.\par
-\emph{Honchō Temmon}, 182.\par
-Honda Rimei, 185, 187.\par
-Hon-yaku Kyoku, 187.\par
-Hori-ike Kyūdō, 188, 189.\par
-Horner, 25, 77.\par
-Hoshino Jitsusen, 180, 181.\par
-\emph{hōshuyen}, 285, 287.\par
-Hosokawa Raishin, 186.\par
-\emph{ho-t'u}, 3, 117.\par
-\emph{Hou-Han Shu}（後漢王朝の記録）, 47.\par
-Hovarezmi, 136, 137.\par
-\emph{Hōyen Kikō}, 184\par
-\emph{Hōyen Kyūri}, 188.\par
-\emph{Hōyen Sankyō}, 166, 183, 184, 202, 213.\par
-\emph{Hōyen Zassan}, 183.\par
-Hozumi Yoshin, 182.\par
-Hsia Luan-hsiang, 127, 128, 130, 132, 133, 134.\par
-Hsia Yüan-chai, 111.\par
-\emph{hsia-fa}, 29, 30, 31.\par
-Hsia-hou Yang, 37, 38, 39, 42, 45, 46, 52, 71, 185.\par
-\emph{Hsia-hou Yang Suan-ching}（Hsia-hou Yang の算術経典）, 39, 45.\par
-Hsiang Min-ta, 151, 152, 153.\par
-\emph{Hsiang-chieh Chiu-chang Suan-fa}, 84.\par
-\emph{Hsiao-su Yüan-shih}, 151.\par
-Hsiao-wu, Liu-Sung の皇帝, 51.\par
-\emph{hsien}（斜辺）, 21.\par
-\emph{Hsin-fa Suan-shu}, 115, 125.\par
-Hsin Yun-lu, 138.\par
-Hsü Kuang-ching, 110, 113, 114, 116.\par
-\emph{Hsü Ku-chai-ch'i Suan-fa}, 86.\par
-Hsü Kuei-lin, 111.\par
-Hsü Shang, 45.\par
-\emph{Hsü Shang Suan-shu}, 45.\par
-Hsü Ying, 111.\par
-Hsü Yüeh, 43, 44, 57, 58, 111.\par
-Hsü Yu-t'ing, 126, 127, 136, 138, 141, 142, 144, 145, 150, 151, 152, 153, 154.\par
-Hsüan-Ti, 皇帝, 10.\par
-Hsüan-tsang, 56.\par
-Hua Hêng-fang, 127.\par
-Huan Chün, 125.\par
-Huan Pai-chia, 116.\par
-Huan T'sung-hsien, 125, 141.\par
-Huang Tsung-i, 116.\par
-Huang-Ti（黄帝）, 2, 3.\par
-\emph{Huang-Ti Chiu-chang}（黄帝の九章）, 2.\par
-\emph{Huan-yung-chiao}, 114.\par
-\emph{hu-huan}（交互交換）, 86.\par
-Hui-hui の天文学者, 107.\par
-Hui-hui 天文局, 101, 106, 107.\par
-\emph{Hui-hui Li-shu}（Hui-hui 暦書）, 107, 114, 116.\par
-Hui-hui の数学, 108.\par
-双曲線, 177.\par
+Ho Ch'êng-t'ien, \mikaP{45}, \mikaP{49}, \mikaP{52}.\par
+Hōdōji Wajūrō, \mikaP{173}, \mikaP{176}, \mikaP{191}, \mikaP{311}, \mikaP{315}, \mikaP{316}, \mikaP{317}, \mikaP{318}, \mikaP{319}, \mikaP{320}.\par
+オランダ, \mikaP{117}, \mikaP{175}, \mikaP{177}.\par
+\emph{Honchō Mukyū-reki}, \mikaP{189}.\par
+\emph{Honchō Sankan}, \mikaP{187}.\par
+\emph{Honchō Sūgaku Shiryō}, \mikaP{326}.\par
+\emph{Honchō Temmon}, \mikaP{182}.\par
+Honda Rimei, \mikaP{185}, \mikaP{187}.\par
+Hon-yaku Kyoku, \mikaP{187}.\par
+Hori-ike Kyūdō, \mikaP{188}, \mikaP{189}.\par
+Horner, \mikaP{25}, \mikaP{77}.\par
+Hoshino Jitsusen, \mikaP{180}, \mikaP{181}.\par
+\emph{hōshuyen}, \mikaP{285}, \mikaP{287}.\par
+Hosokawa Raishin, \mikaP{186}.\par
+\emph{ho-t'u}, \mikaP{3}, \mikaP{117}.\par
+\emph{Hou-Han Shu}（後漢王朝の記録）, \mikaP{47}.\par
+Hovarezmi, \mikaP{136}, \mikaP{137}.\par
+\emph{Hōyen Kikō}, \mikaP{184}\par
+\emph{Hōyen Kyūri}, \mikaP{188}.\par
+\emph{Hōyen Sankyō}, \mikaP{166}, \mikaP{183}, \mikaP{184}, \mikaP{202}, \mikaP{213}.\par
+\emph{Hōyen Zassan}, \mikaP{183}.\par
+Hozumi Yoshin, \mikaP{182}.\par
+Hsia Luan-hsiang, \mikaP{127}, \mikaP{128}, \mikaP{130}, \mikaP{132}, \mikaP{133}, \mikaP{134}.\par
+Hsia Yüan-chai, \mikaP{111}.\par
+\emph{hsia-fa}, \mikaP{29}, \mikaP{30}, \mikaP{31}.\par
+Hsia-hou Yang, \mikaP{37}, \mikaP{38}, \mikaP{39}, \mikaP{42}, \mikaP{45}, \mikaP{46}, \mikaP{52}, \mikaP{71}, \mikaP{185}.\par
+\emph{Hsia-hou Yang Suan-ching}（Hsia-hou Yang の算術経典）, \mikaP{39}, \mikaP{45}.\par
+Hsiang Min-ta, \mikaP{151}, \mikaP{152}, \mikaP{153}.\par
+\emph{Hsiang-chieh Chiu-chang Suan-fa}, \mikaP{84}.\par
+\emph{Hsiao-su Yüan-shih}, \mikaP{151}.\par
+Hsiao-wu, Liu-Sung の皇帝, \mikaP{51}.\par
+\emph{hsien}（斜辺）, \mikaP{21}.\par
+\emph{Hsin-fa Suan-shu}, \mikaP{115}, \mikaP{125}.\par
+Hsin Yun-lu, \mikaP{138}.\par
+Hsü Kuang-ching, \mikaP{110}, \mikaP{113}, \mikaP{114}, \mikaP{116}.\par
+\emph{Hsü Ku-chai-ch'i Suan-fa}, \mikaP{86}.\par
+Hsü Kuei-lin, \mikaP{111}.\par
+Hsü Shang, \mikaP{45}.\par
+\emph{Hsü Shang Suan-shu}, \mikaP{45}.\par
+Hsü Ying, \mikaP{111}.\par
+Hsü Yüeh, \mikaP{43}, \mikaP{44}, \mikaP{57}, \mikaP{58}, \mikaP{111}.\par
+Hsü Yu-t'ing, \mikaP{126}, \mikaP{127}, \mikaP{136}, \mikaP{138}, \mikaP{141}, \mikaP{142}, \mikaP{144}, \mikaP{145}, \mikaP{150}, \mikaP{151}, \mikaP{152}, \mikaP{153}, \mikaP{154}.\par
+Hsüan-Ti, 皇帝, \mikaP{10}.\par
+Hsüan-tsang, \mikaP{56}.\par
+Hua Hêng-fang, \mikaP{127}.\par
+Huan Chün, \mikaP{125}.\par
+Huan Pai-chia, \mikaP{116}.\par
+Huan T'sung-hsien, \mikaP{125}, \mikaP{141}.\par
+Huang Tsung-i, \mikaP{116}.\par
+Huang-Ti（黄帝）, \mikaP{2}, \mikaP{3}.\par
+\emph{Huang-Ti Chiu-chang}（黄帝の九章）, \mikaP{2}.\par
+\emph{Huan-yung-chiao}, \mikaP{114}.\par
+\emph{hu-huan}（交互交換）, \mikaP{86}.\par
+Hui-hui の天文学者, \mikaP{107}.\par
+Hui-hui 天文局, \mikaP{101}, \mikaP{106}, \mikaP{107}.\par
+\emph{Hui-hui Li-shu}（Hui-hui 暦書）, \mikaP{107}, \mikaP{114}, \mikaP{116}.\par
+Hui-hui の数学, \mikaP{108}.\par
+双曲線, \mikaP{177}.\par
 \medskip
-Ichikawa Kōyei, 189, 302.\par
-\emph{I-ching}（または \emph{Yi-ching}）, 3, 6, 45.\par
-Ichino Mokyō, 178, 250, 253.\par
-Ichise Ichō, 187.\par
-\emph{idai shōtō}, 159, 180.\par
-I-hai, 2.\par
-I-hsing, 60, 61, 63, 65.\par
-\emph{I-hung Suan-fa}, 111.\par
-\emph{I-jin Sampō}, 183.\par
-\emph{ijō}（交乗）, 193.\par
-Ikeda Shōi, 181, 182, 200.\par
-Ikeda Tei-ichi, 188, 209, 256.\par
-\emph{Ikkyoku Sampō}, 181.\par
-\emph{I-ku}, 90.\par
-\emph{I-ku Kon-yüan}, 87.\par
-\emph{I-ku Yen-tuan}, 79, 81, 82.\par
-Imai Kentei, 184.\par
-Imamura Chishō, 157, 179, 180, 203, 206.\par
-不完全帰納法, 148 164, 165, 166.\par
-東京の帝国学士院, 328, 330.\par
-朝廷の天文台, 60.\par
-仙台の帝国大学, 330.\par
-東京の帝国大学, 304, 328, 330.\par
-Inagaki Sakuho, 185.\par
-不定解析, 32, 58, 60, 63, 65, 185, 187, 189, 227, 229—237, 247.\par
-未定係数・未定乗数, 51, 228.\par
-不定問題, 81, 228.\par
-インド, 7, 56—61, 70, 83, 98, 136.\par
-インドの暦, 60.\par
-インド人, 56, 58, 98.\par
-インドの学問、科学など, 23, 73, 99.\par
-無限級数, 141, 142—155, 164, 165, 166, 183, 212, 213—217.\par
-\emph{Inki Sanka}, 180.\par
-Inō Chūkei, 186, 187, 188.\par
-Inouye Karin, 182.\par
-Inouye Shōrin, 185.\par
-二重積分, 172.\par
-多重積分, 173.\par
-積分法, 171, 188, 268, 289, 311, 321.\par
-定積分法, 171.\par
-二重積分法, 172, 173.\par
-多重積分法, 173.\par
-Irino Yōshō, 183.\par
-Iriye Shūkei, 183.\par
-Ishiguro Yūshin, 187.\par
-Ishiyama Seiyei, 183.\par
-Ishizaka Jōken, 187, 188.\par
-Isomura Kittoku, 159, 177, 180, 181, 184, 200, 203, 204, 206, 208, 209, 323.\par
-I-szu-ma-yin, 100.\par
-Itō Heizayemon, 182.\par
-Itō Yūkō, 182, 200.\par
-Itsuse Korekatsu, 187, 190.\par
-Iwahashi, 186.\par
-Iwai Jūyen, 188, 189, 302.\par
-Iwata Kōsan（または Iwata Sempei）, 191, 311.\par
+Ichikawa Kōyei, \mikaP{189}, \mikaP{302}.\par
+\emph{I-ching}（または \emph{Yi-ching}）, \mikaP{3}, \mikaP{6}, \mikaP{45}.\par
+Ichino Mokyō, \mikaP{178}, \mikaP{250}, \mikaP{253}.\par
+Ichise Ichō, \mikaP{187}.\par
+\emph{idai shōtō}, \mikaP{159}, \mikaP{180}.\par
+I-hai, \mikaP{2}.\par
+I-hsing, \mikaP{60}, \mikaP{61}, \mikaP{63}, \mikaP{65}.\par
+\emph{I-hung Suan-fa}, \mikaP{111}.\par
+\emph{I-jin Sampō}, \mikaP{183}.\par
+\emph{ijō}（交乗）, \mikaP{193}.\par
+Ikeda Shōi, \mikaP{181}, \mikaP{182}, \mikaP{200}.\par
+Ikeda Tei-ichi, \mikaP{188}, \mikaP{209}, \mikaP{256}.\par
+\emph{Ikkyoku Sampō}, \mikaP{181}.\par
+\emph{I-ku}, \mikaP{90}.\par
+\emph{I-ku Kon-yüan}, \mikaP{87}.\par
+\emph{I-ku Yen-tuan}, \mikaP{79}, \mikaP{81}, \mikaP{82}.\par
+Imai Kentei, \mikaP{184}.\par
+Imamura Chishō, \mikaP{157}, \mikaP{179}, \mikaP{180}, \mikaP{203}, \mikaP{206}.\par
+不完全帰納法, \mikaP{148} \mikaP{164}, \mikaP{165}, \mikaP{166}.\par
+東京の帝国学士院, \mikaP{328}, \mikaP{330}.\par
+朝廷の天文台, \mikaP{60}.\par
+仙台の帝国大学, \mikaP{330}.\par
+東京の帝国大学, \mikaP{304}, \mikaP{328}, \mikaP{330}.\par
+Inagaki Sakuho, \mikaP{185}.\par
+不定解析, \mikaP{32}, \mikaP{58}, \mikaP{60}, \mikaP{63}, \mikaP{65}, \mikaP{185}, \mikaP{187}, \mikaP{189}, \mikaP{227}, \mikaP{229}—\mikaP{237}, \mikaP{247}.\par
+未定係数・未定乗数, \mikaP{51}, \mikaP{228}.\par
+不定問題, \mikaP{81}, \mikaP{228}.\par
+インド, \mikaP{7}, \mikaP{56}—\mikaP{61}, \mikaP{70}, \mikaP{83}, \mikaP{98}, \mikaP{136}.\par
+インドの暦, \mikaP{60}.\par
+インド人, \mikaP{56}, \mikaP{58}, \mikaP{98}.\par
+インドの学問、科学など, \mikaP{23}, \mikaP{73}, \mikaP{99}.\par
+無限級数, \mikaP{141}, \mikaP{142}—\mikaP{155}, \mikaP{164}, \mikaP{165}, \mikaP{166}, \mikaP{183}, \mikaP{212}, \mikaP{213}—\mikaP{217}.\par
+\emph{Inki Sanka}, \mikaP{180}.\par
+Inō Chūkei, \mikaP{186}, \mikaP{187}, \mikaP{188}.\par
+Inouye Karin, \mikaP{182}.\par
+Inouye Shōrin, \mikaP{185}.\par
+二重積分, \mikaP{172}.\par
+多重積分, \mikaP{173}.\par
+積分法, \mikaP{171}, \mikaP{188}, \mikaP{268}, \mikaP{289}, \mikaP{311}, \mikaP{321}.\par
+定積分法, \mikaP{171}.\par
+二重積分法, \mikaP{172}, \mikaP{173}.\par
+多重積分法, \mikaP{173}.\par
+Irino Yōshō, \mikaP{183}.\par
+Iriye Shūkei, \mikaP{183}.\par
+Ishiguro Yūshin, \mikaP{187}.\par
+Ishiyama Seiyei, \mikaP{183}.\par
+Ishizaka Jōken, \mikaP{187}, \mikaP{188}.\par
+Isomura Kittoku, \mikaP{159}, \mikaP{177}, \mikaP{180}, \mikaP{181}, \mikaP{184}, \mikaP{200}, \mikaP{203}, \mikaP{204}, \mikaP{206}, \mikaP{208}, \mikaP{209}, \mikaP{323}.\par
+I-szu-ma-yin, \mikaP{100}.\par
+Itō Heizayemon, \mikaP{182}.\par
+Itō Yūkō, \mikaP{182}, \mikaP{200}.\par
+Itsuse Korekatsu, \mikaP{187}, \mikaP{190}.\par
+Iwahashi, \mikaP{186}.\par
+Iwai Jūyen, \mikaP{188}, \mikaP{189}, \mikaP{302}.\par
+Iwata Kōsan（または Iwata Sempei）, \mikaP{191}, \mikaP{311}.\par
 
 \scanpage{0351}{印刷頁 337}
-Iwata Kōsei, 188, 190.\par
-Iwata Seiyō, 189.\par
-Iwata Sempei, 311.\par
-\emph{Iyen Sampō}, 188.\par
-Iyezaki Zenshi, 187, 188.\par
-\emph{I-yu-lu}, 125.\par
-Izeki Chishin, 181.\par
+Iwata Kōsei, \mikaP{188}, \mikaP{190}.\par
+Iwata Seiyō, \mikaP{189}.\par
+Iwata Sempei, \mikaP{311}.\par
+\emph{Iyen Sampō}, \mikaP{188}.\par
+Iyezaki Zenshi, \mikaP{187}, \mikaP{188}.\par
+\emph{I-yu-lu}, \mikaP{125}.\par
+Izeki Chishin, \mikaP{181}.\par
 \medskip
-\textbf{J}artoux, Pierre, 141, 142, 143, 148, 149, 164.\par
-イエズス会の宣教師または神父, 107, 108, 110, 112, 114, 140.\par
-ユダヤ人, 112.\par
-\emph{Jikata Shinan}, \emph{Sampō}, 189.\par
-\emph{Jikata Taisei}, \emph{Sampō}, 189.\par
-\emph{Jinkōki}, 157, 158, 159, 179, 180, 181, 200, 203.\par
-\emph{Jiroku Kansho}, 188.\par
-\emph{jō-hyō}（畳表）, 174, 268.\par
-\emph{jōichi-jutsu} または \emph{jōichi} 法, 163, 236.\par
-\emph{Jōjo Ōrai}, \emph{Sampō}, 181.\par
-\emph{Jōjo Tuisū Hyō}, 190.\par
-\emph{Jojutsu Zenshū}, \emph{Sampō}, 182.\par
-\emph{Jōkyō Reki}, 181.\par
-Jomei 天皇, 179.\par
-\emph{Ju-chi Shih-hsiao}, 83, 90.\par
-\emph{Jugai-roku}, 179, 180, 200, 203, 206.\par
-\emph{Juji Hatsumei}, 181.\par
-\emph{Jūji-kan Shin-jutsu}, 185.\par
-\emph{Juji Reki Zukai Hakki}, 182.\par
-\emph{Juntendō Sampu}, 190.\par
+\textbf{J}artoux, Pierre, \mikaP{141}, \mikaP{142}, \mikaP{143}, \mikaP{148}, \mikaP{149}, \mikaP{164}.\par
+イエズス会の宣教師または神父, \mikaP{107}, \mikaP{108}, \mikaP{110}, \mikaP{112}, \mikaP{114}, \mikaP{140}.\par
+ユダヤ人, \mikaP{112}.\par
+\emph{Jikata Shinan}, \emph{Sampō}, \mikaP{189}.\par
+\emph{Jikata Taisei}, \emph{Sampō}, \mikaP{189}.\par
+\emph{Jinkōki}, \mikaP{157}, \mikaP{158}, \mikaP{159}, \mikaP{179}, \mikaP{180}, \mikaP{181}, \mikaP{200}, \mikaP{203}.\par
+\emph{Jiroku Kansho}, \mikaP{188}.\par
+\emph{jō-hyō}（畳表）, \mikaP{174}, \mikaP{268}.\par
+\emph{jōichi-jutsu} または \emph{jōichi} 法, \mikaP{163}, \mikaP{236}.\par
+\emph{Jōjo Ōrai}, \emph{Sampō}, \mikaP{181}.\par
+\emph{Jōjo Tuisū Hyō}, \mikaP{190}.\par
+\emph{Jojutsu Zenshū}, \emph{Sampō}, \mikaP{182}.\par
+\emph{Jōkyō Reki}, \mikaP{181}.\par
+Jomei 天皇, \mikaP{179}.\par
+\emph{Ju-chi Shih-hsiao}, \mikaP{83}, \mikaP{90}.\par
+\emph{Jugai-roku}, \mikaP{179}, \mikaP{180}, \mikaP{200}, \mikaP{203}, \mikaP{206}.\par
+\emph{Juji Hatsumei}, \mikaP{181}.\par
+\emph{Jūji-kan Shin-jutsu}, \mikaP{185}.\par
+\emph{Juji Reki Zukai Hakki}, \mikaP{182}.\par
+\emph{Juntendō Sampu}, \mikaP{190}.\par
 \medskip
-\emph{\textbf{K}agaku Sampō}, 182.\par
-Kagami Mitsuteru, 294, 296, 300.\par
-Kageyama Genshitsu, 182.\par
-Kai Kōyei, 190.\par
-\emph{k'ai-ch'a-li}, 51.\par
-\emph{k'ai-ch'a-mi}, 51.\par
-\emph{K'ai-fang Pu-i}, 125.\par
-\emph{K'ai-fang Shuo}, 128.\par
-\emph{K'ai-fang T'ung-shih}, 126.\par
-\emph{Kai Fukudai no Hō}, 181, 191.\par
-\emph{kaigi}（説明または解析）, 161.\par
-\emph{Kaihō Eijiku-jutsu}, 183.\par
-\emph{Kaihō Hayazan Hiden}, 184\par
-\emph{Kaihō Hompen}, 162, 187.\par
-\emph{Kaihō Sanshiki}, 162, 163.\par
-\emph{Kaihō Tsūgi Hyō}, 274.\par
-\emph{Kaihō Un-wō}, 183.\par
-\emph{Kai Indai no Hō}, 181.\par
-\emph{Kairo Anshin-roku}, 187.\par
-\emph{Kaisan Chiyeguruma}, 182.\par
-\emph{Kaisan-ki}, 180, 203.\par
-\emph{Kaisanki Kōmoku Taizen}, \emph{Dai Zōho}, 182.\par
-\emph{Kaisanki Taisei}, 181.\par
-\emph{Kaiseiroku}, \emph{Shimpen Sampō}, 182.\par
-\emph{Kaisei Sampō}, 185.\par
-\emph{Kaisei Sampō Kaiseiron}, 185.\par
-\emph{Kaisei Sampō Seiron}, 185.\par
-Kaiseisho, 190, 191.\par
-\emph{Kaishiki Shimpō}, 186, 263.\par
-\emph{Kaishō Sampō}, 183.\par
-\emph{Kaishō Tempei Sampō}, 184.\par
-\emph{Kaisō Sampō}, 184.\par
-\emph{Kaitei Sampō}, 187.\par
-\emph{Kaiwaku Bengo}, 185.\par
-\emph{Kai-yüan Chang-ching}, 59.\par
-Kajita Shintsū, 188.\par
-\emph{Kakki Sampō}, 189.\par
-\emph{Kakuchi Sansho}, 180, 203.\par
-Kakudō, 189.\par
-\emph{kaku-jutsu}（多角形論）, 283.\par
-\emph{Kakujutsu Keimō}, 186.\par
-\emph{Kakusō Sampō}, 183.\par
-Kambara Kakka（Ichigaku）, 182, 201.\par
-\emph{Kamei-zan}, 180.\par
-Kamiya Hōtei, 183.\par
-Kamiya Teirei, 185, 186.\par
-Kamizawa Teikan, 325.\par
-Kamo Kōyei, 179.\par
-Kamo Yasunori, 179.\par
-Kanda Kōhei, 191.\par
-Kaneko Shōryō, 190.\par
-Kanghy 帝, 116, 120, 121, 143, 145.\par
-\emph{Kanja Otogi-zōshi}, 183, 186.\par
-\emph{Kanji Sampō}, 188.\par
-\emph{Kanku Kodo Shōhō}, 187.\par
-\emph{Kannō Kōhon-roku}, 183.\par
-Kano, K., 325, 329.\par
-\emph{kanrui-jutsu}, 167, 295.\par
-\emph{Kansai Shōchū Rekisho}, 188.\par
-\emph{kanshiki}, 195.\par
-\emph{Kan-shinkō Sampen}, 176.\par
-\emph{Kantō Sampō}, 183.\par
-\emph{Kan-yen Muyūki-Jutsu}, 184.\par
-Kao-tsu 帝, 9.\par
-Kashiapmadanga, 56.\par
-\emph{katsujutsu}, 173, 174.\par
-\emph{Katsujutsu Ikku}, 187.\par
-\emph{Katsujutsu Senden Kigen}, \emph{Hōyen Shinri}, 188.\par
-\emph{Katsuyen Hyō}, \emph{Sampō}, 190.\par
-Kawabatamichi Sekiyū, 183.\par
-Kawabe Shin-ichi, 185.\par
-Kawai Kyūtoku, 167, 172, 178, 186, 187, 188, 214, 253, 260---268.\par
-Kawakita Chōrin, 294, 304, 323, 325, 326, 327, 329, 330.\par
-Kayetsu Shunkō, 190.\par
-Keill, John, 186.\par
-\emph{Keiroku Sampō}, 183.\par
-\emph{Keishi Shūhō}, 184.\par
-\emph{keishi-zan}, 179.\par
-Kemmochi Shōkō, 189, 190, 191, 302.\par
-\emph{Kenki Sampō}, 181, 201.\par
-\emph{Kenkon Bensetsu}, 180.\par
-\emph{Keppi Sampō}, 189.\par
-\emph{Ketsugi-shō}, \emph{Sampō}, 159, 177, 180, 184, 203, 206.\par
-\emph{Ketsugi-shō}, \emph{Shusho}, 181, 204, 323.\par
-\emph{kia-tsŭ}（または \emph{chia-tsŭ}）, 2, 68.\par
-\emph{Kigen-kai}, 205, 207, 209.\par
+\emph{\textbf{K}agaku Sampō}, \mikaP{182}.\par
+Kagami Mitsuteru, \mikaP{294}, \mikaP{296}, \mikaP{300}.\par
+Kageyama Genshitsu, \mikaP{182}.\par
+Kai Kōyei, \mikaP{190}.\par
+\emph{k'ai-ch'a-li}, \mikaP{51}.\par
+\emph{k'ai-ch'a-mi}, \mikaP{51}.\par
+\emph{K'ai-fang Pu-i}, \mikaP{125}.\par
+\emph{K'ai-fang Shuo}, \mikaP{128}.\par
+\emph{K'ai-fang T'ung-shih}, \mikaP{126}.\par
+\emph{Kai Fukudai no Hō}, \mikaP{181}, \mikaP{191}.\par
+\emph{kaigi}（説明または解析）, \mikaP{161}.\par
+\emph{Kaihō Eijiku-jutsu}, \mikaP{183}.\par
+\emph{Kaihō Hayazan Hiden}, \mikaP{184}\par
+\emph{Kaihō Hompen}, \mikaP{162}, \mikaP{187}.\par
+\emph{Kaihō Sanshiki}, \mikaP{162}, \mikaP{163}.\par
+\emph{Kaihō Tsūgi Hyō}, \mikaP{274}.\par
+\emph{Kaihō Un-wō}, \mikaP{183}.\par
+\emph{Kai Indai no Hō}, \mikaP{181}.\par
+\emph{Kairo Anshin-roku}, \mikaP{187}.\par
+\emph{Kaisan Chiyeguruma}, \mikaP{182}.\par
+\emph{Kaisan-ki}, \mikaP{180}, \mikaP{203}.\par
+\emph{Kaisanki Kōmoku Taizen}, \emph{Dai Zōho}, \mikaP{182}.\par
+\emph{Kaisanki Taisei}, \mikaP{181}.\par
+\emph{Kaiseiroku}, \emph{Shimpen Sampō}, \mikaP{182}.\par
+\emph{Kaisei Sampō}, \mikaP{185}.\par
+\emph{Kaisei Sampō Kaiseiron}, \mikaP{185}.\par
+\emph{Kaisei Sampō Seiron}, \mikaP{185}.\par
+Kaiseisho, \mikaP{190}, \mikaP{191}.\par
+\emph{Kaishiki Shimpō}, \mikaP{186}, \mikaP{263}.\par
+\emph{Kaishō Sampō}, \mikaP{183}.\par
+\emph{Kaishō Tempei Sampō}, \mikaP{184}.\par
+\emph{Kaisō Sampō}, \mikaP{184}.\par
+\emph{Kaitei Sampō}, \mikaP{187}.\par
+\emph{Kaiwaku Bengo}, \mikaP{185}.\par
+\emph{Kai-yüan Chang-ching}, \mikaP{59}.\par
+Kajita Shintsū, \mikaP{188}.\par
+\emph{Kakki Sampō}, \mikaP{189}.\par
+\emph{Kakuchi Sansho}, \mikaP{180}, \mikaP{203}.\par
+Kakudō, \mikaP{189}.\par
+\emph{kaku-jutsu}（多角形論）, \mikaP{283}.\par
+\emph{Kakujutsu Keimō}, \mikaP{186}.\par
+\emph{Kakusō Sampō}, \mikaP{183}.\par
+Kambara Kakka（Ichigaku）, \mikaP{182}, \mikaP{201}.\par
+\emph{Kamei-zan}, \mikaP{180}.\par
+Kamiya Hōtei, \mikaP{183}.\par
+Kamiya Teirei, \mikaP{185}, \mikaP{186}.\par
+Kamizawa Teikan, \mikaP{325}.\par
+Kamo Kōyei, \mikaP{179}.\par
+Kamo Yasunori, \mikaP{179}.\par
+Kanda Kōhei, \mikaP{191}.\par
+Kaneko Shōryō, \mikaP{190}.\par
+Kanghy 帝, \mikaP{116}, \mikaP{120}, \mikaP{121}, \mikaP{143}, \mikaP{145}.\par
+\emph{Kanja Otogi-zōshi}, \mikaP{183}, \mikaP{186}.\par
+\emph{Kanji Sampō}, \mikaP{188}.\par
+\emph{Kanku Kodo Shōhō}, \mikaP{187}.\par
+\emph{Kannō Kōhon-roku}, \mikaP{183}.\par
+Kano, K., \mikaP{325}, \mikaP{329}.\par
+\emph{kanrui-jutsu}, \mikaP{167}, \mikaP{295}.\par
+\emph{Kansai Shōchū Rekisho}, \mikaP{188}.\par
+\emph{kanshiki}, \mikaP{195}.\par
+\emph{Kan-shinkō Sampen}, \mikaP{176}.\par
+\emph{Kantō Sampō}, \mikaP{183}.\par
+\emph{Kan-yen Muyūki-Jutsu}, \mikaP{184}.\par
+Kao-tsu 帝, \mikaP{9}.\par
+Kashiapmadanga, \mikaP{56}.\par
+\emph{katsujutsu}, \mikaP{173}, \mikaP{174}.\par
+\emph{Katsujutsu Ikku}, \mikaP{187}.\par
+\emph{Katsujutsu Senden Kigen}, \emph{Hōyen Shinri}, \mikaP{188}.\par
+\emph{Katsuyen Hyō}, \emph{Sampō}, \mikaP{190}.\par
+Kawabatamichi Sekiyū, \mikaP{183}.\par
+Kawabe Shin-ichi, \mikaP{185}.\par
+Kawai Kyūtoku, \mikaP{167}, \mikaP{172}, \mikaP{178}, \mikaP{186}, \mikaP{187}, \mikaP{188}, \mikaP{214}, \mikaP{253}, \mikaP{260}---\mikaP{268}.\par
+Kawakita Chōrin, \mikaP{294}, \mikaP{304}, \mikaP{323}, \mikaP{325}, \mikaP{326}, \mikaP{327}, \mikaP{329}, \mikaP{330}.\par
+Kayetsu Shunkō, \mikaP{190}.\par
+Keill, John, \mikaP{186}.\par
+\emph{Keiroku Sampō}, \mikaP{183}.\par
+\emph{Keishi Shūhō}, \mikaP{184}.\par
+\emph{keishi-zan}, \mikaP{179}.\par
+Kemmochi Shōkō, \mikaP{189}, \mikaP{190}, \mikaP{191}, \mikaP{302}.\par
+\emph{Kenki Sampō}, \mikaP{181}, \mikaP{201}.\par
+\emph{Kenkon Bensetsu}, \mikaP{180}.\par
+\emph{Keppi Sampō}, \mikaP{189}.\par
+\emph{Ketsugi-shō}, \emph{Sampō}, \mikaP{159}, \mikaP{177}, \mikaP{180}, \mikaP{184}, \mikaP{203}, \mikaP{206}.\par
+\emph{Ketsugi-shō}, \emph{Shusho}, \mikaP{181}, \mikaP{204}, \mikaP{323}.\par
+\emph{kia-tsŭ}（または \emph{chia-tsŭ}）, \mikaP{2}, \mikaP{68}.\par
+\emph{Kigen-kai}, \mikaP{205}, \mikaP{207}, \mikaP{209}.\par
 
 \scanpage{0352}{印刷頁338（左上）}
-\emph{kigen-seihō,} 160.\par
-\emph{Kihō Zui,} 186.\par
-\emph{Kiku Buntō-shū,} 183.\par
-Kikuchi Ch ryō, 189.\par
-Kikuchi Dairoku 男爵, 164, 325, 328, 329, 330.\par
-\emph{Kiku Gempō,} 184.\par
-\emph{Kikujutsu Denrai no Maki,} 325.\par
-\emph{Kikujutsu Zukai,} 187.\par
-Kimura Chokuhō, 190.\par
-Kimura Shōju, 188.\par
-Kinoshita Teichi, 209.\par
-\emph{Kinsei Meika Sandai-shū,} 191.\par
-\emph{Kisaku Kampō,} 186.\par
-Kishi Dōshō, 184\par
-Kitakawa Mōko, 187.\par
-Kobayashi, 190.\par
-Kobayashi Chūryō, 173, 189, 309, 315, 319.\par
-Kobayashi Yoshinobu, 180, 181.\par
-Kōda Shin-yei, 184.\par
-\emph{Kohai-jutsu Kai,} 171.\par
-\emph{Ko-hsiao Hsin-shu,} 135.\par
-Koide Shūki, 174, 189, 191, 214, 275, 276, 277, 278, 324, 326.\par
-Koike Yūken 181, 184.\par
-\emph{Kojutsu Henkan Jenshu,} 215.\par
-\emph{Kōko Chikin-shū,} 182.\par
-\emph{Kokōgen-Shō,} 180.\par
-\emph{Kōkogen Tekitō-shū,} 181.\par
-\emph{Kokon Sampō-ki,} 180.\par
-\emph{Kokon Sankan,} 188, 325.\par
-\emph{Kōko Shōkei,} 184.\par
-\emph{Kōko Sogen,} 185.\par
-\emph{koku,} 195.\par
-\emph{Kongen-ki,} \emph{Sampō,} 180, 200, 203.\par
-Kōno Tsūrei, 186.\par
-\emph{Konten Shingo,} 186.\par
-朝鮮, 156, 157, 179.\par
-Kosaka Teichoku, 181.\par
-\emph{Kosankaku Shōhō Kai,} 189.\par
-\emph{Koshigen-Kai,} \emph{Sampō,} 182.\par
-\emph{Koshigen Kōtei,} 187.\par
-\emph{kōshiki}（方程式の交換）, 198.\par
-\emph{kou}（直角三角形の幅）, 5, 21.\par
-\emph{kou-ku}（直角三角形）, 21, 40\par
-\emph{Kou-ku} の章, 34.\par
-\emph{Kou-ku yen,} 137.\par
-\emph{Ko-yüan Chui-shu,} 144, 152, 153.\par
-\emph{Ko-yüan Lien-pi-li Ta-chieh,} 150.\par
-\emph{Ko-yüan Mi-lu Chieh-fa,} 145.\par
-\emph{ku}（直角三角形の長さ） 5, 21.\par
-K'u Ch'ang-fa, 138.\par
-K'u Kuan-kuang, 128.\par
-K'u Ying-hsiang, 109, 110, 111.\par
-\emph{Kuang-chai 暦,} 59.\par
-K'uang Kuang-shen, 123.\par
-Kublai Khan, 79, 80, 100, 101.\par
-Kubodera Seifuku, 188.\par
-Kubodera Seikyū, 187.\par
-\emph{Ku-chin K'ai-fang K'ao,} 125.\par
-\emph{Ku-chin Nan,} 80.\par
-\emph{kuei}（直角の定規）, 5.\par
-\emph{Kuei-hsin Tsa-chih,} 64.\par
-\emph{kuei-su}（すなわち帰数）, 66.\par
-\emph{Kuichi Sangaku-sho,} 181.\par
-\emph{Ku-kou I,} 114.\par
-Kuma Keibun, 188.\par
-K'ung Chi-han, 123.\par
-Kuo Shou-ching, 63, 98〜108, 109, 112, 114, 120, 126, 163, 181, 182, 185.\par
-Kurita Kyūha, 182.\par
-Kurushima Yoshita, 167, 183, 184, 185, 202, 217---229, 230, 275, 278, 284, 290, 324.\par
-Kusaka Sei, 186, 189.\par
-\emph{Ku-suan-ch'i K'ao,} 110.\par
-Kuwamoto Seimei, 190, 308.\par
-Kuzuka Jitsujun, 184.\par
-\emph{kwajō,} 244.\par
-\emph{Kwatsuyō Sampō,} 139, 165, 182, 200, 201, 204, 207, 210, 212, 223.\par
-\emph{Kyōdai Benshiki,} 176.\par
-\emph{Kyokugyō Shinan,} \emph{Sampō,} 189.\par
-\emph{Kyokusū Jutsu,} \emph{Sampō,} 187.\par
-\emph{Kyō-ō Sampō,} 185.\par
-\emph{Kyōsan Suchi,} 185.\par
-\emph{Kyūseki Tsūkō,} 189, 213, 260, 284---290.\par
-\emph{Kyūshi Ikō,} 202, 290.\par
-\emph{Kyūshi Kohai-Sō,} 217.\par
-\emph{Kyūshū-shō,} \emph{Sampō,} 181.\par
+\emph{kigen-seihō,} \mikaP{160}.\par
+\emph{Kihō Zui,} \mikaP{186}.\par
+\emph{Kiku Buntō-shū,} \mikaP{183}.\par
+Kikuchi Ch ryō, \mikaP{189}.\par
+Kikuchi Dairoku 男爵, \mikaP{164}, \mikaP{325}, \mikaP{328}, \mikaP{329}, \mikaP{330}.\par
+\emph{Kiku Gempō,} \mikaP{184}.\par
+\emph{Kikujutsu Denrai no Maki,} \mikaP{325}.\par
+\emph{Kikujutsu Zukai,} \mikaP{187}.\par
+Kimura Chokuhō, \mikaP{190}.\par
+Kimura Shōju, \mikaP{188}.\par
+Kinoshita Teichi, \mikaP{209}.\par
+\emph{Kinsei Meika Sandai-shū,} \mikaP{191}.\par
+\emph{Kisaku Kampō,} \mikaP{186}.\par
+Kishi Dōshō, \mikaP{184}\par
+Kitakawa Mōko, \mikaP{187}.\par
+Kobayashi, \mikaP{190}.\par
+Kobayashi Chūryō, \mikaP{173}, \mikaP{189}, \mikaP{309}, \mikaP{315}, \mikaP{319}.\par
+Kobayashi Yoshinobu, \mikaP{180}, \mikaP{181}.\par
+Kōda Shin-yei, \mikaP{184}.\par
+\emph{Kohai-jutsu Kai,} \mikaP{171}.\par
+\emph{Ko-hsiao Hsin-shu,} \mikaP{135}.\par
+Koide Shūki, \mikaP{174}, \mikaP{189}, \mikaP{191}, \mikaP{214}, \mikaP{275}, \mikaP{276}, \mikaP{277}, \mikaP{278}, \mikaP{324}, \mikaP{326}.\par
+Koike Yūken \mikaP{181}, \mikaP{184}.\par
+\emph{Kojutsu Henkan Jenshu,} \mikaP{215}.\par
+\emph{Kōko Chikin-shū,} \mikaP{182}.\par
+\emph{Kokōgen-Shō,} \mikaP{180}.\par
+\emph{Kōkogen Tekitō-shū,} \mikaP{181}.\par
+\emph{Kokon Sampō-ki,} \mikaP{180}.\par
+\emph{Kokon Sankan,} \mikaP{188}, \mikaP{325}.\par
+\emph{Kōko Shōkei,} \mikaP{184}.\par
+\emph{Kōko Sogen,} \mikaP{185}.\par
+\emph{koku,} \mikaP{195}.\par
+\emph{Kongen-ki,} \emph{Sampō,} \mikaP{180}, \mikaP{200}, \mikaP{203}.\par
+Kōno Tsūrei, \mikaP{186}.\par
+\emph{Konten Shingo,} \mikaP{186}.\par
+朝鮮, \mikaP{156}, \mikaP{157}, \mikaP{179}.\par
+Kosaka Teichoku, \mikaP{181}.\par
+\emph{Kosankaku Shōhō Kai,} \mikaP{189}.\par
+\emph{Koshigen-Kai,} \emph{Sampō,} \mikaP{182}.\par
+\emph{Koshigen Kōtei,} \mikaP{187}.\par
+\emph{kōshiki}（方程式の交換）, \mikaP{198}.\par
+\emph{kou}（直角三角形の幅）, \mikaP{5}, \mikaP{21}.\par
+\emph{kou-ku}（直角三角形）, \mikaP{21}, \mikaP{40}\par
+\emph{Kou-ku} の章, \mikaP{34}.\par
+\emph{Kou-ku yen,} \mikaP{137}.\par
+\emph{Ko-yüan Chui-shu,} \mikaP{144}, \mikaP{152}, \mikaP{153}.\par
+\emph{Ko-yüan Lien-pi-li Ta-chieh,} \mikaP{150}.\par
+\emph{Ko-yüan Mi-lu Chieh-fa,} \mikaP{145}.\par
+\emph{ku}（直角三角形の長さ） \mikaP{5}, \mikaP{21}.\par
+K'u Ch'ang-fa, \mikaP{138}.\par
+K'u Kuan-kuang, \mikaP{128}.\par
+K'u Ying-hsiang, \mikaP{109}, \mikaP{110}, \mikaP{111}.\par
+\emph{Kuang-chai 暦,} \mikaP{59}.\par
+K'uang Kuang-shen, \mikaP{123}.\par
+Kublai Khan, \mikaP{79}, \mikaP{80}, \mikaP{100}, \mikaP{101}.\par
+Kubodera Seifuku, \mikaP{188}.\par
+Kubodera Seikyū, \mikaP{187}.\par
+\emph{Ku-chin K'ai-fang K'ao,} \mikaP{125}.\par
+\emph{Ku-chin Nan,} \mikaP{80}.\par
+\emph{kuei}（直角の定規）, \mikaP{5}.\par
+\emph{Kuei-hsin Tsa-chih,} \mikaP{64}.\par
+\emph{kuei-su}（すなわち帰数）, \mikaP{66}.\par
+\emph{Kuichi Sangaku-sho,} \mikaP{181}.\par
+\emph{Ku-kou I,} \mikaP{114}.\par
+Kuma Keibun, \mikaP{188}.\par
+K'ung Chi-han, \mikaP{123}.\par
+Kuo Shou-ching, \mikaP{63}, \mikaP{98}〜\mikaP{108}, \mikaP{109}, \mikaP{112}, \mikaP{114}, \mikaP{120}, \mikaP{126}, \mikaP{163}, \mikaP{181}, \mikaP{182}, \mikaP{185}.\par
+Kurita Kyūha, \mikaP{182}.\par
+Kurushima Yoshita, \mikaP{167}, \mikaP{183}, \mikaP{184}, \mikaP{185}, \mikaP{202}, \mikaP{217}---\mikaP{229}, \mikaP{230}, \mikaP{275}, \mikaP{278}, \mikaP{284}, \mikaP{290}, \mikaP{324}.\par
+Kusaka Sei, \mikaP{186}, \mikaP{189}.\par
+\emph{Ku-suan-ch'i K'ao,} \mikaP{110}.\par
+Kuwamoto Seimei, \mikaP{190}, \mikaP{308}.\par
+Kuzuka Jitsujun, \mikaP{184}.\par
+\emph{kwajō,} \mikaP{244}.\par
+\emph{Kwatsuyō Sampō,} \mikaP{139}, \mikaP{165}, \mikaP{182}, \mikaP{200}, \mikaP{201}, \mikaP{204}, \mikaP{207}, \mikaP{210}, \mikaP{212}, \mikaP{223}.\par
+\emph{Kyōdai Benshiki,} \mikaP{176}.\par
+\emph{Kyokugyō Shinan,} \emph{Sampō,} \mikaP{189}.\par
+\emph{Kyokusū Jutsu,} \emph{Sampō,} \mikaP{187}.\par
+\emph{Kyō-ō Sampō,} \mikaP{185}.\par
+\emph{Kyōsan Suchi,} \mikaP{185}.\par
+\emph{Kyūseki Tsūkō,} \mikaP{189}, \mikaP{213}, \mikaP{260}, \mikaP{284}---\mikaP{290}.\par
+\emph{Kyūshi Ikō,} \mikaP{202}, \mikaP{290}.\par
+\emph{Kyūshi Kohai-Sō,} \mikaP{217}.\par
+\emph{Kyūshū-shō,} \emph{Sampō,} \mikaP{181}.\par
 \medskip
-Lagrange, 170, 186.\par
-Lalande, 187.\par
-\emph{Lalande Rekisho Kanken,} 187.\par
-\emph{La-pu-tan,} 99, 100.\par
-最小公倍数, 33.\par
-Leibnitz, 171.\par
-\emph{li,} 103, 104, 106.\par
-Li Chih-tsao, 110, 113, 114, 116.\par
-Li Ch'un-fêng, 4, 9, 34, 39, 43, 45, 52, 53, 60, 70, 104, 135.\par
-Li Huan, 124---125.\par
-Li Juan, 124, 128, 129, 130, 132.\par
-Li Ma-tou (Matteo Ricci), 113.\par
-Li Shan-lan, 125, 126, 127, 152.\par
-Li T'ien-ching, 114, 116.\par
-Li To-sai, 91.\par
-Li Wen-i, 90.\par
-Li Yeh, 36, 61, 63, 78, 79---84, 88, 89, 90, 99, 109, 112, 120.\par
-Li Ying-nan, 129.\par
-\emph{li-ch'a,} 105, 106.\par
-\emph{lien,} 31, 74\par
-\emph{lien-fa,} 30, 31, 54, 55.\par
-\emph{Li-hsiao}（または \emph{hsiang}）\emph{K'ao-chêng,} 117, 120.\par
-有限方程式, 275.\par
-極限の場合, 176.\par
-定規, 5, 7.\par
-\emph{Ling-hsien,} 4, 47.\par
-Lin-lun, 2.\par
-\emph{Lin tê 暦,} 104.\par
-Li-shou, 2, 37.\par
-\emph{Li-suan Ch'üan-shu,} 122, 163.\par
+Lagrange, \mikaP{170}, \mikaP{186}.\par
+Lalande, \mikaP{187}.\par
+\emph{Lalande Rekisho Kanken,} \mikaP{187}.\par
+\emph{La-pu-tan,} \mikaP{99}, \mikaP{100}.\par
+最小公倍数, \mikaP{33}.\par
+Leibnitz, \mikaP{171}.\par
+\emph{li,} \mikaP{103}, \mikaP{104}, \mikaP{106}.\par
+Li Chih-tsao, \mikaP{110}, \mikaP{113}, \mikaP{114}, \mikaP{116}.\par
+Li Ch'un-fêng, \mikaP{4}, \mikaP{9}, \mikaP{34}, \mikaP{39}, \mikaP{43}, \mikaP{45}, \mikaP{52}, \mikaP{53}, \mikaP{60}, \mikaP{70}, \mikaP{104}, \mikaP{135}.\par
+Li Huan, \mikaP{124}---\mikaP{125}.\par
+Li Juan, \mikaP{124}, \mikaP{128}, \mikaP{129}, \mikaP{130}, \mikaP{132}.\par
+Li Ma-tou (Matteo Ricci), \mikaP{113}.\par
+Li Shan-lan, \mikaP{125}, \mikaP{126}, \mikaP{127}, \mikaP{152}.\par
+Li T'ien-ching, \mikaP{114}, \mikaP{116}.\par
+Li To-sai, \mikaP{91}.\par
+Li Wen-i, \mikaP{90}.\par
+Li Yeh, \mikaP{36}, \mikaP{61}, \mikaP{63}, \mikaP{78}, \mikaP{79}---\mikaP{84}, \mikaP{88}, \mikaP{89}, \mikaP{90}, \mikaP{99}, \mikaP{109}, \mikaP{112}, \mikaP{120}.\par
+Li Ying-nan, \mikaP{129}.\par
+\emph{li-ch'a,} \mikaP{105}, \mikaP{106}.\par
+\emph{lien,} \mikaP{31}, \mikaP{74}\par
+\emph{lien-fa,} \mikaP{30}, \mikaP{31}, \mikaP{54}, \mikaP{55}.\par
+\emph{Li-hsiao}（または \emph{hsiang}）\emph{K'ao-chêng,} \mikaP{117}, \mikaP{120}.\par
+有限方程式, \mikaP{275}.\par
+極限の場合, \mikaP{176}.\par
+定規, \mikaP{5}, \mikaP{7}.\par
+\emph{Ling-hsien,} \mikaP{4}, \mikaP{47}.\par
+Lin-lun, \mikaP{2}.\par
+\emph{Lin tê 暦,} \mikaP{104}.\par
+Li-shou, \mikaP{2}, \mikaP{37}.\par
+\emph{Li-suan Ch'üan-shu,} \mikaP{122}, \mikaP{163}.\par
 
 \scanpage{0353}{印刷頁 339}
-Liu Chi, 106.\par
-Liu Chih, 139.\par
-Liu Hsiao, 46.\par
-Liu Hs'iao-sun, 39, 40.\par
-Liu Hsing, 46, 57.\par
-Liu Hui, 9, 13, 15, 20, 21, 33—36, 37, 46, 47—49, 50, 53, 57, 80, 123, 136, 137.\par
-Liu Hung, 44.\par
-Liu Hung, 111.\par
-Liu I, 87, 88.\par
-Liu Ju-hsieh, 83, 90.\par
-Liu Kao, 111.\par
-Liu Shih-lu, 111.\par
-Liu Tai-chien, 91.\par
-Liu-Sung 王朝, 47, 49, 50, 51, 52.\par
-Lo Chun-ch'ih, 125.\par
-Lo Ju-huai, 136.\par
-Lo Shih-lin, 90, 123, 124, 138, 144, 145, 150, 151, 157.\par
-Lo Ya-ku (Jacomo Rus), 114.\par
-位取りの原理, 73.\par
-対数表, 117, 127, 174, 189, 190.\par
-対数, 115, 117, 126, 127, 128, 163, 174, 190.\par
-Loomis, 126, 127, 178, 301.\par
-\emph{lo-shu}, 3, 117.\par
-Lü Pu-i (Lü-Shih), 4, 8.\par
-\emph{Lü-li Yüan-yüan}, 117.\par
-Lung Hua-ming (Congobaldi), 114.\par
-\emph{Lun-i}, 45.\par
-Lü-Shih (Lü Pu-i), 4, 8.\par
+Liu Chi, \mikaP{106}.\par
+Liu Chih, \mikaP{139}.\par
+Liu Hsiao, \mikaP{46}.\par
+Liu Hs'iao-sun, \mikaP{39}, \mikaP{40}.\par
+Liu Hsing, \mikaP{46}, \mikaP{57}.\par
+Liu Hui, \mikaP{9}, \mikaP{13}, \mikaP{15}, \mikaP{20}, \mikaP{21}, \mikaP{33}—\mikaP{36}, \mikaP{37}, \mikaP{46}, \mikaP{47}—\mikaP{49}, \mikaP{50}, \mikaP{53}, \mikaP{57}, \mikaP{80}, \mikaP{123}, \mikaP{136}, \mikaP{137}.\par
+Liu Hung, \mikaP{44}.\par
+Liu Hung, \mikaP{111}.\par
+Liu I, \mikaP{87}, \mikaP{88}.\par
+Liu Ju-hsieh, \mikaP{83}, \mikaP{90}.\par
+Liu Kao, \mikaP{111}.\par
+Liu Shih-lu, \mikaP{111}.\par
+Liu Tai-chien, \mikaP{91}.\par
+Liu-Sung 王朝, \mikaP{47}, \mikaP{49}, \mikaP{50}, \mikaP{51}, \mikaP{52}.\par
+Lo Chun-ch'ih, \mikaP{125}.\par
+Lo Ju-huai, \mikaP{136}.\par
+Lo Shih-lin, \mikaP{90}, \mikaP{123}, \mikaP{124}, \mikaP{138}, \mikaP{144}, \mikaP{145}, \mikaP{150}, \mikaP{151}, \mikaP{157}.\par
+Lo Ya-ku (Jacomo Rus), \mikaP{114}.\par
+位取りの原理, \mikaP{73}.\par
+対数表, \mikaP{117}, \mikaP{127}, \mikaP{174}, \mikaP{189}, \mikaP{190}.\par
+対数, \mikaP{115}, \mikaP{117}, \mikaP{126}, \mikaP{127}, \mikaP{128}, \mikaP{163}, \mikaP{174}, \mikaP{190}.\par
+Loomis, \mikaP{126}, \mikaP{127}, \mikaP{178}, \mikaP{301}.\par
+\emph{lo-shu}, \mikaP{3}, \mikaP{117}.\par
+Lü Pu-i (Lü-Shih), \mikaP{4}, \mikaP{8}.\par
+\emph{Lü-li Yüan-yüan}, \mikaP{117}.\par
+Lung Hua-ming (Congobaldi), \mikaP{114}.\par
+\emph{Lun-i}, \mikaP{45}.\par
+Lü-Shih (Lü Pu-i), \mikaP{4}, \mikaP{8}.\par
 \medskip
-Mach, Ernst, 169.\par
-魔円, 111, 290.\par
-魔方陣, 3, 111, 187, 290—293.\par
-Ma-ha-ma, 107.\par
-Mahavirakarya, 40.\par
-Malfatti, 170.\par
-人元, 91.\par
-満洲のタタール人, 115.\par
-Man-o Jishun, 182.\par
-Marco Polo, 110, 113.\par
-Marcus Antonius, 112.\par
-Maruyama Ryōgen, 186.\par
-Ma-sha-i-hei, 107.\par
-数学者, 中国の, 26, 36, 51, 53, 71, 72, 74, 77, 92, 117, 127, 128, 135, 144, 158, 162.\par
-数学者, イギリスの, 149.\par
-数学者, ヨーロッパの, 117.\par
-数学者, 日本の, 3, 22, 70, 71, 77, 83, 129, 157, 159, 160, 175.\par
-数学, ヨーロッパの, 112—119, 127, 175, 178, 311.\par
-数学, Hui-hui の, 108.\par
-\quad „\qquad, インドの, 58.\par
-\quad „\qquad, 西洋の, 110, 163, 174, 191, 301, 326.\par
-Matsuda Seisoku, 181, 182.\par
-Matsunaga Ryōhitsu, 160, 166, 182, 183, 202, 204, 210, 223, 229—237, 291, 322.\par
-\emph{Matsunoya Hikki}, 325.\par
-Matsuoka Nōichi, 187.\par
-Matsuzawa Shingi, 190.\par
-\emph{Mawaribune Anjōroku}, 187.\par
-極大および極小, 163, 187, 191.\par
-Mayeda Kenjo, 181.\par
-Mayeno Ryōtaku, 184.\par
-度量衡, 26.\par
-力学, 126.\par
-Mei I-yen, 121.\par
-Mei Ku-ch'êng, 120, 121, 122, 141, 142, 143, 145, 149, 166.\par
-Mei Wen-ting, 106, 110, 121, 122, 136, 142, 143, 163, 183.\par
-\emph{Meigen Sampō}, 184.\par
-\emph{Mei-Shih T'sung-shu Chi-yao}, 122.\par
-\emph{meishiki}, 275.\par
-\emph{Meisui-ki}, \emph{Sampō}, 181.\par
-Men, 49.\par
-求一法, 66, 68, 125.\par
-漸化法, 167, 295.\par
-Michinori, Fujiwara, 179.\par
-中華帝国, 57, 77, 112, 140.\par
-Midorikawa Jūmei, 182.\par
-Mikami, Y., 89, 110, 162, 164, 165, 166, 167, 171, 220, 290, 329, 330.\par
-Minami Ryōhō, 190.\par
-Minamoto Keian, 182\par
-Ming An-t'u, 144, 145, 146, 150.\par
-Ming 王朝, 34, 101, 106, 107, 108—112, 113, 115, 116, 120, 123, 138.\par
-Ming Hsin, 145.\par
-\emph{Ming-Shih}（Ming 王朝の歴史記録）, 101, 103, 104, 107, 108, 114, 120\par
-Ming-Ti, 皇帝, 25, 56.\par
-Miyagi Seikō, 159, 182, 203.\par
-Miyagi の学派, 276.\par
-Miyake Kenryū, 182.\par
-Miyoshi Kiyoyasu, 179.\par
-Mogami Tokunai (Tsunenori), 186.\par
-Momokawa Chūbei, 180.\par
-\emph{Mong-hsia Pi-t'an}（Mong-hsia で記録された談話）, 61.\par
-モンゴル王朝, 89, 106 135.\par
-モンゴル人, 63, 78, 79, 80, 99, 100, 106, 110.\par
-モンゴルの軛, 53, 99, 107, 108, 111.\par
-Mori, 190.\par
-Mōri Kambei, 156, 157, 179, 206.\par
-Mōri Teisai, 181.\par
-\emph{Mōshi Seiden Ben}, 181.\par
-\emph{Mo-têng-chieh-ching Huan-t'u}（Mo-têng-chieh 経の天の図）, 58.\par
-Mu Ni-ko, 115.\par
-Mukai Genshō, 180.\par
-乗法, 11, 25, 28, 39, 40, 59, 86, 89, 118.\par
-乗法表, 86.\par
-根の複数性, 119, 129, 158, 162, 180, 264, 267.\par
-Murai Chūzen, 184, 185, 291, 292, 323.\par
-Murai Shōkō, 183, 184.\par
-Murakami, 182.\par
+Mach, Ernst, \mikaP{169}.\par
+魔円, \mikaP{111}, \mikaP{290}.\par
+魔方陣, \mikaP{3}, \mikaP{111}, \mikaP{187}, \mikaP{290}—\mikaP{293}.\par
+Ma-ha-ma, \mikaP{107}.\par
+Mahavirakarya, \mikaP{40}.\par
+Malfatti, \mikaP{170}.\par
+人元, \mikaP{91}.\par
+満洲のタタール人, \mikaP{115}.\par
+Man-o Jishun, \mikaP{182}.\par
+Marco Polo, \mikaP{110}, \mikaP{113}.\par
+Marcus Antonius, \mikaP{112}.\par
+Maruyama Ryōgen, \mikaP{186}.\par
+Ma-sha-i-hei, \mikaP{107}.\par
+数学者, 中国の, \mikaP{26}, \mikaP{36}, \mikaP{51}, \mikaP{53}, \mikaP{71}, \mikaP{72}, \mikaP{74}, \mikaP{77}, \mikaP{92}, \mikaP{117}, \mikaP{127}, \mikaP{128}, \mikaP{135}, \mikaP{144}, \mikaP{158}, \mikaP{162}.\par
+数学者, イギリスの, \mikaP{149}.\par
+数学者, ヨーロッパの, \mikaP{117}.\par
+数学者, 日本の, \mikaP{3}, \mikaP{22}, \mikaP{70}, \mikaP{71}, \mikaP{77}, \mikaP{83}, \mikaP{129}, \mikaP{157}, \mikaP{159}, \mikaP{160}, \mikaP{175}.\par
+数学, ヨーロッパの, \mikaP{112}—\mikaP{119}, \mikaP{127}, \mikaP{175}, \mikaP{178}, \mikaP{311}.\par
+数学, Hui-hui の, \mikaP{108}.\par
+\quad „\qquad, インドの, \mikaP{58}.\par
+\quad „\qquad, 西洋の, \mikaP{110}, \mikaP{163}, \mikaP{174}, \mikaP{191}, \mikaP{301}, \mikaP{326}.\par
+Matsuda Seisoku, \mikaP{181}, \mikaP{182}.\par
+Matsunaga Ryōhitsu, \mikaP{160}, \mikaP{166}, \mikaP{182}, \mikaP{183}, \mikaP{202}, \mikaP{204}, \mikaP{210}, \mikaP{223}, \mikaP{229}—\mikaP{237}, \mikaP{291}, \mikaP{322}.\par
+\emph{Matsunoya Hikki}, \mikaP{325}.\par
+Matsuoka Nōichi, \mikaP{187}.\par
+Matsuzawa Shingi, \mikaP{190}.\par
+\emph{Mawaribune Anjōroku}, \mikaP{187}.\par
+極大および極小, \mikaP{163}, \mikaP{187}, \mikaP{191}.\par
+Mayeda Kenjo, \mikaP{181}.\par
+Mayeno Ryōtaku, \mikaP{184}.\par
+度量衡, \mikaP{26}.\par
+力学, \mikaP{126}.\par
+Mei I-yen, \mikaP{121}.\par
+Mei Ku-ch'êng, \mikaP{120}, \mikaP{121}, \mikaP{122}, \mikaP{141}, \mikaP{142}, \mikaP{143}, \mikaP{145}, \mikaP{149}, \mikaP{166}.\par
+Mei Wen-ting, \mikaP{106}, \mikaP{110}, \mikaP{121}, \mikaP{122}, \mikaP{136}, \mikaP{142}, \mikaP{143}, \mikaP{163}, \mikaP{183}.\par
+\emph{Meigen Sampō}, \mikaP{184}.\par
+\emph{Mei-Shih T'sung-shu Chi-yao}, \mikaP{122}.\par
+\emph{meishiki}, \mikaP{275}.\par
+\emph{Meisui-ki}, \emph{Sampō}, \mikaP{181}.\par
+Men, \mikaP{49}.\par
+求一法, \mikaP{66}, \mikaP{68}, \mikaP{125}.\par
+漸化法, \mikaP{167}, \mikaP{295}.\par
+Michinori, Fujiwara, \mikaP{179}.\par
+中華帝国, \mikaP{57}, \mikaP{77}, \mikaP{112}, \mikaP{140}.\par
+Midorikawa Jūmei, \mikaP{182}.\par
+Mikami, Y., \mikaP{89}, \mikaP{110}, \mikaP{162}, \mikaP{164}, \mikaP{165}, \mikaP{166}, \mikaP{167}, \mikaP{171}, \mikaP{220}, \mikaP{290}, \mikaP{329}, \mikaP{330}.\par
+Minami Ryōhō, \mikaP{190}.\par
+Minamoto Keian, \mikaP{182}\par
+Ming An-t'u, \mikaP{144}, \mikaP{145}, \mikaP{146}, \mikaP{150}.\par
+Ming 王朝, \mikaP{34}, \mikaP{101}, \mikaP{106}, \mikaP{107}, \mikaP{108}—\mikaP{112}, \mikaP{113}, \mikaP{115}, \mikaP{116}, \mikaP{120}, \mikaP{123}, \mikaP{138}.\par
+Ming Hsin, \mikaP{145}.\par
+\emph{Ming-Shih}（Ming 王朝の歴史記録）, \mikaP{101}, \mikaP{103}, \mikaP{104}, \mikaP{107}, \mikaP{108}, \mikaP{114}, \mikaP{120}\par
+Ming-Ti, 皇帝, \mikaP{25}, \mikaP{56}.\par
+Miyagi Seikō, \mikaP{159}, \mikaP{182}, \mikaP{203}.\par
+Miyagi の学派, \mikaP{276}.\par
+Miyake Kenryū, \mikaP{182}.\par
+Miyoshi Kiyoyasu, \mikaP{179}.\par
+Mogami Tokunai (Tsunenori), \mikaP{186}.\par
+Momokawa Chūbei, \mikaP{180}.\par
+\emph{Mong-hsia Pi-t'an}（Mong-hsia で記録された談話）, \mikaP{61}.\par
+モンゴル王朝, \mikaP{89}, \mikaP{106} \mikaP{135}.\par
+モンゴル人, \mikaP{63}, \mikaP{78}, \mikaP{79}, \mikaP{80}, \mikaP{99}, \mikaP{100}, \mikaP{106}, \mikaP{110}.\par
+モンゴルの軛, \mikaP{53}, \mikaP{99}, \mikaP{107}, \mikaP{108}, \mikaP{111}.\par
+Mori, \mikaP{190}.\par
+Mōri Kambei, \mikaP{156}, \mikaP{157}, \mikaP{179}, \mikaP{206}.\par
+Mōri Teisai, \mikaP{181}.\par
+\emph{Mōshi Seiden Ben}, \mikaP{181}.\par
+\emph{Mo-têng-chieh-ching Huan-t'u}（Mo-têng-chieh 経の天の図）, \mikaP{58}.\par
+Mu Ni-ko, \mikaP{115}.\par
+Mukai Genshō, \mikaP{180}.\par
+乗法, \mikaP{11}, \mikaP{25}, \mikaP{28}, \mikaP{39}, \mikaP{40}, \mikaP{59}, \mikaP{86}, \mikaP{89}, \mikaP{118}.\par
+乗法表, \mikaP{86}.\par
+根の複数性, \mikaP{119}, \mikaP{129}, \mikaP{158}, \mikaP{162}, \mikaP{180}, \mikaP{264}, \mikaP{267}.\par
+Murai Chūzen, \mikaP{184}, \mikaP{185}, \mikaP{291}, \mikaP{292}, \mikaP{323}.\par
+Murai Shōkō, \mikaP{183}, \mikaP{184}.\par
+Murakami, \mikaP{182}.\par
 
 \scanpage{0354}{印刷頁340（左上）}
-Muramatsu Mosei, 49, 180, 181, 200, 203.\par
-Murase Yoshimasu, 181.\par
-Murata Kōkō, 188. 189, 190.\par
-Murata Yeisei, 181.\par
-Murayama Hōshin, 190, 308.\par
-\emph{mushō}（根なし）, 129, 265.\par
-万年暦, 100.\par
+Muramatsu Mosei, \mikaP{49}, \mikaP{180}, \mikaP{181}, \mikaP{200}, \mikaP{203}.\par
+Murase Yoshimasu, \mikaP{181}.\par
+Murata Kōkō, \mikaP{188}. \mikaP{189}, \mikaP{190}.\par
+Murata Yeisei, \mikaP{181}.\par
+Murayama Hōshin, \mikaP{190}, \mikaP{308}.\par
+\emph{mushō}（根なし）, \mikaP{129}, \mikaP{265}.\par
+万年暦, \mikaP{100}.\par
 \medskip
-Nagano Seiyō, 184.\par
-Nagasawa, K, 304.\par
-\emph{Naiden}, 189.\par
-Naitō Masaki 侯, 160, 183.\par
-Nakai, 268.\par
-Nakamura Seiyei, 182.\par
-\quad „\quad Shunkyō, 190.\par
-\quad „\quad Yoshikata, 191, 325, 326.\par
-Nakamura Yozayemon, 180.\par
-Nakane Genjun, 166, 183, 323.\par
-Nakane Genkei, 163, 180, 181, 182, 183, 323.\par
-Nakanishi Joken, 184\par
-\quad „\quad Seikō, 181.\par
-\quad „\quad Seiri, 181.\par
-Nakao Saisei, 183.\par
-Nakasone Sōhō, 190, 294, 302.\par
-Nakata, 168.\par
-Nakata Ishin, 190.\par
-\emph{Nan Chai-Shu}（南方の Chai 王朝の記録）, 51.\par
-Nan Huai-jên（Ferdinand Verbiest）, 116.\par
-Nan-kung Shuo, 60.\par
-\emph{Nan-Shih}（南方諸王朝の記録）, 51.\par
-Napier の計算棒または算籌, 114, 122, 174, 183, 184\par
-負数, 18, 20, 21, 27, 74, 82 83, 88, 89.\par
-負の根, 119, 129, 162, 186, 265, 267.\par
-ネストリウス派, 113.\par
-Newton, Isaac 卿, 149, 158, 167, 171.\par
-Ninchō, 187.\par
-九章, 2, 12, 13, 14, 20, 23, 25, 26, 29, 31, 32, 34, 35, 36, 37, 39, 47, 52, 53, 57, 65, 84, 86, 123, 125, 151, 284.\par
-Nishikawa Joken, 182, 183.\par
-\quad „\quad Richu. 182.\par
-Nishimura Yenri, 168, 184.\par
-Nozawa Teichō, 180, 181, 200, 203\par
-数字, 73.\par
+Nagano Seiyō, \mikaP{184}.\par
+Nagasawa, K, \mikaP{304}.\par
+\emph{Naiden}, \mikaP{189}.\par
+Naitō Masaki 侯, \mikaP{160}, \mikaP{183}.\par
+Nakai, \mikaP{268}.\par
+Nakamura Seiyei, \mikaP{182}.\par
+\quad „\quad Shunkyō, \mikaP{190}.\par
+\quad „\quad Yoshikata, \mikaP{191}, \mikaP{325}, \mikaP{326}.\par
+Nakamura Yozayemon, \mikaP{180}.\par
+Nakane Genjun, \mikaP{166}, \mikaP{183}, \mikaP{323}.\par
+Nakane Genkei, \mikaP{163}, \mikaP{180}, \mikaP{181}, \mikaP{182}, \mikaP{183}, \mikaP{323}.\par
+Nakanishi Joken, \mikaP{184}\par
+\quad „\quad Seikō, \mikaP{181}.\par
+\quad „\quad Seiri, \mikaP{181}.\par
+Nakao Saisei, \mikaP{183}.\par
+Nakasone Sōhō, \mikaP{190}, \mikaP{294}, \mikaP{302}.\par
+Nakata, \mikaP{168}.\par
+Nakata Ishin, \mikaP{190}.\par
+\emph{Nan Chai-Shu}（南方の Chai 王朝の記録）, \mikaP{51}.\par
+Nan Huai-jên（Ferdinand Verbiest）, \mikaP{116}.\par
+Nan-kung Shuo, \mikaP{60}.\par
+\emph{Nan-Shih}（南方諸王朝の記録）, \mikaP{51}.\par
+Napier の計算棒または算籌, \mikaP{114}, \mikaP{122}, \mikaP{174}, \mikaP{183}, \mikaP{184}\par
+負数, \mikaP{18}, \mikaP{20}, \mikaP{21}, \mikaP{27}, \mikaP{74}, \mikaP{82} \mikaP{83}, \mikaP{88}, \mikaP{89}.\par
+負の根, \mikaP{119}, \mikaP{129}, \mikaP{162}, \mikaP{186}, \mikaP{265}, \mikaP{267}.\par
+ネストリウス派, \mikaP{113}.\par
+Newton, Isaac 卿, \mikaP{149}, \mikaP{158}, \mikaP{167}, \mikaP{171}.\par
+Ninchō, \mikaP{187}.\par
+九章, \mikaP{2}, \mikaP{12}, \mikaP{13}, \mikaP{14}, \mikaP{20}, \mikaP{23}, \mikaP{25}, \mikaP{26}, \mikaP{29}, \mikaP{31}, \mikaP{32}, \mikaP{34}, \mikaP{35}, \mikaP{36}, \mikaP{37}, \mikaP{39}, \mikaP{47}, \mikaP{52}, \mikaP{53}, \mikaP{57}, \mikaP{65}, \mikaP{84}, \mikaP{86}, \mikaP{123}, \mikaP{125}, \mikaP{151}, \mikaP{284}.\par
+Nishikawa Joken, \mikaP{182}, \mikaP{183}.\par
+\quad „\quad Richu. \mikaP{182}.\par
+Nishimura Yenri, \mikaP{168}, \mikaP{184}.\par
+Nozawa Teichō, \mikaP{180}, \mikaP{181}, \mikaP{200}, \mikaP{203}\par
+数字, \mikaP{73}.\par
 \medskip
-Ōba Keimei, 210.\par
-西洋の科学, 77, 116, 125, 140, 163, 171, 174, 189, 190, 311.\par
-西洋の三角法, 174, 183.\par
-八分儀, 190.\par
-Ogawa Aidō, 184.\par
-Ōhara Rimei, 187, 188.\par
-Okada Chuki, 190.\par
-Okamoto Norifumi, 311, 325, 327.\par
-\emph{Okinagusa}, 325.\par
-Okuda Yūyeki, 181, 182, 203.\par
-Okumura Hōgu, 183.\par
-\quad „\quad Zōchi, 189.\par
-\emph{Okutanto Yōhō Ryaku-Zusetsu}, 190.\par
-Ōmura Isshu, 189, 190, 191, 294, 296, 300, 311, 312.\par
-\emph{Onchi Sansō}, 188.\par
-Ono Tomogorō, 190.\par
-Ono Yeijū, 302.\par
-演母（\emph{yen-mu}）, 67.\par
-演数（\emph{yen-su}）, 65, 66 67.\par
-原数（\emph{yuen-su}）, 65, 66.\par
-Ōtaka Yūshō, 139, 165, 182, 201, 204, 207, 210, 223.\par
-\emph{Ōten Reki}, 186.\par
-種類の異なる卵形線, 175.\par
-Oyamada Yosei, 325.\par
-\emph{ōyen}, 303.\par
-Ozawa Seiyō, 324.\par
+Ōba Keimei, \mikaP{210}.\par
+西洋の科学, \mikaP{77}, \mikaP{116}, \mikaP{125}, \mikaP{140}, \mikaP{163}, \mikaP{171}, \mikaP{174}, \mikaP{189}, \mikaP{190}, \mikaP{311}.\par
+西洋の三角法, \mikaP{174}, \mikaP{183}.\par
+八分儀, \mikaP{190}.\par
+Ogawa Aidō, \mikaP{184}.\par
+Ōhara Rimei, \mikaP{187}, \mikaP{188}.\par
+Okada Chuki, \mikaP{190}.\par
+Okamoto Norifumi, \mikaP{311}, \mikaP{325}, \mikaP{327}.\par
+\emph{Okinagusa}, \mikaP{325}.\par
+Okuda Yūyeki, \mikaP{181}, \mikaP{182}, \mikaP{203}.\par
+Okumura Hōgu, \mikaP{183}.\par
+\quad „\quad Zōchi, \mikaP{189}.\par
+\emph{Okutanto Yōhō Ryaku-Zusetsu}, \mikaP{190}.\par
+Ōmura Isshu, \mikaP{189}, \mikaP{190}, \mikaP{191}, \mikaP{294}, \mikaP{296}, \mikaP{300}, \mikaP{311}, \mikaP{312}.\par
+\emph{Onchi Sansō}, \mikaP{188}.\par
+Ono Tomogorō, \mikaP{190}.\par
+Ono Yeijū, \mikaP{302}.\par
+演母（\emph{yen-mu}）, \mikaP{67}.\par
+演数（\emph{yen-su}）, \mikaP{65}, \mikaP{66} \mikaP{67}.\par
+原数（\emph{yuen-su}）, \mikaP{65}, \mikaP{66}.\par
+Ōtaka Yūshō, \mikaP{139}, \mikaP{165}, \mikaP{182}, \mikaP{201}, \mikaP{204}, \mikaP{207}, \mikaP{210}, \mikaP{223}.\par
+\emph{Ōten Reki}, \mikaP{186}.\par
+種類の異なる卵形線, \mikaP{175}.\par
+Oyamada Yosei, \mikaP{325}.\par
+\emph{ōyen}, \mikaP{303}.\par
+Ozawa Seiyō, \mikaP{324}.\par
 \medskip
-$\pi$, 46--53, 135--142, 144, 165, 200--203, 213--217.\par
-$\pi = 3$ または $\pi$ の古い値, 8, 11, 27, 46, 47, 57, 70, 72, 80, 135, 136, 137.\par
-$\pi = 3\cdot 16$, 137, 200.\par
-$\pi = 3\cdot 14$ など, 49, 135, 137. 200.\par
-$\pi = 3\;1555\ldots$, 47.\par
-$\pi = 3\cdot 15025$, 138.\par
-$\pi = 3\cdot 126$, 138.\par
-$\pi = 3\cdot 115$, 138.\par
-$\pi = \frac{157}{50}$, 49.\par
-$\pi = \frac{22}{7}$, 50, 70, 135, 136, 200, 201, 202.\par
-$\pi = \frac{355}{113}$, 50, 135, 136, 201, 202, 210.\par
-$\pi = \sqrt{10}$, 47, 70, 136, 137, 200, 201.\par
-$\pi$ の 9 桁, 140.\par
-$\pi$ の 19 桁, 140.\par
-$\pi$ の 25 桁および 26 桁, 141, 201, 202, 203.\par
-$\pi$ の 41 桁, 165, 183, 202.\par
-$\pi$ の 50 桁, 166, 183, 202, 213.\par
-$\pi$ の 100 桁, 141, 142.\par
-$\pi$ の精密値, 50, 52, 53, 70, 135\par
-$\pi$ の分数値, 201, 202, 223.\par
-$\pi$ の粗略値, 50, 52, 135.\par
-\emph{Pai-fu-t'ang 数学叢書}, 125, 132, 141, 146.\par
-\emph{pa-kua}, 3.\par
-Pan Ku, 9, 27.\par
-\emph{Pan-chu Chi}, 111.\par
-放物線, 177.\par
-Pei Lin, 107.\par
-百分率または比例配分, 11, 39, 40, 89. 117.\par
-ペルシア人, 98.\par
-P'i Yen-tsung, 46, 49.\par
-穿たれた円柱, 172.\par
-\emph{p'ing}, 103, 104, 106.\par
-\emph{p'ing-ch'a}, 105, 106.\par
-\emph{Pi-shu Su-hsiao}, 80.\par
-尖円, 175, 285.\par
-Polo, Marco, 112, 113.\par
-多角形論, 183, 184, 186, 283.\par
-ローマ教皇, 113.\par
+$\pi$, \mikaP{46}--\mikaP{53}, \mikaP{135}--\mikaP{142}, \mikaP{144}, \mikaP{165}, \mikaP{200}--\mikaP{203}, \mikaP{213}--\mikaP{217}.\par
+$\pi = 3$ または $\pi$ の古い値, \mikaP{8}, \mikaP{11}, \mikaP{27}, \mikaP{46}, \mikaP{47}, \mikaP{57}, \mikaP{70}, \mikaP{72}, \mikaP{80}, \mikaP{135}, \mikaP{136}, \mikaP{137}.\par
+$\pi = 3\cdot 16$, \mikaP{137}, \mikaP{200}.\par
+$\pi = 3\cdot 14$ など, \mikaP{49}, \mikaP{135}, \mikaP{137}. \mikaP{200}.\par
+$\pi = 3\;1555\ldots$, \mikaP{47}.\par
+$\pi = 3\cdot 15025$, \mikaP{138}.\par
+$\pi = 3\cdot 126$, \mikaP{138}.\par
+$\pi = 3\cdot 115$, \mikaP{138}.\par
+$\pi = \frac{157}{50}$, \mikaP{49}.\par
+$\pi = \frac{22}{7}$, \mikaP{50}, \mikaP{70}, \mikaP{135}, \mikaP{136}, \mikaP{200}, \mikaP{201}, \mikaP{202}.\par
+$\pi = \frac{355}{113}$, \mikaP{50}, \mikaP{135}, \mikaP{136}, \mikaP{201}, \mikaP{202}, \mikaP{210}.\par
+$\pi = \sqrt{10}$, \mikaP{47}, \mikaP{70}, \mikaP{136}, \mikaP{137}, \mikaP{200}, \mikaP{201}.\par
+$\pi$ の 9 桁, \mikaP{140}.\par
+$\pi$ の 19 桁, \mikaP{140}.\par
+$\pi$ の 25 桁および 26 桁, \mikaP{141}, \mikaP{201}, \mikaP{202}, \mikaP{203}.\par
+$\pi$ の 41 桁, \mikaP{165}, \mikaP{183}, \mikaP{202}.\par
+$\pi$ の 50 桁, \mikaP{166}, \mikaP{183}, \mikaP{202}, \mikaP{213}.\par
+$\pi$ の 100 桁, \mikaP{141}, \mikaP{142}.\par
+$\pi$ の精密値, \mikaP{50}, \mikaP{52}, \mikaP{53}, \mikaP{70}, \mikaP{135}\par
+$\pi$ の分数値, \mikaP{201}, \mikaP{202}, \mikaP{223}.\par
+$\pi$ の粗略値, \mikaP{50}, \mikaP{52}, \mikaP{135}.\par
+\emph{Pai-fu-t'ang 数学叢書}, \mikaP{125}, \mikaP{132}, \mikaP{141}, \mikaP{146}.\par
+\emph{pa-kua}, \mikaP{3}.\par
+Pan Ku, \mikaP{9}, \mikaP{27}.\par
+\emph{Pan-chu Chi}, \mikaP{111}.\par
+放物線, \mikaP{177}.\par
+Pei Lin, \mikaP{107}.\par
+百分率または比例配分, \mikaP{11}, \mikaP{39}, \mikaP{40}, \mikaP{89}. \mikaP{117}.\par
+ペルシア人, \mikaP{98}.\par
+P'i Yen-tsung, \mikaP{46}, \mikaP{49}.\par
+穿たれた円柱, \mikaP{172}.\par
+\emph{p'ing}, \mikaP{103}, \mikaP{104}, \mikaP{106}.\par
+\emph{p'ing-ch'a}, \mikaP{105}, \mikaP{106}.\par
+\emph{Pi-shu Su-hsiao}, \mikaP{80}.\par
+尖円, \mikaP{175}, \mikaP{285}.\par
+Polo, Marco, \mikaP{112}, \mikaP{113}.\par
+多角形論, \mikaP{183}, \mikaP{184}, \mikaP{186}, \mikaP{283}.\par
+ローマ教皇, \mikaP{113}.\par
 
 \scanpage{0355}{印刷頁 341}
-ポルトガル人, 113, 180.\par
-正数, 18, 20, 21, 27, 74, 82, 88.\par
-『四元玉鑑』, 89, 90, 91, 94, 97, 103, 109, 124.\par
-角柱, 15.\par
-百鶏の問題, 43, 125.\par
-数列, 62, 85, 103, 117, 122, 126, 151, 269.\par
-等差数列, 18, 40, 41, 72, 84, 113.\par
-等比数列. 18, 42, 73, 113.\par
-投影, 102, 254.\par
-比例, 11, 12, 24, 35, 41, 85, 86, 113, 117, 154, 155.\par
-複比例, 41, 86.\par
-Ptolemy, 101.\par
-角錐, 15, 42, 55.\par
-Pythagoras, 7.\par
-Pythagoras 定理または Pythagoras の定理, 7, 21, 95, 139.\par
+ポルトガル人, \mikaP{113}, \mikaP{180}.\par
+正数, \mikaP{18}, \mikaP{20}, \mikaP{21}, \mikaP{27}, \mikaP{74}, \mikaP{82}, \mikaP{88}.\par
+『四元玉鑑』, \mikaP{89}, \mikaP{90}, \mikaP{91}, \mikaP{94}, \mikaP{97}, \mikaP{103}, \mikaP{109}, \mikaP{124}.\par
+角柱, \mikaP{15}.\par
+百鶏の問題, \mikaP{43}, \mikaP{125}.\par
+数列, \mikaP{62}, \mikaP{85}, \mikaP{103}, \mikaP{117}, \mikaP{122}, \mikaP{126}, \mikaP{151}, \mikaP{269}.\par
+等差数列, \mikaP{18}, \mikaP{40}, \mikaP{41}, \mikaP{72}, \mikaP{84}, \mikaP{113}.\par
+等比数列. \mikaP{18}, \mikaP{42}, \mikaP{73}, \mikaP{113}.\par
+投影, \mikaP{102}, \mikaP{254}.\par
+比例, \mikaP{11}, \mikaP{12}, \mikaP{24}, \mikaP{35}, \mikaP{41}, \mikaP{85}, \mikaP{86}, \mikaP{113}, \mikaP{117}, \mikaP{154}, \mikaP{155}.\par
+複比例, \mikaP{41}, \mikaP{86}.\par
+Ptolemy, \mikaP{101}.\par
+角錐, \mikaP{15}, \mikaP{42}, \mikaP{55}.\par
+Pythagoras, \mikaP{7}.\par
+Pythagoras 定理または Pythagoras の定理, \mikaP{7}, \mikaP{21}, \mikaP{95}, \mikaP{139}.\par
 \medskip
-四角形または四辺形, 38, 71, 85.\par
+四角形または四辺形, \mikaP{38}, \mikaP{71}, \mikaP{85}.\par
 \medskip
-\emph{rakusho}（魔方陣）, 3.\par
-Ran-yen, 185.\par
-補正法, 201, 204, 207, 210, 266, 267.\par
-漸化法, 167, 295.\par
-帰数（\emph{kuei-su}）, 66, 67.\par
-還用数（\emph{fan-yung}）, 67.\par
-Regis, Johannes Bapt., 143.\par
-\emph{Reikan Sampō}, 191, 304.\par
-\emph{reiyaku jutsu}, 223.\par
-\emph{Rekigaku Hōsūgen}, 184.\par
-\emph{Reki in Kunten}, 190.\par
-\quad „ \emph{Zuron}, 190.\par
-\emph{Rekishō Shinsho}, 186.\par
-\emph{renjutsu}, 243.\par
-\emph{Renjutsu Henkan}, 185, 238--243, 245.\par
-置換方程式（\emph{kan-shiki}）, 195.\par
-Ricci, Matteo, 113, 114, 116.\par
-直角三角形または直角をもつ三角形, 5, 7, 21, 24, 40, 54, 92, 109.\par
-直角三角形の整数解, 122, 227--231.\par
-Rinsuiken, 183.\par
-\emph{Rippō Eijiku}, 186, 260, 263, 264.\par
-\emph{Rippō Sanka-jutsu Kigen}, 263.\par
-\emph{Risoku Zensho}, \emph{Sampō}, 190.\par
-\emph{Ritoku Sampō}, 185.\par
-\emph{Ritsugen Hakki}, 181.\par
-\emph{Ritsuyen Ritsu}, 183, 205.\par
-\emph{Rokukei-Hyō}, \emph{Sampō}, 188.\par
-\emph{Rokushin-Hyō}, 188.\par
-\emph{Rokuyaku Sampō}, 188.\par
-ローマ, 112.\par
-開方, 13, 14, 24, 78, 82, 94, 113, 122.\par
-ルーレット, 175, 188.\par
-Ruggiero, M., 113.\par
-\emph{Ruijō Ruiyaku Shinjutsu}, 237.\par
-\emph{Ruiyaku-jutsu Shūi}, 183\par
-Rus, Jacomo, 114.\par
-\emph{Ryōchi Hikkei}, 190.\par
-\quad „ \emph{Kodo Sampō}, 189.\par
-\emph{Ryōchi Sampō}, 190.\par
-\quad „ \emph{Sanryaku}, 191.\par
-\quad „ \emph{Shinan}, 183.\par
-\emph{Ryōchi Shinsho}, 189.\par
-\quad „ \emph{Shōkai}, \emph{Sampō}, 190.\par
-\emph{Ryōchi Tebikigusa}, 190.\par
-\quad „ \emph{Yenki Hōsei}, 190.\par
-\emph{Ryōchi Yōgaku Shinan}, 190.\par
-\emph{Ryōchi-yō Kiku-jutsu}, 190.\par
-\emph{Ryōkoku Taizen Jinkōki Furoku}, 190.\par
-Saijō Ryū, 169, 185.\par
-\emph{Saitei Sampō}, 186.\par
-Saitō, 325.\par
-\quad „ Gichō, 167, 173, 184, 189, 190, 295, 302.\par
-Saitō Gigi, 174, 176, 188, 189, 302, 307, 308, 315, 322.\par
-Saitō Kirin, 185.\par
-Saji Ippei, 181.\par
-Sakabe Kōhan, 167, 184, 186, 187, 188, 213, 214, 248, 253, 260--268.\par
-Sakiamni（仏陀）, 58.\par
-Sakuma San, 190.\par
-\emph{Sampō Benran}, 188.\par
-\quad „ \emph{Chōhō-ki}, 181.\par
-\quad „ \emph{Chokkai}, 180.\par
-\quad „ \emph{Chokujutsu Seikai}, 189.\par
-\emph{Sampō Dōshimon}, 184, 186, 291. 323.\par
-\emph{Sampō Fusaku-shū}, 181.\par
-\emph{Sampō Gakkai}, 184.\par
-\quad „ \emph{Hakki}, 181.\par
-\emph{Sampō Hatsuin}, 187.\par
-\quad „ \emph{Hōyen-kan}, 190, 294, 304--307.\par
-\emph{Sampō Jojutsu}, 189.\par
-\quad „ \emph{Kai-un}, 190.\par
-\quad „ \emph{Kakujo}, 186.\par
-\quad „ \emph{Kigen}, 187.\par
-\quad „ \emph{Kishō}, 188.\par
-\quad „ \emph{Kokon Tsūran}, 186.\par
-\emph{Sampō Koren}, 189, 308, 315, 316, 319, 322.\par
-\emph{Sampō Kōtoku-roku}, 184.\par
-\emph{Sampō Meibi Kai}, 181.\par
-\emph{Sampō Meigi-shū}, 183.\par
-\quad „ \emph{Meikai}, 181.\par
-\quad „ \emph{Nyūmon}, 181.\par
-\quad „ \emph{Okama Dango}, 188.\par
-\emph{Sampō Sanjō}, 186.\par
-\quad „ \emph{Semmon-shō}, 189, 292.\par
-\emph{Sampō Shikanki}, 180.\par
-\quad „ \emph{Shinansha}, 181.\par
-\quad „ \emph{Shinryō}, 184.\par
+\emph{rakusho}（魔方陣）, \mikaP{3}.\par
+Ran-yen, \mikaP{185}.\par
+補正法, \mikaP{201}, \mikaP{204}, \mikaP{207}, \mikaP{210}, \mikaP{266}, \mikaP{267}.\par
+漸化法, \mikaP{167}, \mikaP{295}.\par
+帰数（\emph{kuei-su}）, \mikaP{66}, \mikaP{67}.\par
+還用数（\emph{fan-yung}）, \mikaP{67}.\par
+Regis, Johannes Bapt., \mikaP{143}.\par
+\emph{Reikan Sampō}, \mikaP{191}, \mikaP{304}.\par
+\emph{reiyaku jutsu}, \mikaP{223}.\par
+\emph{Rekigaku Hōsūgen}, \mikaP{184}.\par
+\emph{Reki in Kunten}, \mikaP{190}.\par
+\quad „ \emph{Zuron}, \mikaP{190}.\par
+\emph{Rekishō Shinsho}, \mikaP{186}.\par
+\emph{renjutsu}, \mikaP{243}.\par
+\emph{Renjutsu Henkan}, \mikaP{185}, \mikaP{238}--\mikaP{243}, \mikaP{245}.\par
+置換方程式（\emph{kan-shiki}）, \mikaP{195}.\par
+Ricci, Matteo, \mikaP{113}, \mikaP{114}, \mikaP{116}.\par
+直角三角形または直角をもつ三角形, \mikaP{5}, \mikaP{7}, \mikaP{21}, \mikaP{24}, \mikaP{40}, \mikaP{54}, \mikaP{92}, \mikaP{109}.\par
+直角三角形の整数解, \mikaP{122}, \mikaP{227}--\mikaP{231}.\par
+Rinsuiken, \mikaP{183}.\par
+\emph{Rippō Eijiku}, \mikaP{186}, \mikaP{260}, \mikaP{263}, \mikaP{264}.\par
+\emph{Rippō Sanka-jutsu Kigen}, \mikaP{263}.\par
+\emph{Risoku Zensho}, \emph{Sampō}, \mikaP{190}.\par
+\emph{Ritoku Sampō}, \mikaP{185}.\par
+\emph{Ritsugen Hakki}, \mikaP{181}.\par
+\emph{Ritsuyen Ritsu}, \mikaP{183}, \mikaP{205}.\par
+\emph{Rokukei-Hyō}, \emph{Sampō}, \mikaP{188}.\par
+\emph{Rokushin-Hyō}, \mikaP{188}.\par
+\emph{Rokuyaku Sampō}, \mikaP{188}.\par
+ローマ, \mikaP{112}.\par
+開方, \mikaP{13}, \mikaP{14}, \mikaP{24}, \mikaP{78}, \mikaP{82}, \mikaP{94}, \mikaP{113}, \mikaP{122}.\par
+ルーレット, \mikaP{175}, \mikaP{188}.\par
+Ruggiero, M., \mikaP{113}.\par
+\emph{Ruijō Ruiyaku Shinjutsu}, \mikaP{237}.\par
+\emph{Ruiyaku-jutsu Shūi}, \mikaP{183}\par
+Rus, Jacomo, \mikaP{114}.\par
+\emph{Ryōchi Hikkei}, \mikaP{190}.\par
+\quad „ \emph{Kodo Sampō}, \mikaP{189}.\par
+\emph{Ryōchi Sampō}, \mikaP{190}.\par
+\quad „ \emph{Sanryaku}, \mikaP{191}.\par
+\quad „ \emph{Shinan}, \mikaP{183}.\par
+\emph{Ryōchi Shinsho}, \mikaP{189}.\par
+\quad „ \emph{Shōkai}, \emph{Sampō}, \mikaP{190}.\par
+\emph{Ryōchi Tebikigusa}, \mikaP{190}.\par
+\quad „ \emph{Yenki Hōsei}, \mikaP{190}.\par
+\emph{Ryōchi Yōgaku Shinan}, \mikaP{190}.\par
+\emph{Ryōchi-yō Kiku-jutsu}, \mikaP{190}.\par
+\emph{Ryōkoku Taizen Jinkōki Furoku}, \mikaP{190}.\par
+Saijō Ryū, \mikaP{169}, \mikaP{185}.\par
+\emph{Saitei Sampō}, \mikaP{186}.\par
+Saitō, \mikaP{325}.\par
+\quad „ Gichō, \mikaP{167}, \mikaP{173}, \mikaP{184}, \mikaP{189}, \mikaP{190}, \mikaP{295}, \mikaP{302}.\par
+Saitō Gigi, \mikaP{174}, \mikaP{176}, \mikaP{188}, \mikaP{189}, \mikaP{302}, \mikaP{307}, \mikaP{308}, \mikaP{315}, \mikaP{322}.\par
+Saitō Kirin, \mikaP{185}.\par
+Saji Ippei, \mikaP{181}.\par
+Sakabe Kōhan, \mikaP{167}, \mikaP{184}, \mikaP{186}, \mikaP{187}, \mikaP{188}, \mikaP{213}, \mikaP{214}, \mikaP{248}, \mikaP{253}, \mikaP{260}--\mikaP{268}.\par
+Sakiamni（仏陀）, \mikaP{58}.\par
+Sakuma San, \mikaP{190}.\par
+\emph{Sampō Benran}, \mikaP{188}.\par
+\quad „ \emph{Chōhō-ki}, \mikaP{181}.\par
+\quad „ \emph{Chokkai}, \mikaP{180}.\par
+\quad „ \emph{Chokujutsu Seikai}, \mikaP{189}.\par
+\emph{Sampō Dōshimon}, \mikaP{184}, \mikaP{186}, \mikaP{291}. \mikaP{323}.\par
+\emph{Sampō Fusaku-shū}, \mikaP{181}.\par
+\emph{Sampō Gakkai}, \mikaP{184}.\par
+\quad „ \emph{Hakki}, \mikaP{181}.\par
+\emph{Sampō Hatsuin}, \mikaP{187}.\par
+\quad „ \emph{Hōyen-kan}, \mikaP{190}, \mikaP{294}, \mikaP{304}--\mikaP{307}.\par
+\emph{Sampō Jojutsu}, \mikaP{189}.\par
+\quad „ \emph{Kai-un}, \mikaP{190}.\par
+\quad „ \emph{Kakujo}, \mikaP{186}.\par
+\quad „ \emph{Kigen}, \mikaP{187}.\par
+\quad „ \emph{Kishō}, \mikaP{188}.\par
+\quad „ \emph{Kokon Tsūran}, \mikaP{186}.\par
+\emph{Sampō Koren}, \mikaP{189}, \mikaP{308}, \mikaP{315}, \mikaP{316}, \mikaP{319}, \mikaP{322}.\par
+\emph{Sampō Kōtoku-roku}, \mikaP{184}.\par
+\emph{Sampō Meibi Kai}, \mikaP{181}.\par
+\emph{Sampō Meigi-shū}, \mikaP{183}.\par
+\quad „ \emph{Meikai}, \mikaP{181}.\par
+\quad „ \emph{Nyūmon}, \mikaP{181}.\par
+\quad „ \emph{Okama Dango}, \mikaP{188}.\par
+\emph{Sampō Sanjō}, \mikaP{186}.\par
+\quad „ \emph{Semmon-shō}, \mikaP{189}, \mikaP{292}.\par
+\emph{Sampō Shikanki}, \mikaP{180}.\par
+\quad „ \emph{Shinansha}, \mikaP{181}.\par
+\quad „ \emph{Shinryō}, \mikaP{184}.\par
 
 \scanpage{0356}{印刷頁 342}
-\emph{Sampō Shinsho}、188, 209, 213, 278.\par
-\emph{Sampō Shishō Taisei}、183.\par
-\emph{Sampō Shōjo}、184, 267.\par
-\quad „\quad \emph{Shōkai}、182.\par
-\quad „\quad \emph{Shūsei}、183, 204, 210, 223, 229.\par
-\emph{Sampō Sokuyen Shōkai}、188.\par
-\emph{Sampō Tamatebako}、191, 284, 326.\par
-\emph{Sampō Tebikigusa}、184.\par
-\quad „\quad \emph{Tei-i-hō}、184.\par
-\quad „\quad \emph{Tsūsho}、190.\par
-\quad „\quad \emph{Yenri Hyō}、215.\par
-\quad „\quad \emph{Yenri-kan}、188, 295, 307.\par
-\emph{Sampō Zakkai}、189.\par
-\quad „\quad \emph{Zakkai-shu}、326.\par
-\emph{Sampō Zasso}、188.\par
-\quad „\quad \emph{Zoku Tekitō-shu}、181.\par
-\emph{Sampō Zusetsu}、182, 200.\par
-\emph{Sandatsu Kaigi}、184.\par
-\emph{Sangaku Bemmō}、183.\par
-\quad „\quad \emph{Chiye no Umi}、182, 185.\par
-\emph{Sangaku Hikkyū}、189.\par
-\quad „\quad \emph{Keiko Taizen}、187.\par
-\emph{Sangaku Kōchi}、187.\par
-\quad „\quad \emph{Shōsen}、185.\par
-\quad „\quad „\quad \emph{Shinjutsu}、186.\par
-\emph{Sangaku Shōsen}、\emph{Zoku}、188.\par
-\emph{Sangaku Sokusei}、189.\par
-\emph{sangi} または \emph{sangis}、73, 157, 158, 159.\par
-\emph{sangi} 盤、73, 159.\par
-\emph{Sangoku Chujin-Den}、325.\par
-\emph{Sankanki}、182, 201.\par
-\emph{San-kuo Chih}（三国の歴史）、44, 47.\par
-\emph{Sanryō-roku}、180.\par
-サンスクリット、59, 60.\par
-サンスクリットの一用語、58.\par
-サンスクリットの著作、56.\par
-\emph{Sanseki}、187.\par
-\emph{Sansen}、185.\par
-\emph{Sanshi}（三人の尊敬すべき学者）、157.\par
-\emph{Sanso}、\emph{Sampō}、49, 180, 200, 203.\par
-\emph{Sansō}、185.\par
-\emph{San-têng-shu}、45.\par
-\emph{San-t'ung 暦}、46.\par
-\emph{Sanwa Shūtaku-shū}、325.\par
-\emph{Sanwa Zuihitsu}、325.\par
-\emph{San-yō Tebiki-gusa}、184.\par
-\emph{Sanzui}、183.\par
-サラセン人、98.\par
-Satō Moshun、181, 185.\par
-Satō Seikō、158, 159, 180, 200, 203.\par
-Sawaguchi Kazuyuki、158, 159, 180, 181.\par
-Sawano Chuan、180.\par
-Schaal, Adam、114, 115, 116, 138, 140.\par
-Schooten, van、180.\par
-Schoote, P. H.、329.\par
-海島算経、33—36, 40, 65, 123.\par
-円測海鏡、79, 80, 81, 82, 84, 109, 120.\par
-\emph{sei}、195.\par
-\emph{Seireki Shinsho}、189.\par
-\emph{Seisan Sokuchi}、190.\par
-\emph{地震計}、47.\par
-\emph{Seisū-jutsu}、\emph{Sampō}、247.\par
-\emph{Seisū Kigen-shō}、189.\par
-\emph{Seiyō Sampō}、169, 184, 185, 323, 324.\par
-Seki Kōwa、106, 129, 139, 158, 159, 160, 161, 162, 163, 164, 165, 169, 175, 180, 181, 182, 183, 184, 185, 187, 192, 195, 199, 200, 201, 204, 205, 207, 210, 212, 220, 223, 254, 265, 266, 267, 278, 291, 302, 322, 323, 324, 325, 329, 330.\par
-Seki の学派、169, 185.\par
-\emph{Sembi Sampō}、183.\par
-\emph{Senchi Sampō}、190.\par
-Sen-enshi、184\par
-Senno Kenkō、184.\par
-\emph{sen-yen}、285.\par
-\emph{Sen-yen Kattsū}、190, 308\par
-級数、二項級数、164, 167, 171, 274.\par
-級数、級数展開、51.\par
-級数、無限級数、141 142—155, 164, 165, 166, 183, 212.\par
-級数、無限等比級数、165.\par
-級数、級数の乗法、222.\par
-級数、級数の反転、149, 167, 222, 278, 283.\par
-六十進の体系または周期、2, 68.\par
-六分儀、190.\par
-\emph{shajō}（斜乗）、197, 254.\par
-\emph{Shamei Sampu}、188, 209, 256, 260.\par
-\emph{shang}（すなわち根）、29.\par
-Shang Kao、4, 5, 6, 7.\par
-\emph{shang-kung}、15.\par
-\emph{shao-kuang}、12.\par
-\emph{Shao-kuang Chui-t'sang}、132\par
-\emph{Shao-k'uang Pu-i}、122.\par
-\emph{Shayen Tekitō-shū}、191.\par
-Shibamura Seishi、180, 200, 203.\par
-Shibukawa Keiyū、190.\par
-\quad „\quad Shunkai、181, 182.\par
-\quad „\quad Shūshō、186\par
-\quad „\quad Yūken、190.\par
-\emph{Shichijō Yenshiki}、181.\par
-\emph{Shi-ching}、45.\par
-Shieh Ch'a-wei、43, 61.\par
-\emph{Shigen-ki}、\emph{Sampō}、181.\par
-\emph{Shigen-roku}、\emph{Sampō}、182.\par
-\emph{shih}、12, 16, 17, 19, 29, 30, 31, 42, 54, 74.\par
-Shih の王国、34.\par
-Shih Hoang-Ti（Ch'in 朝の）、9, 56.\par
-Shih Hsin-tao、90.\par
-Shih Yüeh-ch'un、125.\par
-\emph{Shih-chi}（歴史記録）、9.\par
-\emph{Shih-hsien 暦}、115, 116.\par
-\emph{Shih-hu}、125.\par
-Shih-li-fang、56.\par
-\emph{Shih-lun}、125.\par
+\emph{Sampō Shinsho}、\mikaP{188}, \mikaP{209}, \mikaP{213}, \mikaP{278}.\par
+\emph{Sampō Shishō Taisei}、\mikaP{183}.\par
+\emph{Sampō Shōjo}、\mikaP{184}, \mikaP{267}.\par
+\quad „\quad \emph{Shōkai}、\mikaP{182}.\par
+\quad „\quad \emph{Shūsei}、\mikaP{183}, \mikaP{204}, \mikaP{210}, \mikaP{223}, \mikaP{229}.\par
+\emph{Sampō Sokuyen Shōkai}、\mikaP{188}.\par
+\emph{Sampō Tamatebako}、\mikaP{191}, \mikaP{284}, \mikaP{326}.\par
+\emph{Sampō Tebikigusa}、\mikaP{184}.\par
+\quad „\quad \emph{Tei-i-hō}、\mikaP{184}.\par
+\quad „\quad \emph{Tsūsho}、\mikaP{190}.\par
+\quad „\quad \emph{Yenri Hyō}、\mikaP{215}.\par
+\quad „\quad \emph{Yenri-kan}、\mikaP{188}, \mikaP{295}, \mikaP{307}.\par
+\emph{Sampō Zakkai}、\mikaP{189}.\par
+\quad „\quad \emph{Zakkai-shu}、\mikaP{326}.\par
+\emph{Sampō Zasso}、\mikaP{188}.\par
+\quad „\quad \emph{Zoku Tekitō-shu}、\mikaP{181}.\par
+\emph{Sampō Zusetsu}、\mikaP{182}, \mikaP{200}.\par
+\emph{Sandatsu Kaigi}、\mikaP{184}.\par
+\emph{Sangaku Bemmō}、\mikaP{183}.\par
+\quad „\quad \emph{Chiye no Umi}、\mikaP{182}, \mikaP{185}.\par
+\emph{Sangaku Hikkyū}、\mikaP{189}.\par
+\quad „\quad \emph{Keiko Taizen}、\mikaP{187}.\par
+\emph{Sangaku Kōchi}、\mikaP{187}.\par
+\quad „\quad \emph{Shōsen}、\mikaP{185}.\par
+\quad „\quad „\quad \emph{Shinjutsu}、\mikaP{186}.\par
+\emph{Sangaku Shōsen}、\emph{Zoku}、\mikaP{188}.\par
+\emph{Sangaku Sokusei}、\mikaP{189}.\par
+\emph{sangi} または \emph{sangis}、\mikaP{73}, \mikaP{157}, \mikaP{158}, \mikaP{159}.\par
+\emph{sangi} 盤、\mikaP{73}, \mikaP{159}.\par
+\emph{Sangoku Chujin-Den}、\mikaP{325}.\par
+\emph{Sankanki}、\mikaP{182}, \mikaP{201}.\par
+\emph{San-kuo Chih}（三国の歴史）、\mikaP{44}, \mikaP{47}.\par
+\emph{Sanryō-roku}、\mikaP{180}.\par
+サンスクリット、\mikaP{59}, \mikaP{60}.\par
+サンスクリットの一用語、\mikaP{58}.\par
+サンスクリットの著作、\mikaP{56}.\par
+\emph{Sanseki}、\mikaP{187}.\par
+\emph{Sansen}、\mikaP{185}.\par
+\emph{Sanshi}（三人の尊敬すべき学者）、\mikaP{157}.\par
+\emph{Sanso}、\emph{Sampō}、\mikaP{49}, \mikaP{180}, \mikaP{200}, \mikaP{203}.\par
+\emph{Sansō}、\mikaP{185}.\par
+\emph{San-têng-shu}、\mikaP{45}.\par
+\emph{San-t'ung 暦}、\mikaP{46}.\par
+\emph{Sanwa Shūtaku-shū}、\mikaP{325}.\par
+\emph{Sanwa Zuihitsu}、\mikaP{325}.\par
+\emph{San-yō Tebiki-gusa}、\mikaP{184}.\par
+\emph{Sanzui}、\mikaP{183}.\par
+サラセン人、\mikaP{98}.\par
+Satō Moshun、\mikaP{181}, \mikaP{185}.\par
+Satō Seikō、\mikaP{158}, \mikaP{159}, \mikaP{180}, \mikaP{200}, \mikaP{203}.\par
+Sawaguchi Kazuyuki、\mikaP{158}, \mikaP{159}, \mikaP{180}, \mikaP{181}.\par
+Sawano Chuan、\mikaP{180}.\par
+Schaal, Adam、\mikaP{114}, \mikaP{115}, \mikaP{116}, \mikaP{138}, \mikaP{140}.\par
+Schooten, van、\mikaP{180}.\par
+Schoote, P. H.、\mikaP{329}.\par
+海島算経、\mikaP{33}—\mikaP{36}, \mikaP{40}, \mikaP{65}, \mikaP{123}.\par
+円測海鏡、\mikaP{79}, \mikaP{80}, \mikaP{81}, \mikaP{82}, \mikaP{84}, \mikaP{109}, \mikaP{120}.\par
+\emph{sei}、\mikaP{195}.\par
+\emph{Seireki Shinsho}、\mikaP{189}.\par
+\emph{Seisan Sokuchi}、\mikaP{190}.\par
+\emph{地震計}、\mikaP{47}.\par
+\emph{Seisū-jutsu}、\emph{Sampō}、\mikaP{247}.\par
+\emph{Seisū Kigen-shō}、\mikaP{189}.\par
+\emph{Seiyō Sampō}、\mikaP{169}, \mikaP{184}, \mikaP{185}, \mikaP{323}, \mikaP{324}.\par
+Seki Kōwa、\mikaP{106}, \mikaP{129}, \mikaP{139}, \mikaP{158}, \mikaP{159}, \mikaP{160}, \mikaP{161}, \mikaP{162}, \mikaP{163}, \mikaP{164}, \mikaP{165}, \mikaP{169}, \mikaP{175}, \mikaP{180}, \mikaP{181}, \mikaP{182}, \mikaP{183}, \mikaP{184}, \mikaP{185}, \mikaP{187}, \mikaP{192}, \mikaP{195}, \mikaP{199}, \mikaP{200}, \mikaP{201}, \mikaP{204}, \mikaP{205}, \mikaP{207}, \mikaP{210}, \mikaP{212}, \mikaP{220}, \mikaP{223}, \mikaP{254}, \mikaP{265}, \mikaP{266}, \mikaP{267}, \mikaP{278}, \mikaP{291}, \mikaP{302}, \mikaP{322}, \mikaP{323}, \mikaP{324}, \mikaP{325}, \mikaP{329}, \mikaP{330}.\par
+Seki の学派、\mikaP{169}, \mikaP{185}.\par
+\emph{Sembi Sampō}、\mikaP{183}.\par
+\emph{Senchi Sampō}、\mikaP{190}.\par
+Sen-enshi、\mikaP{184}\par
+Senno Kenkō、\mikaP{184}.\par
+\emph{sen-yen}、\mikaP{285}.\par
+\emph{Sen-yen Kattsū}、\mikaP{190}, \mikaP{308}\par
+級数、二項級数、\mikaP{164}, \mikaP{167}, \mikaP{171}, \mikaP{274}.\par
+級数、級数展開、\mikaP{51}.\par
+級数、無限級数、\mikaP{141} \mikaP{142}—\mikaP{155}, \mikaP{164}, \mikaP{165}, \mikaP{166}, \mikaP{183}, \mikaP{212}.\par
+級数、無限等比級数、\mikaP{165}.\par
+級数、級数の乗法、\mikaP{222}.\par
+級数、級数の反転、\mikaP{149}, \mikaP{167}, \mikaP{222}, \mikaP{278}, \mikaP{283}.\par
+六十進の体系または周期、\mikaP{2}, \mikaP{68}.\par
+六分儀、\mikaP{190}.\par
+\emph{shajō}（斜乗）、\mikaP{197}, \mikaP{254}.\par
+\emph{Shamei Sampu}、\mikaP{188}, \mikaP{209}, \mikaP{256}, \mikaP{260}.\par
+\emph{shang}（すなわち根）、\mikaP{29}.\par
+Shang Kao、\mikaP{4}, \mikaP{5}, \mikaP{6}, \mikaP{7}.\par
+\emph{shang-kung}、\mikaP{15}.\par
+\emph{shao-kuang}、\mikaP{12}.\par
+\emph{Shao-kuang Chui-t'sang}、\mikaP{132}\par
+\emph{Shao-k'uang Pu-i}、\mikaP{122}.\par
+\emph{Shayen Tekitō-shū}、\mikaP{191}.\par
+Shibamura Seishi、\mikaP{180}, \mikaP{200}, \mikaP{203}.\par
+Shibukawa Keiyū、\mikaP{190}.\par
+\quad „\quad Shunkai、\mikaP{181}, \mikaP{182}.\par
+\quad „\quad Shūshō、\mikaP{186}\par
+\quad „\quad Yūken、\mikaP{190}.\par
+\emph{Shichijō Yenshiki}、\mikaP{181}.\par
+\emph{Shi-ching}、\mikaP{45}.\par
+Shieh Ch'a-wei、\mikaP{43}, \mikaP{61}.\par
+\emph{Shigen-ki}、\emph{Sampō}、\mikaP{181}.\par
+\emph{Shigen-roku}、\emph{Sampō}、\mikaP{182}.\par
+\emph{shih}、\mikaP{12}, \mikaP{16}, \mikaP{17}, \mikaP{19}, \mikaP{29}, \mikaP{30}, \mikaP{31}, \mikaP{42}, \mikaP{54}, \mikaP{74}.\par
+Shih の王国、\mikaP{34}.\par
+Shih Hoang-Ti（Ch'in 朝の）、\mikaP{9}, \mikaP{56}.\par
+Shih Hsin-tao、\mikaP{90}.\par
+Shih Yüeh-ch'un、\mikaP{125}.\par
+\emph{Shih-chi}（歴史記録）、\mikaP{9}.\par
+\emph{Shih-hsien 暦}、\mikaP{115}, \mikaP{116}.\par
+\emph{Shih-hu}、\mikaP{125}.\par
+Shih-li-fang、\mikaP{56}.\par
+\emph{Shih-lun}、\mikaP{125}.\par
 
 \scanpage{0357}{印刷頁 343}
-\emph{Shih-shih Mong-pi}, 152.\par
-\emph{Shih-t'o}, 125.\par
-\emph{Shikaku Mondō}, 180.\par
-Shimada, 206.\par
-Shimada Dōkan, 183.\par
-Shimozaka Genkyō, 190.\par
-\emph{Shimpeki Sampō}, 185, 187\par
-\emph{Shimpeki Sampō Zensho}, 185.\par
-\emph{Shimpeki Sampō}, \emph{Zoku} 187.\par
-\emph{Shimpen Kohai-jutsu}, 188.\par
-\emph{Shimpen Sansūki}, 181, 203.\par
-\emph{Shimpō Tetsujutsu Shōkai}, 186.\par
-\emph{Shingen Sampō}, 189.\par
-\emph{Shinkan Sampōki}, 180.\par
-\emph{Shin Koyen-jutsu}, 188, 214.\par
-Shino Chikyō, 189.\par
-\emph{Shinsen Tetsujutsu}, 186.\par
-Shiraishi Chōchū, 172, 178, 186, 188, 190, 209, 253, 256---260, 324, 326.\par
-Shisei Sanka Ryū, 187.\par
-Shizuki Tadao, 178, 186.\par
-\emph{Shōan Sampō}, 189.\par
-\emph{Shōka Kiku Yōkai}, 188,\par
-\quad „\quad \emph{Kujutsu Shinsho}, 189.\par
-\emph{Shōkei-zan}, 179.\par
-\emph{Shokusan Katsuhō-Ritsu}, 184.\par
-\emph{Shōritsu Inkishū}, 180.\par
-\emph{shōsa} 法, 103, 163, 212.\par
-\emph{Shōsa San-yō}, 184.\par
-\emph{Shou-shih Li} または \emph{Shou-shih 暦}, 100, 101, 106, 109, 116.\par
-\emph{Shou-shih Li-t'sao}, 109, 120.\par
-\emph{Shu-ching}, 45.\par
-\emph{shuai-fen}, 12.\par
-\emph{Shūi Shoyaku no Hō}, 181.\par
-\emph{Shūki Sampō}, 160, 184, 202.\par
-\emph{Shumi-kai Yaku-hō Reki-ki}, 189.\par
-\emph{Shūyū Sampō}, 188.\par
-Siebold, 188.\par
-符号の規則, 89.\par
-連立方程式系, 32, 73.\par
-斜曲面, 173, 189, 308, 315---322.\par
-小数, 26.\par
-Smith, D. E., 40, 89, 110, 164, 165, 166, 167, 171, 220, 290.\par
-\emph{Sokuchi Zusetsu}, 190.\par
-\emph{Sokuryō Shūsei}, 190.\par
-\emph{sokuyen-ki}（楕円描画器）, 249.\par
-\emph{Sokuyen Shū}, \emph{Sampō}, 249.\par
-太陽暦, 107\par
-Sonobe Keizō, 311.\par
-\emph{soroban}, 86, 110, 111, 156, 157, 158, 179, 261, 325.\par
-\emph{soroban} 算術, 89, 110, 111, 156, 157, 179.\par
-\emph{Soroban Hitori Geiko}, 186.\par
-\emph{Sōsei Sokuyen-Jutsu}, 187.\par
-南北朝, 56.\par
-指南車, 52.\par
-球の直径, 14.\par
-球の計測, 153, 171, 183, 203---206.\par
-球面図形, 101.\par
-球面三角法, 101, 122, 151, 187, 189.\par
-回転楕円体, 172.\par
-螺線, 127.\par
-平方根, 13, 14, 21, 25, 29---31, 39, 42, 70, 73, 88, 139.\par
-平方根および立方根, 12, 14, 73, 75, 84, 89, 117, 184.\par
-Stainvilles, J. de, 149.\par
-\emph{Suan-fa Chüan-nong-chi}, 89.\par
-\emph{Suan-fa Pa-t'sui}, 111.\par
-\emph{Suan-fa T'ung-pien Pen-mo}, 85.\par
-\emph{Suan-fa T'ung}（または \emph{Tong}）-\emph{tsung}, 59, 110, 139, 157, 163, 181, 290.\par
-\emph{Suan-hsiao Chi-mêng}（数学入門）, 89, 124, 157, 163, 180, 181.\par
-\emph{Suan-hsiao T'ung-shu}, 111.\par
-\emph{Suan-li Ming-hsieh}, 111.\par
-\emph{suan-pan}（\emph{soroban}）, 86, 110, 156.\par
-\emph{Suan-shih Chi-yao}, 127.\par
-\emph{Suan-yu}, 111.\par
-減法, 118.\par
-代数的減法, 21.\par
-逐次近似, 131, 132, 134, 166, 167, 218, 224, 252, 260---268.\par
-Sūgaku Kaisha, 191, 327.\par
-\emph{Sūgaku Kinuburui}, 187.\par
-\emph{Sūgaku Shōsha-hen}, 184, 186.\par
-\emph{Sūgaku Tanki}, 182.\par
-\quad „\quad \emph{Yawa}, 184.\par
-Sugawara 公, 268.\par
-Sugiyama Teiji, 180.\par
-\emph{Su-hsiao}, 64.\par
-\quad „\quad \emph{Chi-mêng}, 127.\par
-\emph{Su-hsiao Chiu-chang}, 64.\par
-\emph{Su-hsiao Shih-i}, 125, 142, 144.\par
-\emph{Su-hsiao Yao}, 116.\par
-\emph{suishi}（垂れ下がる矢高）, 294.\par
-\emph{suishi}（吊り下げた糸、または懸垂線）, 294.\par
-\emph{Suishi Kigen}, 191, 294.\par
-\emph{Sui-shu}（Sui 王朝の記録）, 9, 46, 50, 51, 52, 53, 58.\par
-\emph{Su-li Ching-yun}, 117, 119, 120, 125, 127, 139, 140, 163, 166, 174.\par
-\emph{su-mi}, 11.\par
-Sumida Kōwun, 200, 206.\par
-Sun Hao, 47.\par
-Sun Wu, 25, 26.\par
-\emph{Sun-chiao Su-li}, 127.\par
-日時計, 101.\par
-Sung 王朝, 2, 39, 43, 51, 52, 60, 61, 63, 64, 79, 84, 100, 108, 109, 110, 123.\par
-Sung 王朝（Liu-Sung）, 47, 49, 50, 51, 52, 179.\par
+\emph{Shih-shih Mong-pi}, \mikaP{152}.\par
+\emph{Shih-t'o}, \mikaP{125}.\par
+\emph{Shikaku Mondō}, \mikaP{180}.\par
+Shimada, \mikaP{206}.\par
+Shimada Dōkan, \mikaP{183}.\par
+Shimozaka Genkyō, \mikaP{190}.\par
+\emph{Shimpeki Sampō}, \mikaP{185}, \mikaP{187}\par
+\emph{Shimpeki Sampō Zensho}, \mikaP{185}.\par
+\emph{Shimpeki Sampō}, \emph{Zoku} \mikaP{187}.\par
+\emph{Shimpen Kohai-jutsu}, \mikaP{188}.\par
+\emph{Shimpen Sansūki}, \mikaP{181}, \mikaP{203}.\par
+\emph{Shimpō Tetsujutsu Shōkai}, \mikaP{186}.\par
+\emph{Shingen Sampō}, \mikaP{189}.\par
+\emph{Shinkan Sampōki}, \mikaP{180}.\par
+\emph{Shin Koyen-jutsu}, \mikaP{188}, \mikaP{214}.\par
+Shino Chikyō, \mikaP{189}.\par
+\emph{Shinsen Tetsujutsu}, \mikaP{186}.\par
+Shiraishi Chōchū, \mikaP{172}, \mikaP{178}, \mikaP{186}, \mikaP{188}, \mikaP{190}, \mikaP{209}, \mikaP{253}, \mikaP{256}---\mikaP{260}, \mikaP{324}, \mikaP{326}.\par
+Shisei Sanka Ryū, \mikaP{187}.\par
+Shizuki Tadao, \mikaP{178}, \mikaP{186}.\par
+\emph{Shōan Sampō}, \mikaP{189}.\par
+\emph{Shōka Kiku Yōkai}, \mikaP{188},\par
+\quad „\quad \emph{Kujutsu Shinsho}, \mikaP{189}.\par
+\emph{Shōkei-zan}, \mikaP{179}.\par
+\emph{Shokusan Katsuhō-Ritsu}, \mikaP{184}.\par
+\emph{Shōritsu Inkishū}, \mikaP{180}.\par
+\emph{shōsa} 法, \mikaP{103}, \mikaP{163}, \mikaP{212}.\par
+\emph{Shōsa San-yō}, \mikaP{184}.\par
+\emph{Shou-shih Li} または \emph{Shou-shih 暦}, \mikaP{100}, \mikaP{101}, \mikaP{106}, \mikaP{109}, \mikaP{116}.\par
+\emph{Shou-shih Li-t'sao}, \mikaP{109}, \mikaP{120}.\par
+\emph{Shu-ching}, \mikaP{45}.\par
+\emph{shuai-fen}, \mikaP{12}.\par
+\emph{Shūi Shoyaku no Hō}, \mikaP{181}.\par
+\emph{Shūki Sampō}, \mikaP{160}, \mikaP{184}, \mikaP{202}.\par
+\emph{Shumi-kai Yaku-hō Reki-ki}, \mikaP{189}.\par
+\emph{Shūyū Sampō}, \mikaP{188}.\par
+Siebold, \mikaP{188}.\par
+符号の規則, \mikaP{89}.\par
+連立方程式系, \mikaP{32}, \mikaP{73}.\par
+斜曲面, \mikaP{173}, \mikaP{189}, \mikaP{308}, \mikaP{315}---\mikaP{322}.\par
+小数, \mikaP{26}.\par
+Smith, D. E., \mikaP{40}, \mikaP{89}, \mikaP{110}, \mikaP{164}, \mikaP{165}, \mikaP{166}, \mikaP{167}, \mikaP{171}, \mikaP{220}, \mikaP{290}.\par
+\emph{Sokuchi Zusetsu}, \mikaP{190}.\par
+\emph{Sokuryō Shūsei}, \mikaP{190}.\par
+\emph{sokuyen-ki}（楕円描画器）, \mikaP{249}.\par
+\emph{Sokuyen Shū}, \emph{Sampō}, \mikaP{249}.\par
+太陽暦, \mikaP{107}\par
+Sonobe Keizō, \mikaP{311}.\par
+\emph{soroban}, \mikaP{86}, \mikaP{110}, \mikaP{111}, \mikaP{156}, \mikaP{157}, \mikaP{158}, \mikaP{179}, \mikaP{261}, \mikaP{325}.\par
+\emph{soroban} 算術, \mikaP{89}, \mikaP{110}, \mikaP{111}, \mikaP{156}, \mikaP{157}, \mikaP{179}.\par
+\emph{Soroban Hitori Geiko}, \mikaP{186}.\par
+\emph{Sōsei Sokuyen-Jutsu}, \mikaP{187}.\par
+南北朝, \mikaP{56}.\par
+指南車, \mikaP{52}.\par
+球の直径, \mikaP{14}.\par
+球の計測, \mikaP{153}, \mikaP{171}, \mikaP{183}, \mikaP{203}---\mikaP{206}.\par
+球面図形, \mikaP{101}.\par
+球面三角法, \mikaP{101}, \mikaP{122}, \mikaP{151}, \mikaP{187}, \mikaP{189}.\par
+回転楕円体, \mikaP{172}.\par
+螺線, \mikaP{127}.\par
+平方根, \mikaP{13}, \mikaP{14}, \mikaP{21}, \mikaP{25}, \mikaP{29}---\mikaP{31}, \mikaP{39}, \mikaP{42}, \mikaP{70}, \mikaP{73}, \mikaP{88}, \mikaP{139}.\par
+平方根および立方根, \mikaP{12}, \mikaP{14}, \mikaP{73}, \mikaP{75}, \mikaP{84}, \mikaP{89}, \mikaP{117}, \mikaP{184}.\par
+Stainvilles, J. de, \mikaP{149}.\par
+\emph{Suan-fa Chüan-nong-chi}, \mikaP{89}.\par
+\emph{Suan-fa Pa-t'sui}, \mikaP{111}.\par
+\emph{Suan-fa T'ung-pien Pen-mo}, \mikaP{85}.\par
+\emph{Suan-fa T'ung}（または \emph{Tong}）-\emph{tsung}, \mikaP{59}, \mikaP{110}, \mikaP{139}, \mikaP{157}, \mikaP{163}, \mikaP{181}, \mikaP{290}.\par
+\emph{Suan-hsiao Chi-mêng}（数学入門）, \mikaP{89}, \mikaP{124}, \mikaP{157}, \mikaP{163}, \mikaP{180}, \mikaP{181}.\par
+\emph{Suan-hsiao T'ung-shu}, \mikaP{111}.\par
+\emph{Suan-li Ming-hsieh}, \mikaP{111}.\par
+\emph{suan-pan}（\emph{soroban}）, \mikaP{86}, \mikaP{110}, \mikaP{156}.\par
+\emph{Suan-shih Chi-yao}, \mikaP{127}.\par
+\emph{Suan-yu}, \mikaP{111}.\par
+減法, \mikaP{118}.\par
+代数的減法, \mikaP{21}.\par
+逐次近似, \mikaP{131}, \mikaP{132}, \mikaP{134}, \mikaP{166}, \mikaP{167}, \mikaP{218}, \mikaP{224}, \mikaP{252}, \mikaP{260}---\mikaP{268}.\par
+Sūgaku Kaisha, \mikaP{191}, \mikaP{327}.\par
+\emph{Sūgaku Kinuburui}, \mikaP{187}.\par
+\emph{Sūgaku Shōsha-hen}, \mikaP{184}, \mikaP{186}.\par
+\emph{Sūgaku Tanki}, \mikaP{182}.\par
+\quad „\quad \emph{Yawa}, \mikaP{184}.\par
+Sugawara 公, \mikaP{268}.\par
+Sugiyama Teiji, \mikaP{180}.\par
+\emph{Su-hsiao}, \mikaP{64}.\par
+\quad „\quad \emph{Chi-mêng}, \mikaP{127}.\par
+\emph{Su-hsiao Chiu-chang}, \mikaP{64}.\par
+\emph{Su-hsiao Shih-i}, \mikaP{125}, \mikaP{142}, \mikaP{144}.\par
+\emph{Su-hsiao Yao}, \mikaP{116}.\par
+\emph{suishi}（垂れ下がる矢高）, \mikaP{294}.\par
+\emph{suishi}（吊り下げた糸、または懸垂線）, \mikaP{294}.\par
+\emph{Suishi Kigen}, \mikaP{191}, \mikaP{294}.\par
+\emph{Sui-shu}（Sui 王朝の記録）, \mikaP{9}, \mikaP{46}, \mikaP{50}, \mikaP{51}, \mikaP{52}, \mikaP{53}, \mikaP{58}.\par
+\emph{Su-li Ching-yun}, \mikaP{117}, \mikaP{119}, \mikaP{120}, \mikaP{125}, \mikaP{127}, \mikaP{139}, \mikaP{140}, \mikaP{163}, \mikaP{166}, \mikaP{174}.\par
+\emph{su-mi}, \mikaP{11}.\par
+Sumida Kōwun, \mikaP{200}, \mikaP{206}.\par
+Sun Hao, \mikaP{47}.\par
+Sun Wu, \mikaP{25}, \mikaP{26}.\par
+\emph{Sun-chiao Su-li}, \mikaP{127}.\par
+日時計, \mikaP{101}.\par
+Sung 王朝, \mikaP{2}, \mikaP{39}, \mikaP{43}, \mikaP{51}, \mikaP{52}, \mikaP{60}, \mikaP{61}, \mikaP{63}, \mikaP{64}, \mikaP{79}, \mikaP{84}, \mikaP{100}, \mikaP{108}, \mikaP{109}, \mikaP{110}, \mikaP{123}.\par
+Sung 王朝（Liu-Sung）, \mikaP{47}, \mikaP{49}, \mikaP{50}, \mikaP{51}, \mikaP{52}, \mikaP{179}.\par
 
 \scanpage{0358}{印刷頁 344}
-\emph{Sung-Shih}（Sung 朝の記録）, 61, 79.\par
-Sun-Tsŭ, 13, 14, 25---33, 37, 39, 42, 46, 63, 65, 67, 185.\par
-\emph{Sun-Tsŭ Suan-ching,} 25---33.\par
-余分な因数, 244, 245.\par
-最上流, 169, 185.\par
-\emph{Su-pu Hsi-t'ao,} 130\par
-立体の表面, 170, 188, 206---209, 256 - 260.\par
-\emph{Sūri Mujin-zō,} 188\par
-\emph{Sūri-Shimpen,} 190, 294.\par
-盈不足, 16, 17, 18, 40.\par
-\emph{Su-shu,} 64.\par
-\emph{Su-shu Chi-i,} 43, 57, 111.\par
-\emph{Su-shu Chiu-chang}（数学の九章）, 51, 63, 64, 79, 136.\par
-Suzuki Antan (Aida Ammei), 185.\par
-Suzuki Jūji, 181.\par
-\quad „ Jūsei, 190.\par
-\quad „ Yen, 191, 311.\par
-零すなわちゼロの記号, 59, 73, 83, 88, 99.\par
-シリア, 112.\par
-\emph{Szŭ-k'u Ch'üan-shu Mu-lu Ti-yao,} 122.\par
-Szŭ-k'u-kuan（図書館）, 122.\par
-Szŭ-ma Ch'ien, 9.\par
-Szŭ-ma Ta, 179.\par
-Szŭ-tsung 帝, 114.\par
-\emph{Szŭ-yuen} Y\emph{ü-chien}（四元玉鑑）, 83, 89.\par
+\emph{Sung-Shih}（Sung 朝の記録）, \mikaP{61}, \mikaP{79}.\par
+Sun-Tsŭ, \mikaP{13}, \mikaP{14}, \mikaP{25}---\mikaP{33}, \mikaP{37}, \mikaP{39}, \mikaP{42}, \mikaP{46}, \mikaP{63}, \mikaP{65}, \mikaP{67}, \mikaP{185}.\par
+\emph{Sun-Tsŭ Suan-ching,} \mikaP{25}---\mikaP{33}.\par
+余分な因数, \mikaP{244}, \mikaP{245}.\par
+最上流, \mikaP{169}, \mikaP{185}.\par
+\emph{Su-pu Hsi-t'ao,} \mikaP{130}\par
+立体の表面, \mikaP{170}, \mikaP{188}, \mikaP{206}---\mikaP{209}, \mikaP{256} - \mikaP{260}.\par
+\emph{Sūri Mujin-zō,} \mikaP{188}\par
+\emph{Sūri-Shimpen,} \mikaP{190}, \mikaP{294}.\par
+盈不足, \mikaP{16}, \mikaP{17}, \mikaP{18}, \mikaP{40}.\par
+\emph{Su-shu,} \mikaP{64}.\par
+\emph{Su-shu Chi-i,} \mikaP{43}, \mikaP{57}, \mikaP{111}.\par
+\emph{Su-shu Chiu-chang}（数学の九章）, \mikaP{51}, \mikaP{63}, \mikaP{64}, \mikaP{79}, \mikaP{136}.\par
+Suzuki Antan (Aida Ammei), \mikaP{185}.\par
+Suzuki Jūji, \mikaP{181}.\par
+\quad „ Jūsei, \mikaP{190}.\par
+\quad „ Yen, \mikaP{191}, \mikaP{311}.\par
+零すなわちゼロの記号, \mikaP{59}, \mikaP{73}, \mikaP{83}, \mikaP{88}, \mikaP{99}.\par
+シリア, \mikaP{112}.\par
+\emph{Szŭ-k'u Ch'üan-shu Mu-lu Ti-yao,} \mikaP{122}.\par
+Szŭ-k'u-kuan（図書館）, \mikaP{122}.\par
+Szŭ-ma Ch'ien, \mikaP{9}.\par
+Szŭ-ma Ta, \mikaP{179}.\par
+Szŭ-tsung 帝, \mikaP{114}.\par
+\emph{Szŭ-yuen} Y\emph{ü-chien}（四元玉鑑）, \mikaP{83}, \mikaP{89}.\par
 \medskip
-表, 174.\par
-畳む操作に用いる表, 174, 268---274, 277, 311.\par
-Tada Kōbu, 184.\par
-\emph{tai}（すなわち極）, 81, 82, 91.\par
-Tai Chêng（または Chen）, 25, 26, 34, 43, 123.\par
-Tai Hsü, 127, 128, 151, 152, 153.\par
-\emph{tai-chi}（究極の限界）, 81.\par
-\emph{Tai-ch'u} 暦, 60.\par
-\emph{tai-in-ritsu,} 183.\par
-Tai-nao, 2.\par
-Taira Aki-ko, 267.\par
-\emph{Taisei Sankyō,} 182, 183, 201, 202, 223.\par
-\emph{Tai-su Hsiang-hsieh,} 128.\par
-\emph{Taisū Hyō,} 189.\par
-\quad „ „ \emph{Seikai,} 190.\par
-\emph{Tai-su-shu,} 127.\par
-Tai-tsung 帝, 50.\par
-\emph{Tai-}（または \emph{Ta-}）\emph{t'ung} 暦, 101, 103, 104, 106, 107, 114, 115, 116.\par
-\emph{Tai-wei-chi Shih-chi}（円錐曲線および微積分論, 126, 127, 128.\par
-\emph{T'ai-yen} 暦, 60.\par
-\emph{t'ai-yen ch'ui-i}（または \emph{yi}）\emph{Shu}（一を求める大衍法）, 60, 63, 65, 66.\par
-\emph{t'ai-yen-shu,} 60.\par
-Takahara Kisshu, 157, 206.\par
-Takahashi Keihō, 188.\par
-\quad „ Shiji, 186, 187, 188.\par
-Takaku Kenjirō, 191, 311.\par
-Takase Jūji, 180.\par
-Takebe Kenkō, 149, 160, 163, 164, 165, 166, 170, 171, 180, 181, 182, 183, 201, 202, 207, 209, 213, 223, 224, 278, 279.\par
-Takeda Saisei, 183.\par
-\quad „ Shifu, 187.\par
-\quad „ Shingen, 188.\par
-\quad „ Tasoku, 189.\par
-Takemura Kōhaku, 190.\par
-Takenouchi Shūkei, 190.\par
-Takuma Genzayemon, 166, 183, 202.\par
-Takuma の流派, 183, 187, 311.\par
-T'an Tai, 124, 138.\par
-Tanaka Kasei, 182.\par
-\quad „ Seiri, 181.\par
-T'ang 朝など, 34, 37, 50, 53, 59, 61, 83, 99, 100.\par
-T'ang Jo-wang (Adam Schaal), 114, 115, 138, 140.\par
-T'ang Shun-chih, 98, 107, 108, 109, 110.\par
-\emph{Tangen Sampō,} 183.\par
-\emph{T'ang-Shu}（T'ang 朝の記録）, 49, 58, 59, 60, 61.\par
-Tani Shōmo, 188, 208, 209, 215, 253, 260.\par
-\emph{Tan-i Sampō,} 189.\par
-\emph{Tansaku Sampō,} 191.\par
-\emph{T'an-t'ien,} 126.\par
-Tanzan Shōkei, 164, 165, 183, 213, 278.\par
-道教, 57.\par
-道教徒, 56.\par
-タタール人, 100, 108.\par
-Ta-shih, 98.\par
-\emph{tatamu}（畳む）, 174, 268.\par
-Tawara Kamei, 180.\par
-Tâzy, 98,\par
-\emph{teishiki,} 275.\par
-\emph{Tekiyō Sampō,} 190.\par
-\emph{Temmon Giron,} 182.\par
-\emph{Temmon Keitō,} 182.\par
-\emph{Temmon Shinan-shō,} \emph{Shogaku,} 182.\par
-\emph{Temmon Tekiyō,} 184.\par
-Tenchi 天皇, 179.\par
-têng（公約数）, 11.\par
-\emph{tengen jutsu}（天元術）, 157.\par
-\emph{Tengen Mōyō,} 181.\par
-\emph{Tengen-roku,} \emph{Sampō,} 182.\par
-\emph{Tengen Shinan,} \emph{Sampō,} 182, 185.\par
-\emph{Tengen Shōdan-shū,} \emph{Sampō,} 182.\par
-\emph{Tengen Tekitō-shū,} Sampō, 182.\par
-\emph{tenkyo kiseki}（転がりによって描かれる軌跡）, 175.\par
-\emph{Tensei-hō Shinan,} \emph{Sumpō,} 187.\par
-\emph{tenzan,} 160, 161, 187.\par
-\quad „ \emph{代数}, 161, 162, 184, 187, 188, 238\par
-\quad „ \emph{jutsu,} 160, 162, 181, 182.\par
-\quad „ \emph{法}, 161.\par
-\emph{Tenzan Shinan,} \emph{Sampō,} 187.\par
-\emph{Tenzan Shinan-roku,} \emph{Sampō,} 187, 213.\par
+表, \mikaP{174}.\par
+畳む操作に用いる表, \mikaP{174}, \mikaP{268}---\mikaP{274}, \mikaP{277}, \mikaP{311}.\par
+Tada Kōbu, \mikaP{184}.\par
+\emph{tai}（すなわち極）, \mikaP{81}, \mikaP{82}, \mikaP{91}.\par
+Tai Chêng（または Chen）, \mikaP{25}, \mikaP{26}, \mikaP{34}, \mikaP{43}, \mikaP{123}.\par
+Tai Hsü, \mikaP{127}, \mikaP{128}, \mikaP{151}, \mikaP{152}, \mikaP{153}.\par
+\emph{tai-chi}（究極の限界）, \mikaP{81}.\par
+\emph{Tai-ch'u} 暦, \mikaP{60}.\par
+\emph{tai-in-ritsu,} \mikaP{183}.\par
+Tai-nao, \mikaP{2}.\par
+Taira Aki-ko, \mikaP{267}.\par
+\emph{Taisei Sankyō,} \mikaP{182}, \mikaP{183}, \mikaP{201}, \mikaP{202}, \mikaP{223}.\par
+\emph{Tai-su Hsiang-hsieh,} \mikaP{128}.\par
+\emph{Taisū Hyō,} \mikaP{189}.\par
+\quad „ „ \emph{Seikai,} \mikaP{190}.\par
+\emph{Tai-su-shu,} \mikaP{127}.\par
+Tai-tsung 帝, \mikaP{50}.\par
+\emph{Tai-}（または \emph{Ta-}）\emph{t'ung} 暦, \mikaP{101}, \mikaP{103}, \mikaP{104}, \mikaP{106}, \mikaP{107}, \mikaP{114}, \mikaP{115}, \mikaP{116}.\par
+\emph{Tai-wei-chi Shih-chi}（円錐曲線および微積分論, \mikaP{126}, \mikaP{127}, \mikaP{128}.\par
+\emph{T'ai-yen} 暦, \mikaP{60}.\par
+\emph{t'ai-yen ch'ui-i}（または \emph{yi}）\emph{Shu}（一を求める大衍法）, \mikaP{60}, \mikaP{63}, \mikaP{65}, \mikaP{66}.\par
+\emph{t'ai-yen-shu,} \mikaP{60}.\par
+Takahara Kisshu, \mikaP{157}, \mikaP{206}.\par
+Takahashi Keihō, \mikaP{188}.\par
+\quad „ Shiji, \mikaP{186}, \mikaP{187}, \mikaP{188}.\par
+Takaku Kenjirō, \mikaP{191}, \mikaP{311}.\par
+Takase Jūji, \mikaP{180}.\par
+Takebe Kenkō, \mikaP{149}, \mikaP{160}, \mikaP{163}, \mikaP{164}, \mikaP{165}, \mikaP{166}, \mikaP{170}, \mikaP{171}, \mikaP{180}, \mikaP{181}, \mikaP{182}, \mikaP{183}, \mikaP{201}, \mikaP{202}, \mikaP{207}, \mikaP{209}, \mikaP{213}, \mikaP{223}, \mikaP{224}, \mikaP{278}, \mikaP{279}.\par
+Takeda Saisei, \mikaP{183}.\par
+\quad „ Shifu, \mikaP{187}.\par
+\quad „ Shingen, \mikaP{188}.\par
+\quad „ Tasoku, \mikaP{189}.\par
+Takemura Kōhaku, \mikaP{190}.\par
+Takenouchi Shūkei, \mikaP{190}.\par
+Takuma Genzayemon, \mikaP{166}, \mikaP{183}, \mikaP{202}.\par
+Takuma の流派, \mikaP{183}, \mikaP{187}, \mikaP{311}.\par
+T'an Tai, \mikaP{124}, \mikaP{138}.\par
+Tanaka Kasei, \mikaP{182}.\par
+\quad „ Seiri, \mikaP{181}.\par
+T'ang 朝など, \mikaP{34}, \mikaP{37}, \mikaP{50}, \mikaP{53}, \mikaP{59}, \mikaP{61}, \mikaP{83}, \mikaP{99}, \mikaP{100}.\par
+T'ang Jo-wang (Adam Schaal), \mikaP{114}, \mikaP{115}, \mikaP{138}, \mikaP{140}.\par
+T'ang Shun-chih, \mikaP{98}, \mikaP{107}, \mikaP{108}, \mikaP{109}, \mikaP{110}.\par
+\emph{Tangen Sampō,} \mikaP{183}.\par
+\emph{T'ang-Shu}（T'ang 朝の記録）, \mikaP{49}, \mikaP{58}, \mikaP{59}, \mikaP{60}, \mikaP{61}.\par
+Tani Shōmo, \mikaP{188}, \mikaP{208}, \mikaP{209}, \mikaP{215}, \mikaP{253}, \mikaP{260}.\par
+\emph{Tan-i Sampō,} \mikaP{189}.\par
+\emph{Tansaku Sampō,} \mikaP{191}.\par
+\emph{T'an-t'ien,} \mikaP{126}.\par
+Tanzan Shōkei, \mikaP{164}, \mikaP{165}, \mikaP{183}, \mikaP{213}, \mikaP{278}.\par
+道教, \mikaP{57}.\par
+道教徒, \mikaP{56}.\par
+タタール人, \mikaP{100}, \mikaP{108}.\par
+Ta-shih, \mikaP{98}.\par
+\emph{tatamu}（畳む）, \mikaP{174}, \mikaP{268}.\par
+Tawara Kamei, \mikaP{180}.\par
+Tâzy, \mikaP{98},\par
+\emph{teishiki,} \mikaP{275}.\par
+\emph{Tekiyō Sampō,} \mikaP{190}.\par
+\emph{Temmon Giron,} \mikaP{182}.\par
+\emph{Temmon Keitō,} \mikaP{182}.\par
+\emph{Temmon Shinan-shō,} \emph{Shogaku,} \mikaP{182}.\par
+\emph{Temmon Tekiyō,} \mikaP{184}.\par
+Tenchi 天皇, \mikaP{179}.\par
+têng（公約数）, \mikaP{11}.\par
+\emph{tengen jutsu}（天元術）, \mikaP{157}.\par
+\emph{Tengen Mōyō,} \mikaP{181}.\par
+\emph{Tengen-roku,} \emph{Sampō,} \mikaP{182}.\par
+\emph{Tengen Shinan,} \emph{Sampō,} \mikaP{182}, \mikaP{185}.\par
+\emph{Tengen Shōdan-shū,} \emph{Sampō,} \mikaP{182}.\par
+\emph{Tengen Tekitō-shū,} Sampō, \mikaP{182}.\par
+\emph{tenkyo kiseki}（転がりによって描かれる軌跡）, \mikaP{175}.\par
+\emph{Tensei-hō Shinan,} \emph{Sumpō,} \mikaP{187}.\par
+\emph{tenzan,} \mikaP{160}, \mikaP{161}, \mikaP{187}.\par
+\quad „ \emph{代数}, \mikaP{161}, \mikaP{162}, \mikaP{184}, \mikaP{187}, \mikaP{188}, \mikaP{238}\par
+\quad „ \emph{jutsu,} \mikaP{160}, \mikaP{162}, \mikaP{181}, \mikaP{182}.\par
+\quad „ \emph{法}, \mikaP{161}.\par
+\emph{Tenzan Shinan,} \emph{Sampō,} \mikaP{187}.\par
+\emph{Tenzan Shinan-roku,} \emph{Sampō,} \mikaP{187}, \mikaP{213}.\par
 
 \scanpage{0359}{印刷頁 345}
-\emph{Tenzan Shogaku-shō}、188。\par
-\emph{Tenzan Tebikiyusa}、188、189。\par
-四面体、15。\par
-\emph{tetsujutsu}、164、167、171、278、281、283、299。\par
-\emph{tetsujutsu} 展開、167、173、276、279、280、308。\par
-\emph{Tetsujutsu Katsuhō}、185。\par
-\emph{Tetsujutsu Shin-i}、188、208、215、260。\par
-物元、91、93、95、96、97。\par
-三国、33—34、44、47。\par
-\emph{T'ien-pu Chên-yüan}、116。\par
-\emph{t'ien-yuen}（天元）、65、81、83、88。\par
-\emph{T'ien-yuen-i Shih}、126。\par
-\emph{t'ien-yuen-shu}（天元術）、157。\par
-\emph{ting}、68。\par
-\emph{t'ing}、103、104、106。\par
-Ting Ch'ün-chung、94、125、128、129、132、136、141、142、144、153。\par
-\emph{t'ing-ch'a}、105、106。\par
-\emph{Ting-chêng Suan-fa}、111。\par
-\emph{ting-mu}（定母）、66。\par
-Tōbōken、182。\par
-Tokuhisa Kōmatsu、181。\par
-Tong Yü-han、114。\par
-\emph{Tōsei Jinkōki}、185。\par
-\quad „ \emph{Kaisanki}、190。\par
-Tou Pai-chi、128。\par
-\emph{Tōyō Sampō}、190。\par
-Toyota Bunkei、161、184。\par
-Toyota Katsuyoshi、189。\par
-台形、10、71。\par
-三角形の面積、10、70。\par
-三角関数、126。\par
-三角関数表、114、116、117、190。\par
-三角法、122、126、127、151、163、174。\par
-球面三角法、101、122、151、187、189。\par
-T'sai Yung、47。\par
-Tsêng Chi-hung、128、141、142。\par
-Tsêng Kuo-fan、126、141。\par
-\emph{T'sê-yüan Hai-ching}（円測海鏡）、79、84。\par
-\emph{T'sê-yüan Mi-lu}、145、150、152。\par
-Tso Ch'ien、141、144、145、146、153\par
-\emph{Tso Chuan}、27、28。\par
-\emph{T'so-ku-chi Suan-hsiao}、126。\par
-\emph{T'so-liang Fa-i}（測量論）、114。\par
-\emph{T'so-liang I-t'ung}、114。\par
-Tsou Pai-chi、130、131、132、144。\par
-\emph{Tsou-pan Chi}、111。\par
-Tsu Ch'ung-chih、45、50～53、57、80、135、136、138、200、201。\par
-Tsu Hong-chih、52。\par
-Tsu Hao、52。\par
-Tsuda Yenkyū、168、\par
-\emph{Tsuiyen Hatsumō}、190、309。\par
-\emph{Tsūki Sampō}、190、308。\par
-Tsukui Yoshitoshi、184。\par
-\emph{tsung}、24、42。\par
-Tsunekawa Tokkō、276。\par
-Tu Chih-ching、116。\par
-Tu Chung、45。\par
-\emph{Tu Chung Suan-shu}、45。\par
-Tu Tê-mei（Pierre Jartoux）、141、142、143、144、145、148、149、150、164。\par
-\emph{Tui-su Hsiang-hsieh}、128。\par
-Tun Ch'üan、45。\par
-Tun（または Tung）Yu-ch'êng、126、144、150、151、153。\par
-\emph{T'ung-wen Suan-chih}、113。\par
-\emph{Tung-yuen Chiu yung} の説、80。\par
+\emph{Tenzan Shogaku-shō}、\mikaP{188}。\par
+\emph{Tenzan Tebikiyusa}、\mikaP{188}、\mikaP{189}。\par
+四面体、\mikaP{15}。\par
+\emph{tetsujutsu}、\mikaP{164}、\mikaP{167}、\mikaP{171}、\mikaP{278}、\mikaP{281}、\mikaP{283}、\mikaP{299}。\par
+\emph{tetsujutsu} 展開、\mikaP{167}、\mikaP{173}、\mikaP{276}、\mikaP{279}、\mikaP{280}、\mikaP{308}。\par
+\emph{Tetsujutsu Katsuhō}、\mikaP{185}。\par
+\emph{Tetsujutsu Shin-i}、\mikaP{188}、\mikaP{208}、\mikaP{215}、\mikaP{260}。\par
+物元、\mikaP{91}、\mikaP{93}、\mikaP{95}、\mikaP{96}、\mikaP{97}。\par
+三国、\mikaP{33}—\mikaP{34}、\mikaP{44}、\mikaP{47}。\par
+\emph{T'ien-pu Chên-yüan}、\mikaP{116}。\par
+\emph{t'ien-yuen}（天元）、\mikaP{65}、\mikaP{81}、\mikaP{83}、\mikaP{88}。\par
+\emph{T'ien-yuen-i Shih}、\mikaP{126}。\par
+\emph{t'ien-yuen-shu}（天元術）、\mikaP{157}。\par
+\emph{ting}、\mikaP{68}。\par
+\emph{t'ing}、\mikaP{103}、\mikaP{104}、\mikaP{106}。\par
+Ting Ch'ün-chung、\mikaP{94}、\mikaP{125}、\mikaP{128}、\mikaP{129}、\mikaP{132}、\mikaP{136}、\mikaP{141}、\mikaP{142}、\mikaP{144}、\mikaP{153}。\par
+\emph{t'ing-ch'a}、\mikaP{105}、\mikaP{106}。\par
+\emph{Ting-chêng Suan-fa}、\mikaP{111}。\par
+\emph{ting-mu}（定母）、\mikaP{66}。\par
+Tōbōken、\mikaP{182}。\par
+Tokuhisa Kōmatsu、\mikaP{181}。\par
+Tong Yü-han、\mikaP{114}。\par
+\emph{Tōsei Jinkōki}、\mikaP{185}。\par
+\quad „ \emph{Kaisanki}、\mikaP{190}。\par
+Tou Pai-chi、\mikaP{128}。\par
+\emph{Tōyō Sampō}、\mikaP{190}。\par
+Toyota Bunkei、\mikaP{161}、\mikaP{184}。\par
+Toyota Katsuyoshi、\mikaP{189}。\par
+台形、\mikaP{10}、\mikaP{71}。\par
+三角形の面積、\mikaP{10}、\mikaP{70}。\par
+三角関数、\mikaP{126}。\par
+三角関数表、\mikaP{114}、\mikaP{116}、\mikaP{117}、\mikaP{190}。\par
+三角法、\mikaP{122}、\mikaP{126}、\mikaP{127}、\mikaP{151}、\mikaP{163}、\mikaP{174}。\par
+球面三角法、\mikaP{101}、\mikaP{122}、\mikaP{151}、\mikaP{187}、\mikaP{189}。\par
+T'sai Yung、\mikaP{47}。\par
+Tsêng Chi-hung、\mikaP{128}、\mikaP{141}、\mikaP{142}。\par
+Tsêng Kuo-fan、\mikaP{126}、\mikaP{141}。\par
+\emph{T'sê-yüan Hai-ching}（円測海鏡）、\mikaP{79}、\mikaP{84}。\par
+\emph{T'sê-yüan Mi-lu}、\mikaP{145}、\mikaP{150}、\mikaP{152}。\par
+Tso Ch'ien、\mikaP{141}、\mikaP{144}、\mikaP{145}、\mikaP{146}、\mikaP{153}\par
+\emph{Tso Chuan}、\mikaP{27}、\mikaP{28}。\par
+\emph{T'so-ku-chi Suan-hsiao}、\mikaP{126}。\par
+\emph{T'so-liang Fa-i}（測量論）、\mikaP{114}。\par
+\emph{T'so-liang I-t'ung}、\mikaP{114}。\par
+Tsou Pai-chi、\mikaP{130}、\mikaP{131}、\mikaP{132}、\mikaP{144}。\par
+\emph{Tsou-pan Chi}、\mikaP{111}。\par
+Tsu Ch'ung-chih、\mikaP{45}、\mikaP{50}～\mikaP{53}、\mikaP{57}、\mikaP{80}、\mikaP{135}、\mikaP{136}、\mikaP{138}、\mikaP{200}、\mikaP{201}。\par
+Tsu Hong-chih、\mikaP{52}。\par
+Tsu Hao、\mikaP{52}。\par
+Tsuda Yenkyū、\mikaP{168}、\par
+\emph{Tsuiyen Hatsumō}、\mikaP{190}、\mikaP{309}。\par
+\emph{Tsūki Sampō}、\mikaP{190}、\mikaP{308}。\par
+Tsukui Yoshitoshi、\mikaP{184}。\par
+\emph{tsung}、\mikaP{24}、\mikaP{42}。\par
+Tsunekawa Tokkō、\mikaP{276}。\par
+Tu Chih-ching、\mikaP{116}。\par
+Tu Chung、\mikaP{45}。\par
+\emph{Tu Chung Suan-shu}、\mikaP{45}。\par
+Tu Tê-mei（Pierre Jartoux）、\mikaP{141}、\mikaP{142}、\mikaP{143}、\mikaP{144}、\mikaP{145}、\mikaP{148}、\mikaP{149}、\mikaP{150}、\mikaP{164}。\par
+\emph{Tui-su Hsiang-hsieh}、\mikaP{128}。\par
+Tun Ch'üan、\mikaP{45}。\par
+Tun（または Tung）Yu-ch'êng、\mikaP{126}、\mikaP{144}、\mikaP{150}、\mikaP{151}、\mikaP{153}。\par
+\emph{T'ung-wen Suan-chih}、\mikaP{113}。\par
+\emph{Tung-yuen Chiu yung} の説、\mikaP{80}。\par
 \medskip
-\textbf{U}chida Gokan、187、188、190、191、215、325、326。\par
-\quad „ Kyūmei、189、213、284。\par
-Uchida Shūfū、184。\par
-未定乗数・未定係数、68、103、163。\par
-無限方程式、220、275、276。\par
-Uno Kishin、184。\par
-Ushijima Seiyō、185、186、188。\par
-Uyeno Kiyoshi、330。\par
+\textbf{U}chida Gokan、\mikaP{187}、\mikaP{188}、\mikaP{190}、\mikaP{191}、\mikaP{215}、\mikaP{325}、\mikaP{326}。\par
+\quad „ Kyūmei、\mikaP{189}、\mikaP{213}、\mikaP{284}。\par
+Uchida Shūfū、\mikaP{184}。\par
+未定乗数・未定係数、\mikaP{68}、\mikaP{103}、\mikaP{163}。\par
+無限方程式、\mikaP{220}、\mikaP{275}、\mikaP{276}。\par
+Uno Kishin、\mikaP{184}。\par
+Ushijima Seiyō、\mikaP{185}、\mikaP{186}、\mikaP{188}。\par
+Uyeno Kiyoshi、\mikaP{330}。\par
 \medskip
-\textbf{V}erbiest, Ferdinand、116。\par
-Vitruvius、139。\par
-Vlacq, Adrian、117。\par
-体積、15、39、117、170、172、175、188、203—206。\par
+\textbf{V}erbiest, Ferdinand、\mikaP{116}。\par
+Vitruvius、\mikaP{139}。\par
+Vlacq, Adrian、\mikaP{117}。\par
+体積、\mikaP{15}、\mikaP{39}、\mikaP{117}、\mikaP{170}、\mikaP{172}、\mikaP{175}、\mikaP{188}、\mikaP{203}—\mikaP{206}。\par
 \medskip
-\textbf{W}ada Nei、167、171、172、173、174、175、185、188、189、205、206、209、214、215、253、269、275、278、295。\par
-\emph{Wai-chieh Mi-lu}、152。\par
-\emph{Wakan Sampō}、159、182、203。\par
-Wakasugi Sajūrō、182。\par
-Wallis（または Harris）、127。\par
-Wang Fan、46、47、57。\par
-\quad „ Hs'iao-t'ung、53—56、73、125。\par
-Wang Lai、126、151。\par
-\quad „ Liang-tung、179。\par
-\quad „ Mang、9、46。\par
-\quad „ Pu-son、179。\par
-\quad „ Tê-yüan、84。\par
-\quad „ Ying-lin、64。\par
-\quad „ Yüan-chi、137。\par
-\quad „ Yuen-ching、122。\par
-\emph{Wan-nien-Li}（万年暦）、100。\par
-Watanabe Ishin、190、325。\par
-水時計、179。\par
-楔形立体、15、62、284。\par
-円楔、284—290。\par
-楕円楔、285、286、287。\par
-楔の断面、176、284～290。\par
-楔形の図形、61。\par
-Wei Chih、50、51、52、58。\par
-\quad „ Lien-ch'ên、126。\par
-Wei 王朝または王国、9、33、34、47。\par
+\textbf{W}ada Nei、\mikaP{167}、\mikaP{171}、\mikaP{172}、\mikaP{173}、\mikaP{174}、\mikaP{175}、\mikaP{185}、\mikaP{188}、\mikaP{189}、\mikaP{205}、\mikaP{206}、\mikaP{209}、\mikaP{214}、\mikaP{215}、\mikaP{253}、\mikaP{269}、\mikaP{275}、\mikaP{278}、\mikaP{295}。\par
+\emph{Wai-chieh Mi-lu}、\mikaP{152}。\par
+\emph{Wakan Sampō}、\mikaP{159}、\mikaP{182}、\mikaP{203}。\par
+Wakasugi Sajūrō、\mikaP{182}。\par
+Wallis（または Harris）、\mikaP{127}。\par
+Wang Fan、\mikaP{46}、\mikaP{47}、\mikaP{57}。\par
+\quad „ Hs'iao-t'ung、\mikaP{53}—\mikaP{56}、\mikaP{73}、\mikaP{125}。\par
+Wang Lai、\mikaP{126}、\mikaP{151}。\par
+\quad „ Liang-tung、\mikaP{179}。\par
+\quad „ Mang、\mikaP{9}、\mikaP{46}。\par
+\quad „ Pu-son、\mikaP{179}。\par
+\quad „ Tê-yüan、\mikaP{84}。\par
+\quad „ Ying-lin、\mikaP{64}。\par
+\quad „ Yüan-chi、\mikaP{137}。\par
+\quad „ Yuen-ching、\mikaP{122}。\par
+\emph{Wan-nien-Li}（万年暦）、\mikaP{100}。\par
+Watanabe Ishin、\mikaP{190}、\mikaP{325}。\par
+水時計、\mikaP{179}。\par
+楔形立体、\mikaP{15}、\mikaP{62}、\mikaP{284}。\par
+円楔、\mikaP{284}—\mikaP{290}。\par
+楕円楔、\mikaP{285}、\mikaP{286}、\mikaP{287}。\par
+楔の断面、\mikaP{176}、\mikaP{284}～\mikaP{290}。\par
+楔形の図形、\mikaP{61}。\par
+Wei Chih、\mikaP{50}、\mikaP{51}、\mikaP{52}、\mikaP{58}。\par
+\quad „ Lien-ch'ên、\mikaP{126}。\par
+Wei 王朝または王国、\mikaP{9}、\mikaP{33}、\mikaP{34}、\mikaP{47}。\par
 
 \scanpage{0360}{印刷頁 346}
-\emph{Wei-ching Chou-shu,} 138.\par
-\emph{Wei-chi So-yüan,} 127.\par
-重量の単位, 26, 27.\par
-\emph{Wei-lieh Yei-li}（Alexander Wylie）, 126.\par
-白道、すなわち天球上の月の経路, 102.\par
-\emph{Wei-chi So-yüan,} 127.\par
-数なし \emph{(wu-su)}, 129.\par
-根なし \emph{(mushō)}, 129, 265.\par
-Wu Chia-shan, 153.\par
-\quad „ Hsin-ming, 109, 111.\par
-Wu 国, 34, 44, 47.\par
-Wu 王朝, 106.\par
-Sung 朝の Wu, 49.\par
-\emph{Wu-ching Suan-shu}（五経算術）, 38, 45, 185.\par
-\emph{wu-su}（すなわち数なし）, 129.\par
-Wu-tai の時代, 100.\par
-Wu-Ti, Chou の皇帝, 38, 45.\par
-\emph{Wu-t'sao Suan-ching,} 37, 38, 39, 45, 46, 71, 85, 185.\par
-Wu-Wang, 4.\par
-Wylie, Alexander, 126, 127, 128, 178.\par
+\emph{Wei-ching Chou-shu,} \mikaP{138}.\par
+\emph{Wei-chi So-yüan,} \mikaP{127}.\par
+重量の単位, \mikaP{26}, \mikaP{27}.\par
+\emph{Wei-lieh Yei-li}（Alexander Wylie）, \mikaP{126}.\par
+白道、すなわち天球上の月の経路, \mikaP{102}.\par
+\emph{Wei-chi So-yüan,} \mikaP{127}.\par
+数なし \emph{(wu-su)}, \mikaP{129}.\par
+根なし \emph{(mushō)}, \mikaP{129}, \mikaP{265}.\par
+Wu Chia-shan, \mikaP{153}.\par
+\quad „ Hsin-ming, \mikaP{109}, \mikaP{111}.\par
+Wu 国, \mikaP{34}, \mikaP{44}, \mikaP{47}.\par
+Wu 王朝, \mikaP{106}.\par
+Sung 朝の Wu, \mikaP{49}.\par
+\emph{Wu-ching Suan-shu}（五経算術）, \mikaP{38}, \mikaP{45}, \mikaP{185}.\par
+\emph{wu-su}（すなわち数なし）, \mikaP{129}.\par
+Wu-tai の時代, \mikaP{100}.\par
+Wu-Ti, Chou の皇帝, \mikaP{38}, \mikaP{45}.\par
+\emph{Wu-t'sao Suan-ching,} \mikaP{37}, \mikaP{38}, \mikaP{39}, \mikaP{45}, \mikaP{46}, \mikaP{71}, \mikaP{85}, \mikaP{185}.\par
+Wu-Wang, \mikaP{4}.\par
+Wylie, Alexander, \mikaP{126}, \mikaP{127}, \mikaP{128}, \mikaP{178}.\par
 \medskip
-\emph{Yakujutsu Shimpen,} \emph{Sampō,} 190.\par
-\emph{Ya-lü} Ch'u-t'sai, 100.\par
-Yamada Jūsei, 180, 200, 203.\par
-Yamada Kenseki, 184.\par
-Yamaguchi, 188.\par
-Yamaji Kaikō, 189.\par
-\quad „ Shujū, 170, 182, 184, 205, 324.\par
-\quad „ Tokufu, 186.\par
-Yamamoto Gazen, 188, 189.\par
-\quad „ Goyū, 185.\par
-\quad „ Hifumi, 184.\par
-\quad „ Kakuan, 183.\par
-\quad „ Seiro, 190\par
-Yanagawa Shunzō, 190, 191.\par
-Yanagi Yūyetsu, 191.\par
-\emph{yang}（陽性）, 6.\par
-Yang Hui, 84---88, 89, 90, 98, 103, 109, 110, 111, 113.\par
-\emph{Yang Hui Suan-fa,} 84.\par
-\emph{Yang} T'ung, 111.\par
-Yasuhara, 190, 294.\par
-Yasuma Kōyeki, 190.\par
-Yasunaga Isei, 187.\par
-Yegawa Keishi, 189, 190.\par
-\emph{Yehon Kufū no Nishiki,} 186.\par
-黄帝（Huan-Ti）, 2, 37.\par
-黄帝の九章, 2.\par
-\emph{Yembi Yempi Ryōjutsu,} 183.\par
-Yen Shih-lung, 138.\par
-Yenami Washō, 180.\par
-\emph{Yenchū Senkūyen-jutsu,} 172, 185.\par
-\emph{yendan}, 161.\par
-\emph{yendan} 代数, 160, 161, 162, 181.\par
-\emph{yendan jutsu,} 160, 161, 181.\par
-\emph{Yendan Shinan,} \emph{Sampō,} 183.\par
-\emph{Yendan Shui,} \emph{Sampō,} 183.\par
-\emph{yen-mu}（演母）, 67.\par
-\emph{Yennai Yō-ruiyen Jutsu,} 185, 243.\par
-Yenoki Bungo, 189.\par
-\emph{yenri,} 163, 173, 174, 182, 205, 215, 268.\par
-\quad „ 計算法, 174, 269, 278.\par
-\emph{Yenri Hakki,} 165, 183, 213.\par
-\quad „ \emph{Hyōshaku,} 189.\par
-\quad „ \emph{Kappatsu,} 190.\par
-\emph{yenri katsujutsu,} 173.\par
-\emph{Yenri Katsunō,} 190.\par
-\quad „ \emph{Kigen-hyō,} 189.\par
-\quad „ \emph{Kiku Sampō,} 189.\par
-\quad „ \emph{Kohai-jutsu,} 164, 183.\par
-\quad „ \emph{Kyokusū Shinjutsu,} 191.\par
-\quad „ \emph{Nyoi Sampō,} 189.\par
-\emph{Yenri Sandai,} \emph{Sampō,} 190.\par
-\quad „ \emph{Sankyō,} 174, 189, 214, 275, 276.\par
-\quad „ \emph{San-yō,} 191, 304, 309---311.\par
-\quad „ \emph{Sembi-Hyō,} 215, 277.\par
-\quad „ \emph{Shinkō,} 187.\par
-\quad „ \emph{Shinshin,} \emph{Sampō,} 189, 308, 322.\par
-\quad „ \emph{Shiron,} \emph{Sampō,} 191, 304, 307---309, 322.\par
-\quad „ \emph{Shōhei-jutsu Kōhen,} 190\par
-\quad „ \emph{Tetsujutsu,} 164.\par
-\emph{yenri} の理論, 148, 167.\par
-\emph{Yenri Tsū,} \emph{Sampō,} 189, 315.\par
-\emph{Yensei Kanshō Zusetsu,} 188,\par
-\emph{Yensetsu Zukai,} 182.\par
-\emph{yen-su}（演数）, 65.\par
-Yentsū, 187\par
-\emph{Yi-ching}（または \emph{I-ching}）, 3, 6, 45.\par
-\emph{yin}（陰性）, 6.\par
-Ying Fang, 4, 7.\par
-\emph{ying-nu,} 16.\par
-\emph{ying-pu-tsu}（盈不足）, 16.\par
-\emph{ying-yang}（陽性と陰性）, 6.\par
-\emph{Yōdai Shinjutsu,} 191.\par
-\emph{Yōkyoku Sampō,} 183.\par
-\emph{Yōmyō Sampō,} 188.\par
-Yonemura Nichiyū, 189.\par
-\emph{Yōsan Yōhō,} 190.\par
-Yoshida Jūku, 187\par
-\quad „ Kōyū, 157, 158, 159, 179, 180, 181, 200, 203, 206\par
-Yoshimune, 将軍, 323.\par
-Yoshio Jōan, 188.\par
-Yü 帝, 3, 5.\par
-\emph{yü,} 31, 74.\par
-Yü Chin, 111.\par
-Yüan Hoan, 107.\par
-\quad „ Yüan, 2, 25, 26, 33, 37, 45, 46, 47, 63, 64, 84,
+\emph{Yakujutsu Shimpen,} \emph{Sampō,} \mikaP{190}.\par
+\emph{Ya-lü} Ch'u-t'sai, \mikaP{100}.\par
+Yamada Jūsei, \mikaP{180}, \mikaP{200}, \mikaP{203}.\par
+Yamada Kenseki, \mikaP{184}.\par
+Yamaguchi, \mikaP{188}.\par
+Yamaji Kaikō, \mikaP{189}.\par
+\quad „ Shujū, \mikaP{170}, \mikaP{182}, \mikaP{184}, \mikaP{205}, \mikaP{324}.\par
+\quad „ Tokufu, \mikaP{186}.\par
+Yamamoto Gazen, \mikaP{188}, \mikaP{189}.\par
+\quad „ Goyū, \mikaP{185}.\par
+\quad „ Hifumi, \mikaP{184}.\par
+\quad „ Kakuan, \mikaP{183}.\par
+\quad „ Seiro, \mikaP{190}\par
+Yanagawa Shunzō, \mikaP{190}, \mikaP{191}.\par
+Yanagi Yūyetsu, \mikaP{191}.\par
+\emph{yang}（陽性）, \mikaP{6}.\par
+Yang Hui, \mikaP{84}---\mikaP{88}, \mikaP{89}, \mikaP{90}, \mikaP{98}, \mikaP{103}, \mikaP{109}, \mikaP{110}, \mikaP{111}, \mikaP{113}.\par
+\emph{Yang Hui Suan-fa,} \mikaP{84}.\par
+\emph{Yang} T'ung, \mikaP{111}.\par
+Yasuhara, \mikaP{190}, \mikaP{294}.\par
+Yasuma Kōyeki, \mikaP{190}.\par
+Yasunaga Isei, \mikaP{187}.\par
+Yegawa Keishi, \mikaP{189}, \mikaP{190}.\par
+\emph{Yehon Kufū no Nishiki,} \mikaP{186}.\par
+黄帝（Huan-Ti）, \mikaP{2}, \mikaP{37}.\par
+黄帝の九章, \mikaP{2}.\par
+\emph{Yembi Yempi Ryōjutsu,} \mikaP{183}.\par
+Yen Shih-lung, \mikaP{138}.\par
+Yenami Washō, \mikaP{180}.\par
+\emph{Yenchū Senkūyen-jutsu,} \mikaP{172}, \mikaP{185}.\par
+\emph{yendan}, \mikaP{161}.\par
+\emph{yendan} 代数, \mikaP{160}, \mikaP{161}, \mikaP{162}, \mikaP{181}.\par
+\emph{yendan jutsu,} \mikaP{160}, \mikaP{161}, \mikaP{181}.\par
+\emph{Yendan Shinan,} \emph{Sampō,} \mikaP{183}.\par
+\emph{Yendan Shui,} \emph{Sampō,} \mikaP{183}.\par
+\emph{yen-mu}（演母）, \mikaP{67}.\par
+\emph{Yennai Yō-ruiyen Jutsu,} \mikaP{185}, \mikaP{243}.\par
+Yenoki Bungo, \mikaP{189}.\par
+\emph{yenri,} \mikaP{163}, \mikaP{173}, \mikaP{174}, \mikaP{182}, \mikaP{205}, \mikaP{215}, \mikaP{268}.\par
+\quad „ 計算法, \mikaP{174}, \mikaP{269}, \mikaP{278}.\par
+\emph{Yenri Hakki,} \mikaP{165}, \mikaP{183}, \mikaP{213}.\par
+\quad „ \emph{Hyōshaku,} \mikaP{189}.\par
+\quad „ \emph{Kappatsu,} \mikaP{190}.\par
+\emph{yenri katsujutsu,} \mikaP{173}.\par
+\emph{Yenri Katsunō,} \mikaP{190}.\par
+\quad „ \emph{Kigen-hyō,} \mikaP{189}.\par
+\quad „ \emph{Kiku Sampō,} \mikaP{189}.\par
+\quad „ \emph{Kohai-jutsu,} \mikaP{164}, \mikaP{183}.\par
+\quad „ \emph{Kyokusū Shinjutsu,} \mikaP{191}.\par
+\quad „ \emph{Nyoi Sampō,} \mikaP{189}.\par
+\emph{Yenri Sandai,} \emph{Sampō,} \mikaP{190}.\par
+\quad „ \emph{Sankyō,} \mikaP{174}, \mikaP{189}, \mikaP{214}, \mikaP{275}, \mikaP{276}.\par
+\quad „ \emph{San-yō,} \mikaP{191}, \mikaP{304}, \mikaP{309}---\mikaP{311}.\par
+\quad „ \emph{Sembi-Hyō,} \mikaP{215}, \mikaP{277}.\par
+\quad „ \emph{Shinkō,} \mikaP{187}.\par
+\quad „ \emph{Shinshin,} \emph{Sampō,} \mikaP{189}, \mikaP{308}, \mikaP{322}.\par
+\quad „ \emph{Shiron,} \emph{Sampō,} \mikaP{191}, \mikaP{304}, \mikaP{307}---\mikaP{309}, \mikaP{322}.\par
+\quad „ \emph{Shōhei-jutsu Kōhen,} \mikaP{190}\par
+\quad „ \emph{Tetsujutsu,} \mikaP{164}.\par
+\emph{yenri} の理論, \mikaP{148}, \mikaP{167}.\par
+\emph{Yenri Tsū,} \emph{Sampō,} \mikaP{189}, \mikaP{315}.\par
+\emph{Yensei Kanshō Zusetsu,} \mikaP{188},\par
+\emph{Yensetsu Zukai,} \mikaP{182}.\par
+\emph{yen-su}（演数）, \mikaP{65}.\par
+Yentsū, \mikaP{187}\par
+\emph{Yi-ching}（または \emph{I-ching}）, \mikaP{3}, \mikaP{6}, \mikaP{45}.\par
+\emph{yin}（陰性）, \mikaP{6}.\par
+Ying Fang, \mikaP{4}, \mikaP{7}.\par
+\emph{ying-nu,} \mikaP{16}.\par
+\emph{ying-pu-tsu}（盈不足）, \mikaP{16}.\par
+\emph{ying-yang}（陽性と陰性）, \mikaP{6}.\par
+\emph{Yōdai Shinjutsu,} \mikaP{191}.\par
+\emph{Yōkyoku Sampō,} \mikaP{183}.\par
+\emph{Yōmyō Sampō,} \mikaP{188}.\par
+Yonemura Nichiyū, \mikaP{189}.\par
+\emph{Yōsan Yōhō,} \mikaP{190}.\par
+Yoshida Jūku, \mikaP{187}\par
+\quad „ Kōyū, \mikaP{157}, \mikaP{158}, \mikaP{159}, \mikaP{179}, \mikaP{180}, \mikaP{181}, \mikaP{200}, \mikaP{203}, \mikaP{206}\par
+Yoshimune, 将軍, \mikaP{323}.\par
+Yoshio Jōan, \mikaP{188}.\par
+Yü 帝, \mikaP{3}, \mikaP{5}.\par
+\emph{yü,} \mikaP{31}, \mikaP{74}.\par
+Yü Chin, \mikaP{111}.\par
+Yüan Hoan, \mikaP{107}.\par
+\quad „ Yüan, \mikaP{2}, \mikaP{25}, \mikaP{26}, \mikaP{33}, \mikaP{37}, \mikaP{45}, \mikaP{46}, \mikaP{47}, \mikaP{63}, \mikaP{64}, \mikaP{84},
 
 \scanpage{0361}{印刷頁 347}
-109, 114, 115, 116, 120, 121, 122, 123, 124, 135, 137, 138, 142, 150, 157, 325, 328.\par
-\emph{Yuan-lo}（または \emph{Yung-lo}）\emph{Tai-tien}（Yuan-lo の大集成）, 34, 64, 123\par
-Yuasa Tokushi, 181.\par
-Yü-ch'ü, 2.\par
-\emph{yüeh-fen}（分数の約分）, 11.\par
-\emph{yuen}（元）, 81, 82.\par
-Yuen Hao-wen, 83, 90.\par
-Yuen 朝, 99, 101, 106, 107, 108, 120, 135.\par
-\emph{Yuen-ka Li}, 179.\par
-\emph{Yuen-Shih}（Yuen 朝の歴史記録）, 79, 80, 99, 100, 101, 106.\par
-\emph{yuen-su}（原数）, 65.\par
-\emph{yü-fa}, 31.\par
-\emph{Yung-chang Suan-fa}, 111.\par
-Yung-ch'êng, 2.\par
+\mikaP{109}, \mikaP{114}, \mikaP{115}, \mikaP{116}, \mikaP{120}, \mikaP{121}, \mikaP{122}, \mikaP{123}, \mikaP{124}, \mikaP{135}, \mikaP{137}, \mikaP{138}, \mikaP{142}, \mikaP{150}, \mikaP{157}, \mikaP{325}, \mikaP{328}.\par
+\emph{Yuan-lo}（または \emph{Yung-lo}）\emph{Tai-tien}（Yuan-lo の大集成）, \mikaP{34}, \mikaP{64}, \mikaP{123}\par
+Yuasa Tokushi, \mikaP{181}.\par
+Yü-ch'ü, \mikaP{2}.\par
+\emph{yüeh-fen}（分数の約分）, \mikaP{11}.\par
+\emph{yuen}（元）, \mikaP{81}, \mikaP{82}.\par
+Yuen Hao-wen, \mikaP{83}, \mikaP{90}.\par
+Yuen 朝, \mikaP{99}, \mikaP{101}, \mikaP{106}, \mikaP{107}, \mikaP{108}, \mikaP{120}, \mikaP{135}.\par
+\emph{Yuen-ka Li}, \mikaP{179}.\par
+\emph{Yuen-Shih}（Yuen 朝の歴史記録）, \mikaP{79}, \mikaP{80}, \mikaP{99}, \mikaP{100}, \mikaP{101}, \mikaP{106}.\par
+\emph{yuen-su}（原数）, \mikaP{65}.\par
+\emph{yü-fa}, \mikaP{31}.\par
+\emph{Yung-chang Suan-fa}, \mikaP{111}.\par
+Yung-ch'êng, \mikaP{2}.\par
 \begin{center}\rule{0.2\linewidth}{0.6pt}\end{center}
 
 \scanpage{0362}{頁番号なし}
